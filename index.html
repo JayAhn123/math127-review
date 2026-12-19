@@ -462,6 +462,17 @@
 
 <h3 class="part" id="l1-def">1.1.1 The Derivative</h3>
 
+<details open><summary>Learning objectives (slide 3)</summary><div class="body">
+<p>By the end of this lecture you should be able to:</p>
+<ul>
+  <li>Explain the derivative as an <b>instantaneous rate of change</b>.</li>
+  <li>Interpret the derivative as the <b>slope of a tangent line</b>.</li>
+  <li>Use common derivative formulas and rules.</li>
+  <li>Recognize situations in which a derivative <b>does not exist</b>.</li>
+  <li>Interpret derivatives and their <b>units</b> in applications.</li>
+</ul>
+</div></details>
+
 <details open><summary>Average rate → instantaneous rate</summary><div class="body">
 <p>Suppose \(y=f(x)\). Between \(x=a\) and \(x=a+h\), the <b>average rate of change</b> is</p>
 \[\frac{f(a+h)-f(a)}{h}.\]
@@ -558,6 +569,7 @@
 
 <h3 class="part" id="l1-exer">Lecture Exercise: Differentiate Each Function</h3>
 <p class="note">This is the "solve before next class" exercise. Try each one first, then click "Show solution."</p>
+<div class="tip">The summary slide's advice: <b>be comfortable identifying which derivative rule to use before beginning the algebra.</b> Ask first: is it a sum, a product, a quotient, or a function inside another function (chain rule)? Rewrite roots and fractions as powers (\(\sqrt[3]{x+1}=(x+1)^{1/3}\), \(\frac7x=7x^{-1}\)) before you start.</div>
 
 <details open><summary>(a) \(f(x)=x^3+\dfrac7x\)</summary><div class="body">
 <details class="sol"><summary>Show solution</summary><div class="body">
@@ -634,9 +646,11 @@
 <details open><summary>Example: velocity \(v(t)=3+\sin t\) m/s. Find the acceleration.</summary><div class="body">
 <p>Acceleration is the derivative of velocity:</p>
 <div class="ex">\(a(t)=v'(t)=\cos t\ \text{m/s}^2\)</div>
+<p class="note">Units: \(v\) is in m/s and \(t\) is in s, so \(v'(t)\) is in (m/s)/s = m/s².</p>
 </div></details>
 
 <details open><summary>Example: population \(P(t)=100+\frac12e^t\), \(t\) in days. Find its rate of change.</summary><div class="body">
+<p>The constant 100 has derivative 0, and \((e^t)'=e^t\).</p>
 <div class="ex">\(P'(t)=\frac12e^t\) individuals per day</div>
 </div></details>
 
@@ -660,6 +674,7 @@
   <tr><td>Chain</td><td>\(f'(g(x))\,g'(x)\)</td></tr>
   <tr><td>No derivative</td><td>Corner, vertical tangent, discontinuity</td></tr>
   <tr><td>Units</td><td>output units ÷ input units</td></tr>
+  <tr><td>Meaning</td><td>Instantaneous rate of change (a local approximation, not the exact finite change)</td></tr>
 </table>
 <div class="tip"><b>Common mistakes:</b> forgetting the inner derivative in the chain rule (\((\sin 3x)'=3\cos3x\), not \(\cos3x\)); swapping the quotient-rule numerator; differentiating a product factor by factor (\((fg)'\ne f'g'\)); dropping units, or saying \(R'(10)\) is the <i>exact</i> change.</div>
 </div></details>
@@ -694,6 +709,17 @@
 <p>So the derivative is a useful <b>local approximation</b>, not the exact finite change. Today we turn this idea into a formula.</p>
 </div></details>
 
+<details open><summary>Today's goals (slide 5)</summary><div class="body">
+<p>By the end of this lecture you should be able to:</p>
+<ul>
+  <li>Write equations of lines using <b>point-slope form</b>.</li>
+  <li>Find the equation of a <b>tangent line</b> to a curve.</li>
+  <li>Use tangent lines to approximate nearby function values.</li>
+  <li>Use <b>differentials</b> to approximate small changes.</li>
+  <li>Recognize when a tangent-line approximation may be poor.</li>
+</ul>
+</div></details>
+
 <h3 class="part" id="l2-line">Point-Slope Form of a Line</h3>
 
 <details open><summary>Point-slope form</summary><div class="body">
@@ -702,6 +728,9 @@
 <p>This is the line with slope \(m\) through the point \((x_0,y_0)\).</p>
 <p><b>Where it comes from:</b> take another point \((x,y)\) on the line. By the definition of slope,</p>
 \[m=\frac{\Delta y}{\Delta x}=\frac{y-y_0}{x-x_0}\ \Rightarrow\ m(x-x_0)=y-y_0\ \Rightarrow\ y=y_0+m(x-x_0).\]
+<div class="graphs">
+  <div class="graph"><svg id="g2-ptslope"></svg><div class="cap">The slide's picture: from \((x_0,y_0)\) to another point \((x,y)\) on the line, the run is \(\Delta x=x-x_0\) and the rise is \(\Delta y=y-y_0\). Slope \(m=\frac{\Delta y}{\Delta x}\).</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: slope \(m=5\) through \((3,-2)\)</summary><div class="body">
@@ -725,6 +754,9 @@
 <details open><summary>The tangent line at \(x=a\)</summary><div class="body">
 <p>The tangent line to \(y=f(x)\) at \(x=a\) passes through \((a,f(a))\), and its slope is \(f'(a)\). Put these into point-slope form:</p>
 \[y=f(a)+f'(a)(x-a)\]
+<div class="graphs">
+  <div class="graph"><svg id="g2-tanline"></svg><div class="cap">The slide's picture: the tangent line (dashed) touches \(y=f(x)\) at \((a,f(a))\) and has slope \(f'(a)\)</div></div>
+</div>
 <div class="tip"><b>Recipe:</b> (1) find \(f(a)\); (2) find \(f'(x)\), then plug in to get \(f'(a)\); (3) write \(y=f(a)+f'(a)(x-a)\). Plug \(a\) into \(f'\) <b>before</b> writing the line. The slope must be a number.</div>
 </div></details>
 
@@ -1144,6 +1176,9 @@
 
 <details open><summary>Four subintervals</summary><div class="body">
 \[\Delta t=\frac{2-1}{4}=\frac14,\qquad\text{left endpoints: }1,\ \tfrac54,\ \tfrac64,\ \tfrac74.\]
+<p>Your prof drew the interval \([1,2]\) as a number line cut into four pieces of width \(\Delta t\). Starting at \(a=1\), each left endpoint is one more \(\Delta t\) along:</p>
+\[a=1,\quad a+\Delta t=\tfrac54=1.25,\quad a+2\Delta t=\tfrac32,\quad a+3\Delta t=\tfrac74.\]
+<p>So the \(k\)-th piece is \(\Delta s_k\approx v(a+k\Delta t)\,\Delta t\) (the differential approximation \(\Delta s\approx v\,\Delta t\) on each piece). The right end \(t=2\) is never a left endpoint.</p>
 <p>On each piece, multiply the velocity at the left endpoint by \(\Delta t\):</p>
 \[\Delta s_0\approx(1)^2\tfrac14=\tfrac14,\quad \Delta s_1\approx\left(\tfrac54\right)^2\tfrac14=\tfrac{25}{64},\quad \Delta s_2\approx\left(\tfrac64\right)^2\tfrac14=\tfrac{9}{16},\quad \Delta s_3\approx\left(\tfrac74\right)^2\tfrac14=\tfrac{49}{64}\]
 <div class="ex">\(\Delta s\approx\frac14+\frac{25}{64}+\frac9{16}+\frac{49}{64}=\frac{63}{32}\approx1.97\) m</div>
@@ -1157,7 +1192,10 @@
 <details open><summary>Eight subintervals</summary><div class="body">
 \[\Delta t=\frac{2-1}{8}=\frac18,\qquad\text{left endpoints: }1,\tfrac98,\tfrac{10}8,\tfrac{11}8,\tfrac{12}8,\tfrac{13}8,\tfrac{14}8,\tfrac{15}8\]
 <p>Note the last left endpoint is \(\frac{15}{8}\), not 2 (prof: "last one" is not used).</p>
-\[\Delta s\approx\tfrac18\left[1+\left(\tfrac98\right)^2+\dots+\left(\tfrac{15}8\right)^2\right]=\frac{1100}{512}\]
+\[\Delta s\approx\tfrac18\left[1+\left(\tfrac98\right)^2+\dots+\left(\tfrac{15}8\right)^2\right]\]
+<p>Write every height over 64 (these are the values marked on the slide's graph):</p>
+\[\tfrac{64}{64},\ \tfrac{81}{64},\ \tfrac{100}{64},\ \tfrac{121}{64},\ \tfrac{144}{64},\ \tfrac{169}{64},\ \tfrac{196}{64},\ \tfrac{225}{64}\quad\Rightarrow\quad\text{sum}=\tfrac{1100}{64}\]
+\[\Delta s\approx\tfrac18\cdot\tfrac{1100}{64}=\frac{1100}{512}\]
 <div class="ex">\(\Delta s\approx\frac{275}{128}\approx2.15\) m, "closer to reality" (the exact answer turns out to be \(\frac73\approx2.33\)).</div>
 </div></details>
 
@@ -1185,7 +1223,8 @@
 
 <details open><summary>Example: \(f(t)=\frac{1}{t^2+t}\), \(1\le t\le4\), \(n=3\)</summary><div class="body">
 <p>\(a=1,\ b=4,\ n=3\), so \(\Delta t=\frac{4-1}{3}=1\). Left endpoints: \(t_0=1,\ t_1=2,\ t_2=3\).</p>
-<p>Your prof wrote \(t_3=4\to f(4)=\frac1{20}\) and then <b>crossed it out</b>: \(t=4\) is the right end, so it's not used.</p>
+<p>Your prof first wrote a fourth point \(t_3=1+3=4\) and then <b>crossed it out</b>: \(t=4\) is the right end, so it's not used. (\(i\) only runs \(0\le i\le2\) when \(n=3\).)</p>
+<p class="note">Careful copying his handwriting: on that slide he wrote \(f(3)=\frac1{11}\) and \(f(4)=\frac1{17}\). Those are slips. \(f(3)=\frac1{9+3}=\frac1{12}\) (the typed solution on the next slide uses \(\frac1{12}\)), and \(f(4)=\frac1{16+4}=\frac1{20}\), which isn't used anyway.</p>
 \[\Delta F\approx f(1)(1)+f(2)(1)+f(3)(1)=\frac1{1^2+1}+\frac1{2^2+2}+\frac1{3^2+3}=\frac12+\frac16+\frac1{12}\]
 <div class="ex">\(\Delta F\approx\frac34\)</div>
 </div></details>
@@ -1335,7 +1374,7 @@
 \[F(2)-F(0)=2^3-0^3=8\]
 <div class="ex">The area under \(3x^2\) from 0 to 2 is 8.</div>
 <p class="note">Your prof also wrote \(x^3+8\), \(x^3+1\), \(x^3-20\) next to this: all of them have derivative \(3x^2\), and the constant cancels in \(F(2)-F(0)\). That's the answer to the last exercise in the <a href="#" onclick="showTab('lec4');return false;">Lec 4 tab</a>.</p>
-<div class="graphs"><div class="graph"><svg id="g5-area"></svg><div class="cap">Area under \(3x^2\) on \([0,2]\) is \(8\)</div></div></div>
+<div class="graphs"><div class="graph"><svg id="g5-area"></svg><div class="cap">Area under \(3x^2\) on \([0,2]\) is \(8\). Your prof's sketch marks the height \(3(2)^2=12\) at \(x=2\).</div></div></div>
 </div></details>
 
 <h3 class="part" id="l5-ftc">Fundamental Theorem of Calculus, Part 2</h3>
@@ -1564,6 +1603,7 @@
 
 <h3 class="part" id="l5-sheet">Cheat Sheet</h3>
 <details open><summary>Lecture 5 summary</summary><div class="body">
+<p class="note">The deck's own summary slide (slide 36) lists four things: FTC Part 2, antiderivative, indefinite integral (your prof circled the \(+C\)), and "simple DEs: solve by integrating". All four are in the table below.</p>
 <table>
   <tr><th>Tool</th><th>Formula</th></tr>
   <tr><td>FTC Part 2</td><td>\(\int_a^bf(x)\,dx=F(b)-F(a)\), \(F'=f\)</td></tr>
@@ -1585,7 +1625,7 @@
 <nav class="jump">Jump to:
   <a href="#l6-review">Review</a> · <a href="#l6-ivp">Initial value problems</a> · <a href="#l6-pw">Piecewise functions</a> · <a href="#l6-pwex">Piecewise exercises</a> · <a href="#l6-abs">Absolute value</a> · <a href="#l6-prop">Properties</a> · <a href="#l6-alg">Roots &amp; powers</a> · <a href="#l6-sheet">Cheat sheet</a>
 </nav>
-<div class="tip">Slides 2–4 review FTC Part 2, antiderivatives and simple DEs, and go over the last exercise from the <a href="#" onclick="showTab('lec5');return false;">Lec 5 tab</a>. There's <b>no "end of lecture" mark</b> in this deck. Your prof's handwriting stops at slide 22 of 33 ("Why the \(-x\)?"), and Lecture 7 opened by re-showing slides 23–26 (the \(|{-5}|\) exercise, the properties, \(|x|=\sqrt{x^2}\), \(\sqrt{(-2)^{2/3}}\)) with new notes. So slides 23–33 were really taught at the start of Lecture 7; they're all solved here, and the notes your prof wrote on them in Lec 7 are included.</div>
+<div class="tip">Slides 2–4 review FTC Part 2, antiderivatives and simple DEs, and go over the last exercise from the <a href="#" onclick="showTab('lec5');return false;">Lec 5 tab</a>. There's <b>no "end of lecture" mark</b> in this deck. Your prof's handwriting stops at slide 22 of 33 ("Why the \(-x\)?"), and Lecture 7 opened by re-showing slides 23–26 (the \(|{-5}|\) exercise, the properties, \(|x|=\sqrt{x^2}\), \(\sqrt{(-2)^{2/3}}\)) and slides 30–33 (the \((\sqrt x)^2\) question and the two \(\frac{\sqrt{\dots}}{x}\) simplifications) with new notes. Slides 27–29 (\((x-3)^4=5\) and \((x-2)^{2/3}=3\)) were not re-shown in Lec 7 and have no handwriting in either deck, but they're on the slides, so they're fully solved here too. The notes your prof wrote on the re-shown slides in Lec 7 are included.</div>
 <div class="focus"><b>🎯 Final exam focus</b><ul>
   <li>Problem solving: solve an <b>initial value problem</b>: integrate (with \(+C\)), plug in the initial condition, solve for \(C\), write the final \(y\).</li>
   <li>Problem solving: build a piecewise function from a word problem (point-slope for each linear piece) and evaluate/sketch it, minding \(\lt\) vs \(\le\) at transition points.</li>
@@ -1652,6 +1692,7 @@
 
 <details open><summary>Why piecewise?</summary><div class="body">
 <p>In many real situations, the behaviour of a quantity changes depending on the input: a light switch turns on, a car changes gears, a system crosses a threshold. In such cases, one formula may not describe the whole situation, so we divide the domain into parts and use a different formula on each part.</p>
+<p class="note">Your prof's sketches on this slide: a voltage graph that is 0 and then jumps up at the switch time (he marked \(t=2\)), and curves built from pieces \(f(x)\), \(g(x)\), \(h(x)\) joined at circled points on the axis. Those circled points are the <b>transition points</b> defined next.</p>
 </div></details>
 
 <details open><summary>Definition</summary><div class="body">
@@ -1661,6 +1702,7 @@
 <details open><summary>Example: a light switch</summary><div class="body">
 <p>When a light switch is off, no electricity flows to the bulb. At time \(t=a\) the switch is turned on and 110 V flows to the bulb. Write an equation for the voltage.</p>
 \[p(t)=\begin{cases}0 &amp; \text{if } t\lt a\\ 110 &amp; \text{if } t\ge a\end{cases}\]
+<p class="note">Your prof wrote it as \(V(t)=0\) for \(0\le t\lt a\) and \(110\) for \(t\ge a\) (starting the clock at \(t=0\)). At \(t=a\) itself the switch is on, so \(t=a\) goes with the 110 piece (\(\ge\)).</p>
 <div class="graphs"><div class="graph"><svg id="g6-switch"></svg><div class="cap">A jump at the transition point \(t=a\)</div></div></div>
 </div></details>
 
@@ -1962,6 +2004,7 @@
 <p>By Property (v):</p>
 <div class="ex">\(x\lt-\sqrt2\) or \(x\gt\sqrt2\)</div>
 <div class="tip">Don't write "\(x\gt\pm\sqrt2\)". That isn't a real statement. Your prof's path: \(x^2\gt2\xrightarrow{\text{P1}}|x|\gt\sqrt2\xrightarrow{\text{P5}}x\lt-\sqrt2\) or \(x\gt\sqrt2\).</div>
+<p class="note">Your prof also showed why "\(\sqrt{x^2}\gt\pm\sqrt2\)" is useless: the "\(-\sqrt2\)" half says \(\sqrt{x^2}\gt-\sqrt2\), which is <b>always</b> true (a square root is \(\ge0\), and \(-\sqrt2\lt0\)), so it tells you nothing. Taking square roots of \(x^2\gt2\) gives only \(|x|\gt\sqrt2\).</p>
 </div></details>
 
 <details open><summary>Example: find all \(x\) with \(3\lt x^2\le5\)</summary><div class="body">
@@ -1972,7 +2015,8 @@
 <p><b>Case 2 (\(x\ge0\)):</b> \(|x|=x\), so \(\sqrt3\lt x\le\sqrt5\).</p>
 <div class="ex">\(-\sqrt5\le x\lt-\sqrt3\) and \(\sqrt3\lt x\le\sqrt5\), i.e. \(x\in[-\sqrt5,-\sqrt3)\cup(\sqrt3,\sqrt5]\)</div>
 <div class="graphs">
-  <div class="graph"><svg id="g7-band"></svg><div class="cap">\(y=x^2\) is between 3 and 5 on two separate pieces (your prof's sketch)</div></div>
+  <div class="graph"><svg id="g7-band"></svg><div class="cap">\(y=x^2\) is between 3 and 5 on two separate pieces</div></div>
+  <div class="graph"><svg id="g7-vband"></svg><div class="cap">Your prof's sketch: \(y=|x|\) between the levels \(\sqrt3\) and \(\sqrt5\). The V crosses that band twice, giving the two pieces.</div></div>
 </div>
 <p class="note">Watch the endpoints: \(\le5\) keeps \(\pm\sqrt5\) (closed), and \(\gt3\) drops \(\pm\sqrt3\) (open). In Case 1, multiplying by \(-1\) flips both signs, so the "\(\le\)" moves to the \(-\sqrt5\) end.</p>
 </div></details>
@@ -2033,6 +2077,9 @@
 <details open><summary>Why approximate?</summary><div class="body">
 <p>Some important integral functions <b>cannot</b> be written with an explicit formula, for example the error function and the Sine integral function:</p>
 \[\operatorname{erf}(x)=\int_0^x\frac{2}{\sqrt\pi}e^{-t^2}\,dt\qquad\qquad\operatorname{Si}(x)=\int_0^x\frac{\sin t}{t}\,dt\]
+<div class="graphs">
+  <div class="graph"><svg id="g7-bell"></svg><div class="cap">Your prof's sketch: the integrand of erf is a bell curve, \(\frac{2}{\sqrt\pi}e^{-t^2}\). \(\operatorname{erf}(x)\) is the shaded area from 0 to \(x\) (here \(x=1\)), but there's no formula for its antiderivative.</div></div>
+</div>
 <p>For these we can only <b>approximate</b> the value, using the Left Riemann Sum from Section 1.2.1.</p>
 <div class="tip"><b>Left Riemann Sum recipe</b> for \(f(b)=\int_a^b g(t)\,dt\) with \(n\) subdivisions:
 <ol>
@@ -2255,9 +2302,11 @@
 <details class="sol"><summary>Show solution</summary><div class="body">
 <p><b>(a)</b> \(h=\sqrt x\), \(h'=\frac{1}{2\sqrt x}\).</p>
 \[f'(x)=(\sqrt x)^2\cdot\frac{1}{2\sqrt x}=\frac{x}{2\sqrt x}=\frac{\sqrt x}{2}\]
+<p class="note">Your prof stopped at \(\frac{x}{2\sqrt x}\). Both forms are correct: \(\frac{x}{\sqrt x}=\sqrt x\) for \(x\gt0\).</p>
 <p class="note">\((\sqrt x)^2=x\) with no absolute value, since \(\sqrt x\cdot\sqrt x=x\) for \(x\ge0\) (Lecture 7 exercise).</p>
 <p><b>(b)</b> \(h=x^2+x\), \(h'=2x+1\).</p>
 \[f'(x)=(2x+1)\sqrt{2(x^2+x)^2+(x^2+x)}\]
+<p class="note">Your prof started expanding the inside: \(2(x^2+x)^2=2(x^4+2x^3+x^2)\), so the root is \(\sqrt{2x^4+4x^3+3x^2+x}\). Leaving it unexpanded is fine.</p>
 <p><b>(c)</b> \(h=e^{x^2}\), \(h'=2xe^{x^2}\).</p>
 \[f'(x)=e^{x^2}\sin\left(e^{x^2}\right)\cdot2xe^{x^2}=2x\,e^{2x^2}\sin\left(e^{x^2}\right)\]
 <p class="note">\(e^{x^2}\cdot e^{x^2}=e^{2x^2}\). Your prof warned: \(e^{x^2}\ne e^{2x}\).</p>
@@ -2379,6 +2428,9 @@
 <p>then \(f\) is <b>not</b> invertible on that interval (the inverse would have to send one \(y\) to two \(x\)'s).</p>
 <div class="tip"><b>Horizontal Line Test.</b> \(f\) is invertible on an interval \(I\) if every horizontal line crosses the graph <b>at most once</b> on \(I\).</div>
 <p class="note">Your prof contrasted this with the vertical line test: a sideways S-curve fails the vertical test (not a function at all). A curve that goes up, down, then up fails the horizontal test (a function, but not invertible).</p>
+<div class="graphs">
+  <div class="graph"><svg id="g9-updown"></svg><div class="cap">Like your prof's sketch: a curve that goes up, down, up. The dashed line hits it at \(x_1\) and \(x_2\) (and a third point), so \(f(x_1)=f(x_2)\) with \(x_1\ne x_2\): a function, but <b>not</b> invertible on this interval</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: \(f(x)=x^2\) is not invertible on \([-2,2]\)</summary><div class="body">
@@ -2993,6 +3045,7 @@
 <h3 class="part" id="l11-scales">Logarithmic Scales</h3>
 
 <details open><summary>Why log scales?</summary><div class="body">
+<p class="note">Your prof's opening sketch (slide 34): a quantity plotted against temperature \(T\) from about \(-273\)°C up to about 1500°C, whose values climb to around \(10^8\). On an ordinary axis the small values all get squashed against zero; that's the problem a log scale fixes. (The axis label is hard to read; it looks like "mobility".)</p>
 <p>Some quantities vary over an enormous range. Hydrogen ion concentrations, for example, run from about \(10^{-1}\) to \(10^{-13}\). A log scale compresses that range into something manageable:</p>
 \[\text{pH}=-\log_{10}[\text{H}^+]\]
 <p>so \([\text{H}^+]=10^{-1}\) gives pH 1, and \(10^{-13}\) gives pH 13. Common log scales: pH, decibels, the Richter scale, and radiant energy flux (star brightness).</p>
@@ -3095,6 +3148,10 @@
   <tr><td>IV \(\left(\frac{3\pi}2,2\pi\right)\)</td><td>\(\cos,\sec\)</td><td>\(\sin,\tan,\csc,\cot\)</td></tr>
 </table>
 <p class="note">Memory aid: "All Students Take Calculus" (Q I: All, Q II: Sin, Q III: Tan, Q IV: Cos).</p>
+<p class="note">Your prof's sketch on this slide also showed where tan and cot "live" on the unit circle: extend the angle's ray until it hits the vertical tangent line \(x=1\); the height there is \(\tan\theta\) (that's where the name <i>tangent</i> comes from). Where the ray hits the horizontal line \(y=1\), the \(x\)-value is \(\cot\theta\). He marked the signs too: above the \(x\)-axis \(\sin\gt0\), below it \(\sin\lt0\); right of the \(y\)-axis \(\cos\gt0\), left of it \(\cos\lt0\).</p>
+<div class="graphs">
+  <div class="graph"><svg id="g12-tanline"></svg><div class="cap">Point \((\cos\theta,\sin\theta)\) on the unit circle. The ray meets \(x=1\) at height \(\tan\theta\) and meets \(y=1\) at \(x=\cot\theta\) (here \(\theta\approx34^\circ\))</div></div>
+</div>
 </div></details>
 
 <h3 class="part" id="l12-basic">Basic Angles in Any Quadrant</h3>
@@ -3294,6 +3351,7 @@
   <tr><td>One ratio given, find another</td><td>triangle → Pythagoras → sign from quadrant</td></tr>
   <tr><td>Solve on \([0,2\pi]\)</td><td>identity, factor, solve each factor; for \(\sin2x\) use \(2x\in[0,4\pi]\)</td></tr>
 </table>
+<p><b>Slide summary:</b> (1) in calculus, angles are in radians; (2) on the unit circle \(\cos\theta=x\), \(\sin\theta=y\); (3) basic angles in other quadrants: reference angle + correct sign; (4) non-standard angles: draw a triangle, use the quadrant for signs, apply Pythagoras.</p>
 <p>\(\sin^2x+\cos^2x=1\), \(\ \sec^2x=\tan^2x+1\), \(\ \sin2x=2\sin x\cos x\), \(\ \cos2x=\cos^2x-\sin^2x\).</p>
 <div class="tip"><b>Common mistakes:</b> forgetting the sign from the quadrant (the Pythagorean root is always positive, but a leg may be negative); mixing up sec/csc pairs; dividing by \(\cos x\) and losing solutions; only listing one turn when the angle is \(2x\); missing the endpoint solutions \(0\) and \(2\pi\).</div>
 </div></details>
@@ -3315,10 +3373,10 @@
 <h3 class="part" id="l13-review">Review: Solving a Trig Equation</h3>
 
 <details open><summary>Example: all \(x\) in \([0,2\pi]\) with \(\sin x\cos x=\frac{\sqrt3}{4}\)</summary><div class="body">
-<p>Use the double-angle identity \(\sin(2x)=2\sin x\cos x\). Multiply the equation by 2:</p>
+<p>Use the double-angle identity \(\sin(2x)=2\sin x\cos x\), so \(\sin x\cos x=\frac12\sin(2x)\). Your prof wrote the equation as \(\frac12\sin(2x)=\frac{\sqrt3}{4}\). Multiply by 2:</p>
 \[2\sin x\cos x=\frac{\sqrt3}{2}\quad\Longrightarrow\quad\sin(2x)=\frac{\sqrt3}{2}\]
 <p><b>Change the interval.</b> Since \(0\le x\le2\pi\), we get \(0\le 2x\le4\pi\). So we need <b>two</b> trips around the unit circle.</p>
-<p>Sine is \(\frac{\sqrt3}{2}\) (positive, so Q1 and Q2) at \(\frac\pi3\) and \(\frac{2\pi}3\). Add \(2\pi\) for the second trip:</p>
+<p>\(\sin(2x)=\frac{\sqrt3}{2}&gt;0\), so \(2x\) is in Q1 or Q2. Sine is \(\frac{\sqrt3}{2}\) at \(\frac\pi3\) and \(\frac{2\pi}3\). Add \(2\pi\) for the second trip:</p>
 \[2x=\frac\pi3,\ \frac{2\pi}3,\ \frac{7\pi}3,\ \frac{8\pi}3\]
 <p>Divide by 2:</p>
 <div class="ex">\(x=\dfrac\pi6,\ \dfrac\pi3,\ \dfrac{7\pi}6,\ \dfrac{4\pi}3\)</div>
@@ -3346,7 +3404,8 @@
   <li>Period: \(\pi\) (not \(2\pi\)).</li>
   <li>Range: \((-\infty,\infty)\).</li>
   <li>Increasing on each piece \(\left(-\frac\pi2+k\pi,\ \frac\pi2+k\pi\right)\).</li>
-  <li>Vertical asymptotes at \(x=-\frac\pi2+k\pi\) (the same lines as \(x=\frac\pi2+k\pi\)).</li>
+  <li>Vertical asymptotes at \(x=-\frac\pi2+k\pi\) (the same lines as \(x=\frac\pi2+k\pi\)). Your prof labelled them on the graph: \(k=0\) gives \(-\frac\pi2\), \(k=1\) gives \(\frac\pi2\), \(k=2\) gives \(\frac{3\pi}2\).</li>
+  <li>Near each asymptote: tan goes up to \(+\infty\) on the left side and comes up from \(-\infty\) on the right side. One period is the gap between two asymptotes, e.g. from \(\frac\pi2\) to \(\frac{3\pi}2\).</li>
 </ul>
 <div class="graphs">
   <div class="graph"><svg id="g13-tan"></svg><div class="cap">\(\tan x\): goes to \(+\infty\) at the left side of each asymptote and comes up from \(-\infty\) on the right.</div></div>
@@ -3380,7 +3439,9 @@
 <p>The first peak is where \(3\theta=\frac\pi2\), so \(\theta=\frac\pi6\). There \(f=2(1)+1=3\). The first trough is at \(3\theta=\frac{3\pi}2\), so \(\theta=\frac\pi2\), where \(f=-2+1=-1\).</p>
 <div class="graphs">
   <div class="graph"><svg id="g13-steps"></svg><div class="cap">\(\sin3\theta\) (grey dashed), \(2\sin3\theta\) (orange), \(2\sin3\theta+1\) (blue). Dashed line: the average \(y=1\).</div></div>
+  <div class="graph"><svg id="g13-vs"></svg><div class="cap">Your prof's Desmos comparison: \(y=\sin\theta\) (orange, 1 wave on \([0,2\pi]\)) vs \(y=2\sin3\theta+1\) (blue, 3 waves, from \(-1\) to 3)</div></div>
 </div>
+<p class="note">In class your prof drew all four curves on one set of axes: \(\sin\theta\), \(\sin3\theta\), \(2\sin3\theta\) and \(2\sin3\theta+1\). Key marks: \(\sin3\theta\) peaks at \(\theta=\frac\pi6\) (height 1), \(2\sin3\theta\) peaks there at height 2, and \(2\sin3\theta+1\) at height 3. The first trough of \(2\sin3\theta+1\) is at \(\theta=\frac\pi2\), height \(-1\).</p>
 </div></details>
 
 <details open><summary>Exercise: sketch one period of \(f(\theta)=3\cos\left(\frac\theta2\right)-1\)</summary><div class="body">
@@ -3429,6 +3490,9 @@
 <p>Your prof's handwritten shortcuts:</p>
 \[\text{amp}=\text{max}-\text{avg}\qquad\text{avg}=\text{max}-\text{amp}\]
 <p class="note">Also useful: \(\text{avg}=\frac{\text{max}+\text{min}}{2}\) and \(\text{amp}=\frac{\text{max}-\text{min}}{2}\).</p>
+<div class="graphs">
+  <div class="graph"><svg id="g13-quant"></svg><div class="cap">The slide's picture: max and min (dashed), the average line halfway between, the amplitude (average up to max), and the period (peak to next peak)</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: max, min, average, amplitude, period of \(f(x)=4\cos\left(\frac x2\right)+3\)</summary><div class="body">
@@ -3507,6 +3571,9 @@
 \[\tan\theta=\frac{\text{opp}}{\text{adj}}=\frac{y}{200}\quad\Longrightarrow\quad y(\theta)=200\tan\theta\]
 \[y\left(\tfrac\pi3\right)=200\tan\tfrac\pi3=200\sqrt3\]
 <div class="ex">\(y=200\tan\theta\). At \(\theta=\frac\pi3\), the balloon is \(200\sqrt3\approx346.4\) m high.</div>
+<div class="graphs">
+  <div class="graph"><svg id="g13-balloon"></svg><div class="cap">Observer at the left, 200 m from the launch site. The balloon's height \(y\) is the side opposite \(\theta\). Drawn at \(\theta=\frac\pi3\), so \(y=200\sqrt3\).</div></div>
+</div>
 </div></details>
 
 <h3 class="part" id="l13-exer">Modelling Exercises</h3>
@@ -3546,6 +3613,9 @@
 <p>The ladder is the hypotenuse (3 m). The distance \(d\) from the wall is the side next to \(\theta\).</p>
 \[\cos\theta=\frac{\text{adj}}{\text{hyp}}=\frac{d}{3}\quad\Longrightarrow\quad d(\theta)=3\cos\theta\]
 <div class="ex">\(d(\theta)=3\cos\theta\), for \(0&lt;\theta&lt;\frac\pi2\)</div>
+<div class="graphs">
+  <div class="graph"><svg id="g13-ladder"></svg><div class="cap">The slide's triangle: ladder (hypotenuse) 3 m, angle \(\theta\) at the floor, distance from the wall \(d=3\cos\theta\) along the floor</div></div>
+</div>
 <p class="note">Your prof solved this at the start of Lecture 14.</p>
 </div></details>
 </div></details>
@@ -3602,6 +3672,10 @@
   <tr><td>\(\tan\left(-\frac{3\pi}2+x\right)\)</td><td>\(n=-3\) odd → cot. Q2, tan \(-\)</td><td>\(-\cot x\)</td></tr>
 </table>
 <p class="note">For the last one: \(-\frac{3\pi}{2}\) points the same way as \(\frac\pi2\) (straight up). Adding a small \(x\) moves into Q2, where tan is negative.</p>
+<p><b>Check with graphs</b> (your prof's sketch): \(\frac\pi2-x=-\left(x-\frac\pi2\right)\). So \(\sin\left(\frac\pi2-x\right)\) is the sine graph shifted right by \(\frac\pi2\) and then flipped left-right. The result lands exactly on the cosine graph: \(\sin\left(\frac\pi2-x\right)=\cos x\).</p>
+<div class="graphs">
+  <div class="graph"><svg id="g14-cofunc"></svg><div class="cap">\(\sin x\) (orange dashed) and \(\cos x=\sin\left(\frac\pi2-x\right)\) (blue). Cosine is sine moved left by \(\frac\pi2\): both reach 1, but cos does it at \(x=0\), sin at \(x=\frac\pi2\).</div></div>
+</div>
 </div></details>
 
 <details open><summary>Even and odd identities</summary><div class="body">
@@ -3692,6 +3766,7 @@
 \[\text{If } 0\le\theta\le\pi \text{ and } \cos\theta=x, \text{ then } \arccos x=\theta.\]
 <div class="graphs">
   <div class="graph"><svg id="g14-arccos"></svg><div class="cap">\(y=\arccos x\): from \((-1,\pi)\) down to \((1,0)\), through \(\left(0,\frac\pi2\right)\)</div></div>
+  <div class="graph"><svg id="g14-cosres"></svg><div class="cap">The slide's left picture: \(x=\cos\theta\) on \([0,\pi]\) only. It's decreasing there (passes the Horizontal Line Test) and still hits every value from 1 down to \(-1\).</div></div>
 </div>
 <div class="tip"><b>Notation:</b> \(\cos^{-1}x=\arccos x\), but \(\frac{1}{\cos x}=\sec x\).</div>
 </div></details>
@@ -3737,6 +3812,7 @@
 \[\text{If } -\tfrac\pi2&lt;\theta&lt;\tfrac\pi2 \text{ and } \tan\theta=x, \text{ then } \arctan x=\theta.\]
 <div class="graphs">
   <div class="graph"><svg id="g14-arctan"></svg><div class="cap">\(y=\arctan x\): horizontal asymptotes \(y=\pm\frac\pi2\)</div></div>
+  <div class="graph"><svg id="g14-tanres"></svg><div class="cap">The slide's left picture: \(x=\tan\theta\) on \(\left(-\frac\pi2,\frac\pi2\right)\), with vertical asymptotes at \(\pm\frac\pi2\). Swapping the axes turns these into arctan's horizontal asymptotes.</div></div>
 </div>
 <div class="tip"><b>Notation:</b> \(\tan^{-1}x=\arctan x\), but \(\frac{1}{\tan x}=\cot x\).</div>
 </div></details>
@@ -3778,11 +3854,17 @@
 <p>\(\theta=\arctan7\), so \(\tan\theta=\frac71\): opposite 7, adjacent 1.</p>
 \[h^2=7^2+1^2=50,\qquad h=\sqrt{50}\ (h&gt;0)\]
 <div class="ex">\(\sin(\arctan7)=\dfrac{7}{\sqrt{50}}=\dfrac{7\sqrt2}{10}\approx0.990\)</div>
+<div class="graphs">
+  <div class="graph"><svg id="g14-tri1"></svg><div class="cap">The slide's triangle: angle \(\theta\), adjacent 1, opposite 7, hypotenuse \(h=\sqrt{50}\)</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: \(\cos\left(\arctan\frac13\right)\)</summary><div class="body">
 <p>\(\tan\theta=\frac13\): opposite 1, adjacent 3. \(h^2=3^2+1^2=10\), so \(h=\sqrt{10}\).</p>
-<div class="ex">\(\cos\left(\arctan\frac13\right)=\dfrac{3}{\sqrt{10}}\)</div>
+<div class="ex">\(\cos\left(\arctan\frac13\right)=\dfrac{3}{\sqrt{10}}=\dfrac{3\sqrt{10}}{10}\approx0.949\)</div>
+<div class="graphs">
+  <div class="graph"><svg id="g14-tri2"></svg><div class="cap">Adjacent 3, opposite 1, hypotenuse \(\sqrt{10}\). \(\theta=\arctan\frac13\) is in Q1, so cos is positive.</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: \(\sin\left(\arccos\left(-\frac14\right)\right)\)</summary><div class="body">
@@ -3790,6 +3872,9 @@
 \[4^2=(-1)^2+o^2\ \Rightarrow\ o^2=15\ \Rightarrow\ |o|=\sqrt{15}\]
 <p>\(\theta\in[0,\pi]\), where sine is positive. So \(o=+\sqrt{15}\).</p>
 <div class="ex">\(\sin\left(\arccos\left(-\frac14\right)\right)=\dfrac{\sqrt{15}}{4}\)</div>
+<div class="graphs">
+  <div class="graph"><svg id="g14-tri3"></svg><div class="cap">\(\theta=\arccos\left(-\frac14\right)\) is in Q2. The triangle has horizontal side \(-1\) (to the left), hypotenuse 4, and vertical side \(o=\sqrt{15}\) going <b>up</b>, so sine is positive.</div></div>
+</div>
 <div class="tip"><b>Sign check:</b> arcsin and arctan give angles in Q4/Q1, where <b>cos ≥ 0</b>. arccos gives angles in Q1/Q2, where <b>sin ≥ 0</b>.</div>
 </div></details>
 
@@ -4118,6 +4203,23 @@
 
 <h3 class="part" id="l16-review">Review: Antiderivatives of Trig Functions</h3>
 
+<details open><summary>Quick recap of slides 1–4 (derivative tables, chain-rule forms)</summary><div class="body">
+<p>Full worked versions are in the <a href="#" onclick="showTab('lec15');return false;">Lec 15 tab</a>. Your prof's handwritten chain-rule forms, with \(u=u(x)\):</p>
+<table>
+  <tr><th>Function</th><th>Derivative</th></tr>
+  <tr><td>\(\sin(u)\)</td><td>\(u'\cos(u)\)</td></tr>
+  <tr><td>\(\cos(u)\)</td><td>\(-u'\sin(u)\)</td></tr>
+  <tr><td>\(\tan(u)\)</td><td>\(u'\sec^2(u)\)</td></tr>
+  <tr><td>\(\arcsin(u)\)</td><td>\(\dfrac{u'}{\sqrt{1-u^2}}\)</td></tr>
+  <tr><td>\(\arccos(u)\)</td><td>\(\dfrac{-u'}{\sqrt{1-u^2}}\)</td></tr>
+  <tr><td>\(\arctan(u)\)</td><td>\(\dfrac{u'}{1+u^2}\)</td></tr>
+</table>
+<p><b>Review example:</b> \(h(x)=x\arcsin x+\sqrt{1-x^2}\). Product rule on the first term, chain rule on \((1-x^2)^{1/2}\):</p>
+\[h'(x)=\arcsin x+\frac{x}{\sqrt{1-x^2}}+\frac{-2x}{2\sqrt{1-x^2}}=\arcsin x+\frac{x}{\sqrt{1-x^2}}-\frac{x}{\sqrt{1-x^2}}\]
+<div class="ex">\(h'(x)=\arcsin x\)</div>
+<p><b>Review example:</b> all solutions of \(y'=\sec^2x\): \(y=\int\sec^2x\,dx=\tan x+C\).</p>
+</div></details>
+
 <details open><summary>The full table from slide 5 (memorize)</summary><div class="body">
 <table>
   <tr><td>\(\int\sin x\,dx=-\cos x+C\)</td><td>\(\int\cos x\,dx=\sin x+C\)</td></tr>
@@ -4260,7 +4362,7 @@
 
 <details open><summary>The formula</summary><div class="body">
 <p>For an implicit curve, the point of tangency must give <b>both</b> coordinates, \((a,b)\). First find \(y'\) implicitly, then substitute \(x=a\), \(y=b\) to get the slope.</p>
-<p>Before, for \(y=f(x)\): \(y=f(a)+f'(a)(x-a)\), where \(f(a)=b\) is the \(y\)-value. Now:</p>
+<p>Before, for \(y=f(x)\): \(y=f(a)+f'(a)(x-a)\), where \(a\) is the \(x\)-value of the point and \(f(a)=b\) is the \(y\)-value. (Your prof's example: at the point \((3,5)\), \(a=3\) and \(f(a)=b=5\).) Now:</p>
 <div class="ex">\(y=b+y'(a,b)\,(x-a)\)</div>
 </div></details>
 
@@ -4369,7 +4471,10 @@
 <p>Now write \(\cos y\) in terms of \(x\). Your prof showed two ways.</p>
 <p><b>Way 1 (identity).</b> \(\sin^2y+\cos^2y=1\), so \(\cos y=\pm\sqrt{1-\sin^2y}=\pm\sqrt{1-x^2}\).</p>
 <p><b>Way 2 (triangle).</b> Hypotenuse 1, opposite side \(x\). Then \(1^2=x^2+a^2\), so the adjacent side is \(|a|=\sqrt{1-x^2}\) and \(\cos y=\frac{a}{1}\).</p>
-<p><b>Sign:</b> \(y\in\left[-\frac\pi2,\frac\pi2\right]\), where \(\cos y\ge0\). So take the \(+\) root: \(\cos y=\sqrt{1-x^2}\).</p>
+<div class="graphs">
+  <div class="graph"><svg id="g17-tri"></svg><div class="cap">The slide's triangle: angle \(y\), hypotenuse 1, opposite side \(x\) (so \(\sin y=x\)), adjacent side \(a=\sqrt{1-x^2}\) (so \(\cos y=\frac{a}{1}\))</div></div>
+</div>
+<p><b>Sign:</b> \(y\in\left[-\frac\pi2,\frac\pi2\right]\) (Q4 and Q1 of the unit circle, as your prof circled), where \(\cos y\ge0\). So take the \(+\) root: \(\cos y=\sqrt{1-x^2}\). Then \(y'=\frac{1}{\cos y}=\sec y=\frac{1}{\sqrt{1-x^2}}\).</p>
 <div class="ex">\(\dfrac{d}{dx}\arcsin x=\dfrac{1}{\sqrt{1-x^2}}\)</div>
 </div></details>
 
@@ -4495,6 +4600,15 @@
 
 <h3 class="part" id="l18-review">Review: Logarithmic Differentiation</h3>
 
+<details open><summary>Review of Lecture 17 (3 points)</summary><div class="body">
+<ol>
+  <li>Derivatives of inverse functions can be found with implicit differentiation.</li>
+  <li>Logarithmic differentiation is useful when <b>both</b> the base and the exponent depend on the variable: \(y=f(x)^{g(x)}\).</li>
+  <li>Log properties can simplify complicated products, quotients and powers <b>before</b> you differentiate.</li>
+</ol>
+<p class="note">Full details are in the <a href="#" onclick="showTab('lec17');return false;">Lec 17 tab</a>.</p>
+</div></details>
+
 <details><summary>Example: differentiate \(y=(\sin x)^{\ln x}\)</summary><div class="body">
 <p>Both the base and the exponent contain \(x\), so use <b>logarithmic differentiation</b>.</p>
 <ol>
@@ -4543,6 +4657,11 @@
 <div class="tip">Writing \(=\infty\) is a more precise way of saying "DNE": the limit still doesn't exist as a number, but now you've described <b>how</b> it fails.</div>
 <p><b>Known examples:</b> \(\displaystyle\lim_{x\to0^+}\ln x=-\infty\) and \(\displaystyle\lim_{x\to\frac{\pi}{2}^-}\tan x=\infty\).</p>
 <div class="graphs">
+  <div class="graph"><svg id="g18-ln"></svg><div class="cap">\(y=\ln x\): as \(x\to0^+\) the graph drops down the \(y\)-axis, so \(\lim_{x\to0^+}\ln x=-\infty\)</div></div>
+  <div class="graph"><svg id="g18-tan"></svg><div class="cap">\(y=\tan x\): just left of \(\frac{\pi}{2}\) it shoots up, so \(\lim_{x\to\frac{\pi}{2}^-}\tan x=\infty\) (and \(-\infty\) from the right)</div></div>
+</div>
+<p class="note">The prof's side note: the same symbols work from the right. For example \(\lim_{x\to a^+}f(x)=\infty\) or \(\lim_{x\to a^+}f(x)=-\infty\).</p>
+<div class="graphs">
   <div class="graph"><svg id="g18-ex3" viewBox="0 0 320 170"></svg><div class="cap">Example 3: vertical asymptote at \(x=2\)</div></div>
 </div>
 <table>
@@ -4586,6 +4705,7 @@
   <tr><td>\(\lim_{x\to1^+}\)</td><td>\(3-x^2\)</td><td>\(3-1=2\)</td></tr>
 </table>
 <p class="note">\(f(1)\) is undefined (no piece includes \(x=1\)), yet both one-sided limits at 1 equal 2.</p>
+<div class="tip"><b>Prof's trick for picking the piece:</b> think of a number just on that side. \(-1^-\) is like \(-1.1\) (so \(x\le-1\), first piece); \(-1^+\) is like \(-0.9\) (middle piece); \(1^-\) is like \(0.9\) (middle piece); \(1^+\) is like \(1.1\) (last piece). In the same way \(2^-\approx1.9\), \(0^+\approx0.1\), \(0^-\approx-0.1\).</div>
 </div></details>
 
 <h3 class="part" id="l18-forms">Determinate Forms</h3>
@@ -4609,6 +4729,7 @@ Not on this list: \(\frac00\), \(\frac{\infty}{\infty}\), \(\infty-\infty\), \(0
 <details open><summary>2. Worked examples</summary><div class="body">
 <h4>\(\displaystyle\lim_{x\to1^-}\frac{x+1}{x-1}\)</h4>
 <p>\(x+1\to2\). For \(x&lt;1\), \(x-1\to0^-\). Form \(\frac{L}{0^-}\) with \(L&gt;0\).</p>
+<p class="note">Check with numbers (prof's note): at \(x=0.9999\), the top is \(1.9999\) and the bottom is \(-0.0001\), so the fraction is about \(-19999\). Positive over a tiny negative is a huge negative number.</p>
 <div class="ex">\(=-\infty\)</div>
 <h4>\(\displaystyle\lim_{x\to1^+}\frac{5}{x-1}\)</h4>
 <p>\(5\to5\), \(x-1\to0^+\). Form \(\frac{L}{0^+}\) with \(L&gt;0\).</p>
@@ -4618,9 +4739,11 @@ Not on this list: \(\frac00\), \(\frac{\infty}{\infty}\), \(\infty-\infty\), \(0
 <div class="ex">\(=-\infty\)</div>
 <h4>\(\displaystyle\lim_{x\to0^+}x^{1/x}\)</h4>
 <p>\(x\to0^+\) and \(\frac1x\to\infty\). Form \(0^\infty\): bigger and bigger powers of tiny positive numbers shrink toward 0.</p>
+<p class="note">Check: at \(x=0.1\), \(x^{1/x}=0.1^{10}=10^{-10}\), already tiny.</p>
 <div class="ex">\(=0\)</div>
 <h4>\(\displaystyle\lim_{x\to0^+}\frac{x}{\ln x}\)</h4>
-<p>\(x\to0^+\) and \(\ln x\to-\infty\). Form \(\frac{0}{-\infty}\).</p>
+<p>\(x\to0^+\) and \(\ln x\to-\infty\) (see the \(\ln x\) graph above). Form \(\frac{0}{-\infty}\): a tiny number divided by a huge one.</p>
+<p class="note">Check: at \(x=0.01\), \(\frac{0.01}{\ln 0.01}=\frac{0.01}{-4.605}\approx-0.0022\); at \(x=0.001\) it is about \(-0.00014\). The values approach 0 (from below).</p>
 <div class="ex">\(=0\)</div>
 </div></details>
 
@@ -4690,10 +4813,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 </div></details>
 
 <details open><summary>D. Two-sided limits</summary><div class="body">
-<p><b>(a)</b> \(\displaystyle\lim_{x\to1}(x^3+2x^2)\) &nbsp; <b>(b)</b> \(\displaystyle\lim_{x\to1}\frac{2x}{x+1}\)</p>
+<p><b>(a)</b> \(\displaystyle\lim_{x\to1}(x^3+2x^2)\) &nbsp; <b>(b)</b> \(\displaystyle\lim_{x\to1}\frac{2^x}{x+1}\)</p>
 <details class="sol"><summary>Show solution</summary><div class="body">
 <p>(a) Direct substitution: \(1+2=3\).</p>
-<p>(b) Direct substitution: \(\frac{2}{2}=1\).</p>
+<p>(b) Direct substitution: \(\frac{2^1}{1+1}=\frac{2}{2}=1\).</p>
 </div></details>
 <p><b>(c)</b> \(\displaystyle\lim_{x\to-3}\sqrt{|2+x|}\) &nbsp; <b>(d)</b> \(\displaystyle\lim_{x\to2}\frac{|x-3|}{x-2}\)</p>
 <details class="sol"><summary>Show solution</summary><div class="body">
@@ -4759,6 +4882,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td><b>Hole</b></td><td>\(f(x)=\dfrac{x^2-1}{x-1}\) at \(x=1\)</td><td>\(x=1\) isn't in the domain, so \(f(1)\) doesn't exist. <b>\(a\) must be in the domain.</b></td></tr>
   <tr><td><b>Jump</b></td><td>\(f(x)=\begin{cases}2x^3-1, &amp; x&lt;1\\ x-1, &amp; x\ge1\end{cases}\) at \(x=1\)</td><td>\(f(1)\) exists, but \(\lim_{x\to1^-}f(x)=1\ne0=\lim_{x\to1^+}f(x)\). The two sides don't meet.</td></tr>
 </table>
+<div class="graphs">
+  <div class="graph"><svg id="g19-hole"></svg><div class="cap">Hole: \(\frac{x^2-1}{x-1}\) looks like \(y=x+1\), but \(x=1\notin\) domain (open circle at \((1,2)\))</div></div>
+  <div class="graph"><svg id="g19-jump"></svg><div class="cap">Jump: left piece heads to 1 (open circle), right piece starts at \(f(1)=0\) (filled dot)</div></div>
+</div>
 </div></details>
 
 <details open><summary>2. Definition of continuity</summary><div class="body">
@@ -4872,8 +4999,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 
 <details open><summary>Basic continuous functions and the continuity theorems</summary><div class="body">
 <p>These are continuous <b>everywhere on their domains</b>: constants, powers, polynomials, rational functions, exponentials, logarithms, absolute value, and trig functions. So you only need special care where the <b>formula changes</b> or where the function <b>isn't defined</b>.</p>
-<p><b>Theorem 1:</b> if \(f\) and \(g\) are continuous at \(a\), so are \(f+g\), \(f-g\), \(cf\), \(fg\), and \(\frac fg\) (if \(g(a)\ne0\)).</p>
+<p><b>Theorem 1:</b> if \(f\) and \(g\) are continuous at \(a\), so are \(f+g\), \(f-g\), \(cf\) (or \(cg\)) for any constant \(c\), \(fg\), and \(\frac fg\) (if \(g(a)\ne0\)).</p>
 <p><b>Theorem 2:</b> if \(g\) is continuous at \(a\) and \(f\) is continuous at \(g(a)\), then \(f(g(x))\) is continuous at \(a\). Compositions of continuous functions stay continuous wherever they're defined.</p>
+<p class="note">Prof's example for Theorem 2: is \(\sin(x^2)\) continuous at \(a=2\)? Take \(g(x)=x^2\) (continuous at 2, with \(g(2)=4\)) and \(f(x)=\sin x\) (continuous at 4, in fact everywhere). So \(f(g(x))=\sin(x^2)\) is continuous at 2.</p>
 <div class="ex"><b>Example:</b> \(f(x)=(x^2-\sin x)e^x\) is continuous at \(x=0\), because \(x^2\), \(\sin x\) and \(e^x\) are all continuous there, and differences and products of continuous functions are continuous.</div>
 </div></details>
 
@@ -5777,7 +5905,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>\(\displaystyle\lim_{x\to\infty}x\sin\left(\frac1x\right)\)</td><td>\(1\)</td></tr>
   <tr><td>\(\displaystyle\lim_{x\to0^+}xe^{1/x}\)</td><td>\(\infty\)</td></tr>
 </table>
-<p>So \(0\cdot\infty\) is indeterminate. The fix is to rewrite the product as a quotient that we already know how to handle.</p>
+<p>So \(0\cdot\infty\) is indeterminate (and so is \(0\cdot(-\infty)\), as the prof added). The fix is to rewrite the product as a quotient that we already know how to handle.</p>
+<div class="graphs">
+  <div class="graph"><svg id="g23-xlnx"></svg><div class="cap">\(y=x\ln x\) (form \(0\cdot(-\infty)\)) dips below 0 but heads to \(0\) as \(x\to0^+\)</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example: which limits have an indeterminate form?</summary><div class="body">
@@ -5788,6 +5919,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>(c) \(\displaystyle\lim_{x\to0^+}\sqrt{x^3}\ln x\)</td><td>\(0\cdot(-\infty)\)</td><td><b>Indeterminate</b></td></tr>
   <tr><td>(d) \(\displaystyle\lim_{x\to\infty}0\cdot e^x\)</td><td>\(0\cdot e^x=0\) for every \(x\)</td><td>Determinate: \(0\)</td></tr>
 </table>
+<p class="note">Prof's note for (b): \(e^{-x}\to e^{-\infty}=\dfrac{1}{e^{\infty}}=0\), while \(\ln x\to\infty\) (sketch of \(\ln x\) on the slide), so the form is \(0\cdot\infty\).</p>
 <div class="tip">Your prof's note on (d): this 0 is an <b>"absolute zero"</b>, not something that's only approaching 0. Zero times any number is 0, so the limit is 0.</div>
 </div></details>
 
@@ -5795,6 +5927,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <p>For a product \(f(x)g(x)\), write either</p>
 \[f(x)g(x)=\frac{f(x)}{1/g(x)}\qquad\text{or}\qquad f(x)g(x)=\frac{g(x)}{1/f(x)}.\]
 <p>This turns \(0\cdot\infty\) into \(\frac00\) or \(\frac{\infty}{\infty}\), so L'Hospital's Rule can be used.</p>
+<p class="note">Prof's labels: with \(f\to0\) and \(g\to\infty\), the first version is \(\frac{f}{1/g}\to\frac{0}{0}\) (because \(\frac1g\to0\)); the second is \(\frac{g}{1/f}\to\frac{\infty}{\infty}\) (because \(\frac1f\to\infty\)). Both are fine for L'Hospital.</p>
 <div class="tip"><b>Which factor to move?</b> There's no single rule. Pick the version that's easier to differentiate. In practice, <b>keep \(\ln x\) in the numerator</b>, because \(\frac{1}{\ln x}\) is messy to differentiate.</div>
 </div></details>
 
@@ -5803,6 +5936,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 \[\sqrt[3]{x}\,\ln x=\frac{\ln x}{x^{-1/3}}\]
 <p>Now the form is \(\frac{-\infty}{\infty}\):</p>
 \[\lim_{x\to0^+}\frac{\ln x}{x^{-1/3}}\overset{H}{=}\lim_{x\to0^+}\frac{1/x}{-\frac13x^{-4/3}}=\lim_{x\to0^+}\left(-3x^{1/3}\right)\]
+<p class="note">The simplifying step (prof's working): \(\dfrac{1/x}{-\frac13x^{-4/3}}=\dfrac{-3}{x\cdot x^{-4/3}}=\dfrac{-3}{x^{-1/3}}=-3x^{1/3}\).</p>
 <div class="ex">\(=0\)</div>
 </div></details>
 
@@ -5968,6 +6102,15 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <div class="focus"><b>🎯 Final exam focus</b><ul><li>Problem solving: horizontal asymptotes (both \(\pm\infty\)) and vertical asymptotes (check for holes).</li><li>MC: increasing/decreasing from the sign of \(f'\).</li></ul></div>
 
 <h3 class="part" id="l24-review">Review</h3>
+<details open><summary>Review of Lecture 23 (4 points)</summary><div class="body">
+<ol>
+  <li>L'Hospital's Rule can be used only for quotient limits with the forms \(\frac00\) or \(\frac{\infty}{\infty}\).</li>
+  <li>A product with form \(0\cdot\infty\) can be rewritten as a quotient so that L'Hospital's Rule may apply.</li>
+  <li>The power forms \(0^0\), \(\infty^0\), \(1^\infty\) are indeterminate. (Prof's note on \(1^\infty\): the base is <b>approaching</b> 1 while the exponent goes to \(\infty\).)</li>
+  <li>For an indeterminate power, take ln, evaluate the resulting limit, then exponentiate at the end.</li>
+</ol>
+<p class="note">Full details and all the worked power examples are in the <a href="#" onclick="showTab('lec23');return false;">Lec 23 tab</a>.</p>
+</div></details>
 <details><summary>Determinate or indeterminate?</summary><div class="body">
 <table>
   <tr><th>Limit</th><th>Form</th><th>Verdict</th></tr>
@@ -5976,6 +6119,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>(c) \(\displaystyle\lim_{x\to\infty}x^{1/x}\)</td><td>\(\infty^0\)</td><td><b>Indeterminate</b> (it equals 1)</td></tr>
   <tr><td>(d) \(\displaystyle\lim_{x\to\infty}0\cdot e^x\)</td><td>exact 0 times a number</td><td>Determinate: \(0\)</td></tr>
 </table>
+<p class="note">Prof's working for (a): call the base \(A=1+\frac1x\). As \(x\to\infty\), \(\frac1x\to0\), so \(A\to1\) while the exponent \(x\to\infty\): form \(1^\infty\). For (c): \(x\to\infty\) and \(\frac1x\to0\), form \(\infty^0\).</p>
 <div class="tip">Your prof circled (b). The base is <b>exactly</b> 1, not something approaching 1, so \(1^x=1\) for every \(x\). Only a base that is <i>approaching</i> 1 gives the indeterminate \(1^\infty\).</div>
 </div></details>
 
@@ -6013,6 +6157,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>As \(x\to-\infty\), the form is \(\frac{1}{0^-}\), so \(f(x)\to-\infty\).</li>
 </ul>
 <div class="ex">Neither limit is finite, so there are <b>no</b> horizontal asymptotes.</div>
+<div class="graphs">
+  <div class="graph"><svg id="g24-none"></svg><div class="cap">\(y=\frac{x^3+3x}{x^2+1}\) keeps rising to the right and falling to the left: no level line to approach</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example 3: \(f(x)=\dfrac{3\ln x+2(\ln x)^2}{3(\ln x)^2-2\ln x}\): only one direction to check</summary><div class="body">
@@ -6033,7 +6180,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>(d)</td><td>\(\frac{3}{-1}=-3\)</td><td>\(-3\)</td><td>\(y=-3\)</td></tr>
   <tr><td>(e)</td><td>\(\infty\)</td><td>\(-\infty\)</td><td>None (worked in the Lec 25 review)</td></tr>
 </table>
+<p class="note">(a): \(e^{-x}=\frac{1}{e^x}\to0\) as \(x\to\infty\), but \(e^{-x}\to\infty\) as \(x\to-\infty\).</p>
 <p class="note">(d): divide by \(x^2\) to get \(\frac{3+3/x-2/x^2}{5/x^2-1}\to\frac{3}{-1}\) in both directions.</p>
+<p class="note">(e): \(\frac{x^2+5}{x}=x+\frac5x\). As \(x\to\infty\) this goes to \(\infty\); as \(x\to-\infty\) it goes to \(-\infty\).</p>
 </div></details>
 </div></details>
 
@@ -6061,6 +6210,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <p>The only possible discontinuity is \(x=2\). The left side is harmless: \(\lim_{x\to2^-}f(x)=2\). But</p>
 \[\lim_{x\to2^+}\frac{1}{2-x}=\frac{1}{0^-}=-\infty\]
 <div class="ex">One infinite side is enough: \(x=2\) is a vertical asymptote.</div>
+<div class="graphs">
+  <div class="graph"><svg id="g24-pw"></svg><div class="cap">Left of 2 the line \(y=x\) ends at the dot \((2,2)\); right of 2, \(\frac{1}{2-x}\) drops to \(-\infty\)</div></div>
+</div>
 </div></details>
 
 <details open><summary>Example 4: both kinds for \(f(x)=\dfrac{\sqrt{2x^2+1}}{3x-5}\)</summary><div class="body">
@@ -6127,7 +6279,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>Horizontal asymptotes come from <b>finite</b> limits as \(x\to\pm\infty\).</li>
   <li>Vertical asymptotes occur when at least one one-sided limit at \(x=a\) is \(\pm\infty\).</li>
   <li>Increasing/decreasing are defined on intervals by comparing \(f(a)\) and \(f(b)\).</li>
+  <li>The sign of \(f'(x)\) determines where \(f\) is increasing or decreasing.</li>
+  <li>Critical numbers are domain values where \(f'(x)=0\) or \(f'(x)\) does not exist.</li>
 </ol>
+<p class="note">Points 4 and 5 are on this deck's summary slide but were taught in Lecture 25: see the <a href="#" onclick="showTab('lec25');return false;">Lec 25 tab</a>.</p>
 </div></details>
 <details open><summary>Asymptote checklist</summary><div class="body">
 <table>
@@ -6145,12 +6300,20 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <section class="chapter" id="lec25">
 <h2>Lecture 25: The Increasing/Decreasing Test, Critical Numbers &amp; Local Extrema</h2>
 <nav class="jump">Jump to:
-  <a href="#l25-review">Review</a> · <a href="#l25-test">Inc/dec test</a> · <a href="#l25-exer1">Inc/dec exercises</a> · <a href="#l25-crit">Critical numbers</a> · <a href="#l25-local">Local extrema</a> · <a href="#l25-fdt">First Derivative Test</a> · <a href="#l25-exer3">Extrema exercises</a> · <a href="#l25-sheet">Cheat sheet</a>
+  <a href="#l25-review">Review</a> · <a href="#l25-incdec">Increasing/decreasing</a> · <a href="#l25-test">Inc/dec test</a> · <a href="#l25-exer1">Inc/dec exercises</a> · <a href="#l25-crit">Critical numbers</a> · <a href="#l25-local">Local extrema</a> · <a href="#l25-fdt">First Derivative Test</a> · <a href="#l25-exer3">Extrema exercises</a> · <a href="#l25-sheet">Cheat sheet</a>
 </nav>
 <div class="tip">Your prof marked <b>"end of lecture"</b> on slide 33 of 43, at the \(x^{1/3}\) exercise. Everything from <a href="#l25-fdt">the First Derivative Test</a> onward (slides 34–43) was covered at the start of <b>Lecture 26</b>.</div>
 <div class="focus"><b>🎯 Final exam focus</b><ul><li>Problem solving: critical numbers (\(f'=0\) or undefined, and <b>in the domain</b>), a sign chart, and inc/dec intervals.</li><li>Problem solving: the First Derivative Test for local max/min.</li></ul></div>
 
 <h3 class="part" id="l25-review">Review from Last Lecture</h3>
+
+<details open><summary>Three facts from Lecture 24</summary><div class="body">
+<ol>
+  <li>A <b>horizontal asymptote</b> comes from a <b>finite</b> limit as \(x\to\infty\) or \(x\to-\infty\). Your prof's note: always check <b>both</b> \(\lim_{x\to\infty}f(x)\) and \(\lim_{x\to-\infty}f(x)\).</li>
+  <li>A <b>vertical asymptote</b> \(x=a\) occurs if <b>at least one</b> one-sided limit is \(\pm\infty\): \(\lim_{x\to a^+}f(x)=\pm\infty\) <b>or</b> \(\lim_{x\to a^-}f(x)=\pm\infty\).</li>
+  <li>A function is <b>increasing</b> on an interval when larger \(x\)-values give larger function values, and <b>decreasing</b> when larger \(x\)-values give smaller function values (see the <a href="#l25-incdec">definition below</a>).</li>
+</ol>
+</div></details>
 
 <details><summary>Example: asymptotes of \(f(x)=\dfrac{x^2+5}{x}\)</summary><div class="body">
 <p><b>Horizontal:</b> divide the top and bottom by \(x^2\) to get \(\dfrac{1+5/x^2}{1/x}\).</p>
@@ -6159,8 +6322,34 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>As \(x\to-\infty\), the form is \(\frac{1}{0^-}\), so \(f\to-\infty\).</li>
 </ul>
 <p>Neither limit is finite, so there are no horizontal asymptotes.</p>
-<p><b>Vertical:</b> \(f\) is undefined only at \(x=0\). As \(x\to0^+\), the form is \(\frac{5}{0^+}=\infty\).</p>
+<p><b>Vertical:</b> \(f\) is undefined only at \(x=0\), so \(x=0\) is the only possible vertical asymptote. Checking one one-sided limit is enough: as \(x\to0^+\), the top \(x^2+5\to5&gt;0\) and the bottom \(x\to0^+\), so the form is \(\frac{L}{0^+}\) with \(L&gt;0\):</p>
+\[\lim_{x\to0^+}\frac{x^2+5}{x}=\infty\]
 <div class="ex">No horizontal asymptotes. Vertical asymptote \(x=0\).</div>
+</div></details>
+
+<h3 class="part" id="l25-incdec">Increasing and Decreasing Functions</h3>
+
+<details open><summary>Definition</summary><div class="body">
+<ul>
+  <li>\(f\) is <b>increasing</b> on an interval if \(f(a)&lt;f(b)\) for all \(a&lt;b\) in the interval.</li>
+  <li>\(f\) is <b>decreasing</b> on an interval if \(f(a)&gt;f(b)\) for all \(a&lt;b\) in the interval.</li>
+</ul>
+<p>In words: move right (\(a&lt;b\)). If the graph goes up, it's increasing; if it goes down, it's decreasing. Your prof's sketches show a rising curve with \(f(a)\) below \(f(b)\), and a falling curve with \(f(a)\) above \(f(b)\).</p>
+<div class="tip">Increasing and decreasing are properties of an <b>interval</b>, not of a single point.</div>
+</div></details>
+
+<details open><summary>Example: read the intervals off a graph</summary><div class="body">
+<div class="graphs">
+  <div class="graph"><svg id="g25-incex"></svg><div class="cap">Recreated from slide 8: min at \(a\), peak at \(b\), a jump down at \(c\) (● = included, ○ = excluded), bottom at \(d\)</div></div>
+</div>
+<p>Find the intervals on which \(f\) is increasing or decreasing, using the definition.</p>
+<ul>
+  <li>\(f\) is <b>decreasing</b> on \((-\infty,a]\).</li>
+  <li>\(f\) is <b>increasing</b> on \([a,b]\).</li>
+  <li>\(f\) is <b>decreasing</b> on \([b,d]\). Your prof's check: \(b&lt;d\) and \(f(d)&lt;f(b)\). The jump at \(c\) goes <b>down</b>, so the values keep falling all the way from \(b\) to \(d\).</li>
+  <li>\(f\) is <b>increasing</b> on \([d,\infty)\).</li>
+</ul>
+<p class="note">Your prof's preview of the next idea: on the rising part the tangent lines slope up (\(f'&gt;0\)), on the falling part they slope down (\(f'&lt;0\)), and at the top \(b\) the tangent is flat (\(f'=0\)). That's the <a href="#l25-test">Increasing/Decreasing Test</a>.</p>
 </div></details>
 
 <details open><summary>Exercise: increasing, decreasing or neither?</summary><div class="body">
@@ -6223,6 +6412,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>\(\sin(2x)&gt;0\) on \(\left(k\pi,k\pi+\frac{\pi}{2}\right)\), so \(f'&lt;0\) there.</li>
   <li>\(\sin(2x)&lt;0\) on \(\left(k\pi-\frac{\pi}{2},k\pi\right)\), so \(f'&gt;0\) there.</li>
 </ul>
+<p>Your prof's working for the increasing part, using the unit circle (\(\sin\theta&lt;0\) for \(-\pi&lt;\theta&lt;0\), repeating every \(2\pi\)):</p>
+\[f'(x)&gt;0\iff\sin(2x)&lt;0\iff-\pi+2k\pi&lt;2x&lt;2k\pi\iff-\frac{\pi}{2}+k\pi&lt;x&lt;k\pi\]
+<p>The decreasing part works the same way: \(\sin(2x)&gt;0\iff 2k\pi&lt;2x&lt;\pi+2k\pi\iff k\pi&lt;x&lt;k\pi+\frac{\pi}{2}\).</p>
 <div class="ex">For every integer \(k\): decreasing on \(\left[k\pi,k\pi+\frac{\pi}{2}\right]\), increasing on \(\left[k\pi-\frac{\pi}{2},k\pi\right]\).</div>
 </div></details>
 
@@ -6335,6 +6527,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>\(f(m)\) is a local minimum if \(f(m)\le f(x)\) for all \(x\) sufficiently close to \(m\).</li>
 </ul>
 <p>"Local" means you only compare with <b>nearby</b> points, not the whole domain.</p>
+<div class="graphs">
+  <div class="graph"><svg id="g25-locshape"></svg><div class="cap">Left: increasing then decreasing at \(c\), so \(f(c)\) is a local max. Right: decreasing then increasing at \(c\), so \(f(c)\) is a local min</div></div>
+</div>
+<p class="note">Your prof's wording: "\(f\) <b>has a local min at \(c\)</b>"; the local min (value) is the number \(f(c)\). The first definition only works for <b>continuous</b> functions; the general one also handles jumps (next example).</p>
 </div></details>
 
 <details open><summary>Example: a local max at a jump</summary><div class="body">
@@ -6373,6 +6569,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <h4>Example: \(f(x)=x^3\)</h4>
 <p>\(f'(x)=3x^2\), so \(f'(0)=0\) and \(x=0\) is a critical number. But \(f(x)&lt;f(0)\) for \(x&lt;0\) and \(f(x)&gt;f(0)\) for \(x&gt;0\).</p>
 <div class="ex">\(x=0\) is neither a local max nor a local min.</div>
+<div class="graphs">
+  <div class="graph"><svg id="g25-cube"></svg><div class="cap">\(y=x^3\): flat tangent at \((0,0)\), but the graph keeps rising through it</div></div>
+</div>
 </div></details>
 
 <details open><summary>Exercise: \(f(x)=x^{1/3}\) <span class="note">(where class stopped)</span></summary><div class="body">
@@ -6381,6 +6580,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <p>\(f'(x)=\frac13x^{-2/3}=\dfrac{1}{3x^{2/3}}\), which doesn't exist at \(x=0\). Since \(0\) is in the domain of \(x^{1/3}\), it's a critical number.</p>
 <p>But \(f(x)&lt;0=f(0)\) for \(x&lt;0\) and \(f(x)&gt;0\) for \(x&gt;0\), so \(f\) increases straight through 0.</p>
 <div class="ex">\(x=0\) is a critical number, but neither a local max nor a local min. ∎</div>
+<div class="graphs">
+  <div class="graph"><svg id="g25-cbrt"></svg><div class="cap">\(y=x^{1/3}\): vertical tangent at \((0,0)\) (\(f'\) DNE), still rising through it</div></div>
+</div>
 </div></details>
 </div></details>
 
@@ -6393,6 +6595,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>If \(f'\) changes from <b>− to +</b> at \(c\), then \(f(c)\) is a <b>local minimum</b>.</li>
   <li>If the sign of \(f'\) doesn't change, \(c\) is <b>neither</b>.</li>
 </ol>
+<p class="note">Your prof's sketches next to the test are the two pictures in the <a href="#l25-local">local extrema definitions</a>: rising (\(f'&gt;0\)) then falling (\(f'&lt;0\)) makes a peak at \(c\); falling then rising makes a valley.</p>
 </div></details>
 
 <details open><summary>Example 1: \(f(x)=x^3-3x^2-9x+2\)</summary><div class="body">
@@ -6422,8 +6625,9 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 </div></details>
 
 <details open><summary>Example 3: \(f(x)=x^2\ln|x|\)</summary><div class="body">
-<p>The domain is \((-\infty,0)\cup(0,\infty)\). Using \(\frac{d}{dx}\ln|x|=\frac1x\):</p>
-\[f'(x)=2x\ln|x|+x^2\cdot\frac1x=x\big(2\ln|x|+1\big)\]
+<p>The domain is \((-\infty,0)\cup(0,\infty)\). Product rule, with the chain rule on \(\ln|x|\) (the derivative of \(|x|\) is \(\frac{x}{|x|}\)):</p>
+\[f'(x)=2x\ln|x|+x^2\left(\frac{1}{|x|}\cdot\frac{x}{|x|}\right)=2x\ln|x|+\frac{x^3}{x^2}=2x\ln|x|+x=x\big(2\ln|x|+1\big)\]
+<p class="note">Since \(|x|^2=x^2\), this is the same as the shortcut \(\frac{d}{dx}\ln|x|=\frac1x\).</p>
 <p>\(x=0\) isn't in the domain. Setting \(2\ln|x|+1=0\) gives \(|x|=e^{-1/2}\), so the critical numbers are \(x=\pm e^{-1/2}\).</p>
 <table>
   <tr><th></th><th>\((-\infty,-e^{-1/2})\)</th><th>\((-e^{-1/2},0)\)</th><th>\((0,e^{-1/2})\)</th><th>\((e^{-1/2},\infty)\)</th></tr>
@@ -6442,6 +6646,12 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <details class="sol"><summary>Show solution</summary><div class="body">
 \[f'(x)=3(x^2-1)^2\cdot2x=6x(x^2-1)^2\]
 <p>The critical numbers are \(x=0\) and \(x=\pm1\). Since \((x^2-1)^2\ge0\), \(f'\) has the same sign as \(x\).</p>
+<table>
+  <tr><th></th><th>\((-\infty,-1)\)</th><th>\((-1,0)\)</th><th>\((0,1)\)</th><th>\((1,\infty)\)</th></tr>
+  <tr><td>\(6x\)</td><td>−</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\((x^2-1)^2\)</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+  <tr><td>\(f'(x)\)</td><td>−</td><td>−</td><td>+</td><td>+</td></tr>
+</table>
 <ul>
   <li>\(x=0\): − to +, so a local min.</li>
   <li>\(x=\pm1\): the sign doesn't change, so neither.</li>
@@ -6456,8 +6666,12 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <p>The critical numbers are \(x=0\) and \(x=2\). \(x=1\) isn't in the domain.</p>
 <table>
   <tr><th></th><th>\((-\infty,0)\)</th><th>\((0,1)\)</th><th>\((1,2)\)</th><th>\((2,\infty)\)</th></tr>
+  <tr><td>\(x\)</td><td>−</td><td>+</td><td>+</td><td>+</td></tr>
+  <tr><td>\(x-2\)</td><td>−</td><td>−</td><td>−</td><td>+</td></tr>
+  <tr><td>\((x-1)^2\)</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
   <tr><td>\(f'(x)\)</td><td>+</td><td>−</td><td>−</td><td>+</td></tr>
 </table>
+<p>\(f(0)=\frac{0}{-1}=0\) and \(f(2)=\frac{4}{1}=4\).</p>
 <div class="ex">Local max \(f(0)=0\). Local min \(f(2)=4\).</div>
 <p class="note">The local max is <b>below</b> the local min. That's fine, because "local" only compares nearby points, and the vertical asymptote at \(x=1\) separates them.</p>
 </div></details>
@@ -6473,6 +6687,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <h3 class="part" id="l25-sheet">Cheat Sheet</h3>
 <details open><summary>Lecture 25 summary</summary><div class="body">
 <ol>
+  <li>Increasing on an interval: \(a&lt;b\Rightarrow f(a)&lt;f(b)\). Decreasing: \(a&lt;b\Rightarrow f(a)&gt;f(b)\).</li>
   <li>The sign of \(f'\) tells you where \(f\) is increasing (+) or decreasing (−).</li>
   <li>Critical numbers are values <b>in the domain</b> where \(f'=0\) or \(f'\) doesn't exist.</li>
   <li>Every local extremum happens at a critical number (Fermat), but not every critical number is one.</li>
@@ -6510,6 +6725,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li><b>Fermat's Theorem:</b> a local max or min at \(x=c\) means \(c\) is a critical number.</li>
   <li>The converse is false: \(f(x)=x^3\) has \(f'(0)=0\), but 0 is neither a max nor a min.</li>
 </ol>
+<p class="note">The \(x^3\) example (slide 3) and the First Derivative Test with its examples (slides 4–13) are written out, with graphs, in the <a href="#" onclick="showTab('lec25');return false;">Lec 25 tab</a>.</p>
 </div></details>
 
 <h3 class="part" id="l26-conc">3.3.4 Intervals of Concavity</h3>
@@ -6520,6 +6736,12 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li><b>Concave up</b> on \(I\): \(f'\) is increasing on \(I\). The graph bends like a cup ∪.</li>
   <li><b>Concave down</b> on \(I\): \(f'\) is decreasing on \(I\). The graph bends like a cap ∩.</li>
 </ul>
+<p class="note">Your prof's note: the "rate of change" here is \(f'(x)\). So concavity is about whether \(f'\) goes up or down.</p>
+<div class="graphs">
+  <div class="graph"><svg id="g26-cup"></svg><div class="cap">Concave up (slide 14): falling, rising, or both. The tangent slopes (dashed) <b>increase</b> from left to right, and the curve sits <b>above</b> its tangents</div></div>
+  <div class="graph"><svg id="g26-cdown"></svg><div class="cap">Concave down (slide 15): rising, falling, or both. The tangent slopes <b>decrease</b> from left to right, and the curve sits <b>below</b> its tangents</div></div>
+</div>
+<div class="tip">Concavity is separate from increasing/decreasing: a concave-up graph can be falling (left picture) or rising (middle picture).</div>
 </div></details>
 
 <details open><summary>The Concavity Test</summary><div class="body">
@@ -6532,7 +6754,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 </div></details>
 
 <details open><summary>Example 1: \(f(x)=x^2\) is concave up everywhere</summary><div class="body">
-<p>\(f'(x)=2x\) and \(f''(x)=2&gt;0\) for all \(x\), so \(f'\) is always increasing.</p>
+<p>\(f'(x)=2x\) and \(f''(x)=2&gt;0\) for all \(x\), so \(f'\) is always increasing. (Your prof's sketch: the slope line \(y=2x\) rises everywhere.)</p>
 <div class="ex">Concave up on \((-\infty,\infty)\).</div>
 </div></details>
 
@@ -6592,7 +6814,10 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 
 <details open><summary>(a) \(f(x)=\dfrac{1}{1+e^x}\)</summary><div class="body">
 <details class="sol"><summary>Show solution</summary><div class="body">
-\[f'(x)=\frac{-e^x}{(1+e^x)^2},\qquad f''(x)=\frac{e^x(e^x-1)}{(1+e^x)^3}\]
+<p>Write \(f=(1+e^x)^{-1}\). Chain rule:</p>
+\[f'(x)=-(1+e^x)^{-2}e^x=\frac{-e^x}{(1+e^x)^2}\]
+<p>Quotient rule, then cancel one factor of \((1+e^x)\):</p>
+\[f''(x)=\frac{-e^x(1+e^x)^2+e^x\cdot2(1+e^x)e^x}{(1+e^x)^4}=\frac{e^x\big(-(1+e^x)+2e^x\big)}{(1+e^x)^3}=\frac{e^x(e^x-1)}{(1+e^x)^3}\]
 <p>\(e^x&gt;0\) and \((1+e^x)^3&gt;0\), so the sign comes from \(e^x-1\): negative for \(x&lt;0\), positive for \(x&gt;0\).</p>
 <div class="ex">Concave down on \((-\infty,0]\). Concave up on \([0,\infty)\).</div>
 </div></details>
@@ -6601,7 +6826,13 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <details open><summary>(b) \(g(x)=3x^4-4x^3-6x^2+12x\)</summary><div class="body">
 <details class="sol"><summary>Show solution</summary><div class="body">
 \[g'(x)=12x^3-12x^2-12x+12,\qquad g''(x)=36x^2-24x-12=12(3x+1)(x-1)\]
-<p>\(g''=0\) at \(x=-\frac13\) and \(x=1\). The signs are +, −, + (an upward parabola).</p>
+<p>\(g''=0\) at \(x=-\frac13\) and \(x=1\). (Check: \(12(3x+1)(x-1)=12(3x^2-2x-1)=36x^2-24x-12\).)</p>
+<table>
+  <tr><th></th><th>\(\left(-\infty,-\frac13\right]\)</th><th>\(\left[-\frac13,1\right]\)</th><th>\([1,\infty)\)</th></tr>
+  <tr><td>\(3x+1\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(x-1\)</td><td>−</td><td>−</td><td>+</td></tr>
+  <tr><td>\(g''(x)\)</td><td>+</td><td>−</td><td>+</td></tr>
+</table>
 <div class="ex">Concave up on \(\left(-\infty,-\frac13\right]\) and \([1,\infty)\). Concave down on \(\left[-\frac13,1\right]\).</div>
 </div></details>
 </div></details>
@@ -6715,11 +6946,24 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 
 <details open><summary>Exercise: concavity and points of inflection of (a) \(x^4-2x^3\), (b) \(e^{1/x}\)</summary><div class="body">
 <details class="sol"><summary>Show solution</summary><div class="body">
-<p><b>(a)</b> \(f''(x)=12x^2-12x=12x(x-1)\). The signs are +, −, + around \(x=0\) and \(x=1\).</p>
+<p><b>(a)</b> \(f'(x)=4x^3-6x^2\), so \(f''(x)=12x^2-12x=12x(x-1)\), which is 0 at \(x=0\) and \(x=1\).</p>
+<table>
+  <tr><th></th><th>\((-\infty,0]\)</th><th>\([0,1]\)</th><th>\([1,\infty)\)</th></tr>
+  <tr><td>\(12x\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(x-1\)</td><td>−</td><td>−</td><td>+</td></tr>
+  <tr><td>\(f''(x)\)</td><td>+</td><td>−</td><td>+</td></tr>
+</table>
+<p>The concavity changes at both, and \(f(0)=0\), \(f(1)=1-2=-1\).</p>
 <div class="ex">Concave up on \((-\infty,0]\) and \([1,\infty)\), concave down on \([0,1]\). Points of inflection \((0,0)\) and \((1,-1)\).</div>
 <p><b>(b)</b> The domain is \(x\ne0\). Using \(f'(x)=-\frac{e^{1/x}}{x^2}\):</p>
 \[f''(x)=\frac{e^{1/x}}{x^4}+\frac{2e^{1/x}}{x^3}=\frac{e^{1/x}(1+2x)}{x^4}\]
 <p>\(e^{1/x}&gt;0\) and \(x^4&gt;0\), so the sign comes from \(1+2x\).</p>
+<table>
+  <tr><th></th><th>\(\left(-\infty,-\frac12\right]\)</th><th>\(\left[-\frac12,0\right)\)</th><th>\((0,\infty)\)</th></tr>
+  <tr><td>\(1+2x\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(f''(x)\)</td><td>−</td><td>+</td><td>+</td></tr>
+</table>
+<p>\(f\left(-\frac12\right)=e^{1/(-1/2)}=e^{-2}\).</p>
 <div class="ex">Concave down on \(\left(-\infty,-\frac12\right]\), concave up on \(\left[-\frac12,0\right)\) and \((0,\infty)\). Point of inflection \(\left(-\frac12,e^{-2}\right)\).</div>
 <p class="note">There's no point of inflection at 0, because 0 isn't in the domain.</p>
 </div></details>
@@ -6750,10 +6994,31 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <section class="chapter" id="lec27">
 <h2>Lecture 27: Curve Sketching</h2>
 <nav class="jump">Jump to:
-  <a href="#l27-algo">The algorithm</a> · <a href="#l27-given">Sketching from given facts</a> · <a href="#l27-full">Full examples</a> · <a href="#l27-sheet">Cheat sheet</a>
+  <a href="#l27-review">Review</a> · <a href="#l27-algo">The algorithm</a> · <a href="#l27-given">Sketching from given facts</a> · <a href="#l27-full">Full examples</a> · <a href="#l27-exer">Exercises</a> · <a href="#l27-sheet">Cheat sheet</a>
 </nav>
 <div class="tip">Slides 3–6 finish the \(5x^{2/3}-2x^{5/3}\) concavity example, which is in the <a href="#" onclick="showTab('lec26');return false;">Lec 26 tab</a>. This deck has no "end of lecture" mark. Lecture 28 opened by finishing the \(g(x)=\frac{x^2+x+1}{x^2}\) sketch, and the end-of-deck exercises (slides 28–29) are the same ones assigned in Lecture 28, so their solutions are in the <a href="#" onclick="showTab('lec28');return false;">Lec 28 tab</a>.</div>
 <div class="focus"><b>🎯 Final exam focus</b><ul><li>Problem solving: a full curve sketch with domain, intercepts, asymptotes, \(f'\) and \(f''\) sign charts, then the graph.</li><li>MC: sketch or recognise a graph from given facts.</li></ul></div>
+
+<h3 class="part" id="l27-review">Review</h3>
+
+<details open><summary>Three facts from Lectures 25–26</summary><div class="body">
+<ol>
+  <li>A <b>critical number</b> occurs where \(f'(c)=0\) or \(f'(c)\) does not exist, <b>provided \(c\) is in the domain of \(f\)</b>.</li>
+  <li>The sign of \(f'\) tells where \(f\) increases or decreases (\(f'&gt;0\) ↗, \(f'&lt;0\) ↘) and helps locate local extrema.</li>
+  <li>The sign of \(f''\) tells the concavity (\(f''&gt;0\) ∪, \(f''&lt;0\) ∩). A point of inflection needs a <b>change</b> in concavity and must <b>lie on the curve</b>.</li>
+</ol>
+<p class="note">Your prof's sketch on this slide: a curve that goes ∪ then ∩, with the point of inflection (POI) marked where the bending switches.</p>
+</div></details>
+
+<details open><summary>Review example (slides 3–6): concavity of \(f(x)=5x^{2/3}-2x^{5/3}\)</summary><div class="body">
+<p>The full working (derivatives and sign table) is in the <a href="#" onclick="showTab('lec26');return false;">Lec 26 tab</a> (last example before the exercises). Key steps:</p>
+\[f''(x)=-\frac{10}{9}x^{-4/3}-\frac{20}{9}x^{-1/3}=-\frac{10(1+2x)}{9x^{4/3}}\]
+<p>\(f''=0\) at \(x=-\frac12\); \(f''\) DNE at \(x=0\). Domain: \(\mathbb{R}\).</p>
+<div class="ex">Concave up on \(\left(-\infty,-\frac12\right]\), concave down on \(\left[-\frac12,0\right]\) and \([0,\infty)\). The concavity changes at \(-\frac12\) but not at 0, so the only point of inflection is \(\left(-\frac12,\,6\cdot2^{-2/3}\right)\).</div>
+<p>Your prof's handwritten evaluation of \(f\left(-\frac12\right)\), with cube roots:</p>
+\[f\left(-\tfrac12\right)=5\left(-\tfrac12\right)^{2/3}-2\left(-\tfrac12\right)^{5/3}=5\sqrt[3]{\tfrac14}+2\sqrt[3]{\tfrac{1}{32}}=5\sqrt[3]{2^{-2}}+\sqrt[3]{2^{-2}}=6\sqrt[3]{2^{-2}}\approx3.8\]
+<p class="note">\(2\sqrt[3]{\frac1{32}}=2\cdot2^{-5/3}=2^{-2/3}\). The minus signs cancel because \(\left(-\frac12\right)^{5/3}=-\sqrt[3]{\frac1{32}}\).</p>
+</div></details>
 
 <h3 class="part" id="l27-algo">3.4 The Curve-Sketching Algorithm</h3>
 
@@ -6767,6 +7032,13 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>E. Concavity</td><td>Intervals, points of inflection</td><td>Sign of \(f''\) (Lec 26)</td></tr>
   <tr><td>F. Sketch</td><td>Put it all together</td><td>Label every max, min and point of inflection</td></tr>
 </table>
+<p><b>Your prof's margin notes on the algorithm slide:</b></p>
+<ul>
+  <li><b>B.</b> \(y\)-intercept: set \(x=0\). \(x\)-intercepts: set \(y=0\).</li>
+  <li><b>C.</b> Vertical asymptotes from \(\lim_{x\to a^\pm}f(x)\) (at points not in the domain); horizontal asymptotes from \(\lim_{x\to\pm\infty}f(x)\).</li>
+  <li><b>D.</b> uses \(f'(x)\); <b>E.</b> uses \(f''(x)\).</li>
+  <li><b>F.</b> <b>label</b> all local maxima, local minima and points of inflection.</li>
+</ul>
 <div class="tip">Your prof's note on the review slide: <b>"label the max/min, POI"</b> on the final sketch. Unlabelled key points cost marks.</div>
 </div></details>
 
@@ -6776,7 +7048,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <table>
   <tr><th>Step</th><th>Given</th></tr>
   <tr><td>A</td><td>Domain \((-\infty,\infty)\)</td></tr>
-  <tr><td>B</td><td>\(x\)-intercept \(\left(-\frac54,0\right)\); \(y\)-intercept \((0,2)\)</td></tr>
+  <tr><td>B</td><td>\(x\)-intercept \(\left(-\frac54,0\right)=(-1.25,0)\); \(y\)-intercept \((0,2)\)</td></tr>
   <tr><td>C</td><td>\(\lim_{x\to\infty}f=1\) and \(\lim_{x\to-\infty}f=0\): horizontal asymptotes \(y=1\) and \(y=0\)</td></tr>
   <tr><td>D</td><td>Increasing on \([-3,1]\); decreasing on \((-\infty,-3]\) and \([1,\infty)\). Local min \(f(-3)=-1.5\), local max \(f(1)=2.5\)</td></tr>
   <tr><td>E</td><td>Concave up on \([-4,-1]\) and \([2,\infty)\); concave down on \((-\infty,-4]\) and \([-1,2]\). Points of inflection \((-4,-1)\), \((-1,0.5)\), \((2,2)\)</td></tr>
@@ -6813,6 +7085,34 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>D. Inc/dec</td><td>Decreasing on \((-\infty,0]\) and \([1,\infty)\), increasing on \([0,1]\). Local min \((0,0)\), local max \((1,3)\) (from the Lec 25 tab)</td></tr>
   <tr><td>E. Concavity</td><td>Concave up on \(\left(-\infty,-\frac12\right]\), down on \(\left[-\frac12,0\right]\) and \([0,\infty)\). Point of inflection \(\left(-\frac12,\,6\cdot2^{-2/3}\right)\approx(-0.5,3.8)\) (from the Lec 26 tab)</td></tr>
 </table>
+<p><b>Each step in full</b> (so you can write it on the exam without flipping tabs):</p>
+<p><b>A. Domain.</b> \(x^{2/3}\) and \(x^{5/3}\) are cube roots, defined for every \(x\): domain \((-\infty,\infty)\).</p>
+<p><b>B. Intercepts.</b> \(f(0)=0\), so the \(y\)-intercept is \((0,0)\). For \(x\)-intercepts set \(f=0\): \(0=x^{2/3}(5-2x)\), so \(x=0\) or \(x=\frac52\). Your prof also factored it as \(f=x^{5/3}\left(5x^{-1}-2\right)\): \(5x^{-1}-2=0\Rightarrow x^{-1}=\frac25\Rightarrow x=\frac52\).</p>
+<p><b>C. Asymptotes.</b> \(f\) is continuous everywhere, so no vertical asymptotes.</p>
+\[\lim_{x\to\infty}x^{2/3}(5-2x)=(+\infty)(-\infty)=-\infty,\qquad\lim_{x\to-\infty}x^{2/3}(5-2x)=(+\infty)(+\infty)=\infty\]
+<p>Neither limit is finite, so no horizontal asymptotes.</p>
+<p><b>D. Increase/decrease.</b></p>
+\[f'(x)=\frac{10}{3}x^{-1/3}-\frac{10}{3}x^{2/3}=\frac{10}{3}x^{-1/3}(1-x)=\frac{10(1-x)}{3x^{1/3}}\]
+<p>Critical numbers: \(x=1\) (\(f'=0\)) and \(x=0\) (\(f'\) DNE, but \(f(0)\) exists).</p>
+<table>
+  <tr><th></th><th>\((-\infty,0]\)</th><th>\([0,1]\)</th><th>\([1,\infty)\)</th></tr>
+  <tr><td>\(x^{-1/3}\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(1-x\)</td><td>+</td><td>+</td><td>−</td></tr>
+  <tr><td>\(f'(x)\)</td><td>−</td><td>+</td><td>−</td></tr>
+  <tr><td>graph</td><td>↘</td><td>↗</td><td>↘</td></tr>
+</table>
+<p>− to + at 0: local min \(f(0)=0\). + to − at 1: local max \(f(1)=5-2=3\).</p>
+<p><b>E. Concavity.</b></p>
+\[f''(x)=-\frac{10}{9}x^{-4/3}-\frac{20}{9}x^{-1/3}=-\frac{10(1+2x)}{9x^{4/3}}\]
+<table>
+  <tr><th></th><th>\(\left(-\infty,-\frac12\right]\)</th><th>\(\left[-\frac12,0\right]\)</th><th>\([0,\infty)\)</th></tr>
+  <tr><td>\(-\frac{10}{9x^{4/3}}\)</td><td>−</td><td>−</td><td>−</td></tr>
+  <tr><td>\(1+2x\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(f''(x)\)</td><td>+</td><td>−</td><td>−</td></tr>
+  <tr><td>graph</td><td>∪</td><td>∩</td><td>∩</td></tr>
+</table>
+<p>The only point of inflection is at \(x=-\frac12\): \(f\left(-\frac12\right)=6\cdot2^{-2/3}\approx3.8\) (no change at 0).</p>
+<p><b>F. Sketch.</b> Plot \((0,0)\) (local min, a sharp point), \((1,3)\) (local max), \(\left(\frac52,0\right)\) and the POI \((-0.5,3.8)\). Come down from the upper left (∪), switch to ∩ at the POI, reach the sharp min at the origin, rise to the max, then fall to \(-\infty\).</p>
 <div class="graphs">
   <div class="graph"><svg id="g27-f" viewBox="0 0 320 170"></svg><div class="cap">Sharp min at \((0,0)\) (vertical tangent), max \((1,3)\), inflection near \((-0.5,3.8)\)</div></div>
 </div>
@@ -6836,12 +7136,52 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>\(g'(x)\)</td><td>−</td><td>+</td><td>−</td></tr>
 </table>
 <p>Decreasing on \((-\infty,-2]\) and \((0,\infty)\), increasing on \([-2,0)\). Local min \(\left(-2,\frac34\right)\).</p>
-<p><b>E.</b> \(g''(x)=\dfrac{2x+6}{x^4}\), which is 0 at \(x=-3\). \(x^4&gt;0\), so the sign comes from \(2x+6\).</p>
+<p>The only critical number is \(x=-2\) (\(x=0\) is not in the domain). Your prof's value: \(g(-2)=\frac{4-2+1}{4}=\frac34\).</p>
+<p><b>E.</b> Write \(g'(x)=\frac{-x-2}{x^3}=-x^{-2}-2x^{-3}\). Then</p>
+\[g''(x)=2x^{-3}+6x^{-4}=\frac{2x+6}{x^4}\]
+<p>\(g''=0\) at \(x=-3\). \(x^4&gt;0\), so the sign comes from \(2x+6\).</p>
+<table>
+  <tr><th></th><th>\((-\infty,-3]\)</th><th>\([-3,0)\)</th><th>\((0,\infty)\)</th></tr>
+  <tr><td>\(2x+6\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>\(x^4\)</td><td>+</td><td>+</td><td>+</td></tr>
+  <tr><td>\(g''(x)\)</td><td>−</td><td>+</td><td>+</td></tr>
+  <tr><td>graph</td><td>∩</td><td>∪</td><td>∪</td></tr>
+</table>
+<p>\(g(-3)=\frac{9-3+1}{9}=\frac79\).</p>
 <p>Concave down on \((-\infty,-3]\), concave up on \([-3,0)\) and \((0,\infty)\). Point of inflection \(\left(-3,\frac79\right)\).</p>
 <div class="graphs">
   <div class="graph"><svg id="g27-g" viewBox="0 0 320 170"></svg><div class="cap">Dips below \(y=1\) on the left (min \((-2,\frac34)\)), shoots up at \(x=0\), falls back to \(y=1\)</div></div>
 </div>
 <p class="note">The curve crosses its horizontal asymptote at \(x=-1\), since \(g(-1)=1\). That's allowed: a horizontal asymptote only describes the far ends.</p>
+<div class="ex"><b>Your prof's summary before drawing (F):</b> no \(x\)- or \(y\)-intercepts; VA \(x=0\) (\(g\to\infty\) on both sides); HA \(y=1\) (both directions); decreasing on \((-\infty,-2]\) and \((0,\infty)\), increasing on \([-2,0)\); local min \(\left(-2,\frac34\right)\); ∩ on \((-\infty,-3]\), ∪ on \([-3,0)\) and \((0,\infty)\); POI \(\left(-3,\frac79\right)\).</div>
+<p class="note">Your prof's HA working: \(\lim_{x\to\pm\infty}\frac{x^2+x+1}{x^2}=\lim\frac{1+\frac1x+\frac1{x^2}}{1}=1\). For \(x\)-intercepts: \(ax^2+bx+c=0\) has real roots \(x=\frac{-b\pm\sqrt{\Delta}}{2a}\) only if \(\Delta=b^2-4ac\ge0\); here \(\Delta=1-4=-3&lt;0\).</p>
+</div></details>
+
+<h3 class="part" id="l27-exer">Lecture Exercises: Sketch Each Graph</h3>
+<p class="note">The last two slides of this deck (slides 28–29) assign these. Lecture 28 worked through (a) in class and repeated the rest as exercises, so the full A–F solutions (sign charts and graphs) are in the <a href="#" onclick="showTab('lec28');return false;">Lec 28 tab</a>.</p>
+<details open><summary>Slide 28: use the curve-sketching algorithm</summary><div class="body">
+<table>
+  <tr><th>Function</th><th>Full solution</th></tr>
+  <tr><td>(a) \(f(x)=\dfrac{x^2}{x^2-4}\)</td><td>Lec 28 tab, Example 3</td></tr>
+  <tr><td>(b) \(g(x)=x^{1/3}(4-x)\)</td><td>Lec 28 tab, Exercise (a)</td></tr>
+</table>
+<details class="sol"><summary>Show solution (key results)</summary><div class="body">
+<p><b>(a)</b> Domain \(x\ne\pm2\); intercept \((0,0)\); VAs \(x=\pm2\), HA \(y=1\); \(f'=\frac{-8x}{(x^2-4)^2}\): increasing on \((-\infty,-2)\), \((-2,0]\), decreasing on \([0,2)\), \((2,\infty)\), local max \((0,0)\); \(f''=\frac{8(3x^2+4)}{(x^2-4)^3}\): ∪ on \((-\infty,-2)\) and \((2,\infty)\), ∩ on \((-2,2)\), no POI.</p>
+<p><b>(b)</b> Domain \(\mathbb{R}\); intercepts \((0,0)\), \((4,0)\); no asymptotes; \(g'=\frac{4(1-x)}{3x^{2/3}}\): increasing on \((-\infty,1]\), decreasing on \([1,\infty)\), local max \((1,3)\); \(g''=-\frac{4(x+2)}{9x^{5/3}}\): ∩ on \((-\infty,-2]\) and \([0,\infty)\), ∪ on \([-2,0]\); POIs \((-2,-6\cdot2^{1/3})\approx(-2,-7.6)\) and \((0,0)\).</p>
+</div></details>
+</div></details>
+<details open><summary>Slide 29: sketch each graph</summary><div class="body">
+<table>
+  <tr><th>Function</th><th>Full solution</th></tr>
+  <tr><td>(a) \(f(x)=e^{-x^2}\)</td><td>Lec 28 tab, Exercise (b)</td></tr>
+  <tr><td>(b) \(N(t)=\dfrac{1}{1+e^{-t}}\), \(t\ge0\)</td><td>Lec 28 tab, Exercise (c)</td></tr>
+  <tr><td>(c) \(f(x)=\displaystyle\int_0^x\ln\left(\sin^2t+1\right)dt\), \(0\le x\le\pi\) (use \(f(\frac{\pi}{2})\approx0.6\), \(f(\pi)\approx1.2\))</td><td>Lec 28 tab, Exercise (d)</td></tr>
+</table>
+<details class="sol"><summary>Show solution (key results)</summary><div class="body">
+<p><b>(a)</b> Bell curve: max \((0,1)\), HA \(y=0\), POIs \(\left(\pm\frac{1}{\sqrt2},e^{-1/2}\right)\approx(\pm0.7,0.6)\).</p>
+<p><b>(b)</b> Starts at \(\left(0,\frac12\right)\), always increasing, concave down for \(t&gt;0\), HA \(N=1\); no POI on \(t\ge0\).</p>
+<p><b>(c)</b> Starts at \((0,0)\), increasing on \([0,\pi]\), ∪ on \(\left[0,\frac{\pi}{2}\right]\), ∩ on \(\left[\frac{\pi}{2},\pi\right]\), POI \(\left(\frac{\pi}{2},0.6\right)\), ends at \((\pi,1.2)\).</p>
+</div></details>
 </div></details>
 
 <h3 class="part" id="l27-sheet">Cheat Sheet</h3>
@@ -6850,6 +7190,8 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <li>Curve sketching combines everything: domain, intercepts, asymptotes, \(f'\) and \(f''\).</li>
   <li>Plot the key points (intercepts, max/min, inflection points) and asymptotes first, then connect them.</li>
   <li>Between key points, the signs of \(f'\) and \(f''\) tell you the shape.</li>
+  <li>Intercepts: set \(x=0\) for the \(y\)-intercept, \(y=0\) for \(x\)-intercepts. Asymptotes: \(\lim_{x\to a^\pm}\) for vertical, \(\lim_{x\to\pm\infty}\) for horizontal.</li>
+  <li>A critical number or inflection candidate outside the domain (like \(x=0\) for \(\frac{x^2+x+1}{x^2}\)) is only a place to split the sign chart.</li>
 </ol>
 </div></details>
 <details open><summary>The four shapes</summary><div class="body">
@@ -6875,7 +7217,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 <details><summary>The algorithm, with your prof's margin notes</summary><div class="body">
 <ol type="A">
   <li><b>Domain</b></li>
-  <li><b>Intercepts</b></li>
+  <li><b>Intercepts:</b> \(x=0\) gives the \(y\)-intercept; \(f(x)=y=0\) gives the \(x\)-intercepts</li>
   <li><b>Asymptotes:</b> vertical from \(\lim_{x\to a^\pm}f\), horizontal from \(\lim_{x\to\pm\infty}f\)</li>
   <li><b>Increase/decrease:</b> \(f'&gt;0\) ↗, \(f'&lt;0\) ↘</li>
   <li><b>Concavity:</b> \(f''&gt;0\) ∪, \(f''&lt;0\) ∩</li>
@@ -6891,17 +7233,20 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><th>Step</th><th>Result</th></tr>
   <tr><td>A. Domain</td><td>\((-\infty,\infty)\)</td></tr>
   <tr><td>B. Intercepts</td><td>\(f(0)=0\), and \(f(x)=0\) only at \(x=0\): the only intercept is \((0,0)\)</td></tr>
-  <tr><td>C. Asymptotes</td><td>No vertical (continuous everywhere). Dividing by \(x^3\) gives \(\frac{1}{1/x+1/x^3}\to\pm\infty\), so no horizontal</td></tr>
-  <tr><td>D. Inc/dec</td><td>The only critical number is \(x=0\), and \(f'&gt;0\) for \(x\ne0\). So \(f\) is <b>increasing everywhere</b>, with no local max or min</td></tr>
+  <tr><td>C. Asymptotes</td><td>No vertical: the bottom \(x^2+1=0\) would need \(x^2=-1\), which has no real solution, so \(f\) is continuous everywhere. Dividing by \(x^3\) gives \(\frac{1}{1/x+1/x^3}\): the bottom \(\to0^+\) as \(x\to\infty\) and \(\to0^-\) as \(x\to-\infty\), so \(f\to\infty\) and \(f\to-\infty\). No horizontal</td></tr>
+  <tr><td>D. Inc/dec</td><td>The only critical number is \(x=0\). Your prof's check: \(x^2\ge0\), \(x^2+3&gt;0\), \((x^2+1)^2&gt;0\), so \(f'&gt;0\) for \(x\ne0\). So \(f\) is <b>increasing on \(\mathbb{R}\)</b>, with no local max or min</td></tr>
   <tr><td>E. Concavity</td><td>See the sign table</td></tr>
 </table>
-<p>\(f''=0\) at \(x=0\) and \(x=\pm\sqrt3\):</p>
+<p>\(f''=0\) when \(2x=0\) or \(3-x^2=0\), i.e. at \(x=0\) and \(x=\pm\sqrt3\). The bottom \((x^2+1)^3\) is always positive:</p>
 <table>
   <tr><th></th><th>\((-\infty,-\sqrt3]\)</th><th>\([-\sqrt3,0]\)</th><th>\([0,\sqrt3]\)</th><th>\([\sqrt3,\infty)\)</th></tr>
   <tr><td>\(2x\)</td><td>−</td><td>−</td><td>+</td><td>+</td></tr>
   <tr><td>\(3-x^2\)</td><td>−</td><td>+</td><td>+</td><td>−</td></tr>
+  <tr><td>\((x^2+1)^3\)</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
   <tr><td>\(f''(x)\)</td><td>+</td><td>−</td><td>+</td><td>−</td></tr>
+  <tr><td>graph</td><td>∪</td><td>∩</td><td>∪</td><td>∩</td></tr>
 </table>
+<p>Your prof's \(y\)-values: \(f(-\sqrt3)=\frac{(-\sqrt3)^3}{3+1}=\frac{-3\sqrt3}{4}\) (since \(\sqrt3^{\,3}=\sqrt3^{\,2}\cdot\sqrt3=3\sqrt3\)), and \(f(\sqrt3)=\frac{3\sqrt3}{4}\approx1.3\).</p>
 <div class="ex">Concave up on \((-\infty,-\sqrt3]\) and \([0,\sqrt3]\); concave down on \([-\sqrt3,0]\) and \([\sqrt3,\infty)\). Points of inflection \(\left(-\sqrt3,-\frac{3\sqrt3}{4}\right)\), \((0,0)\), \(\left(\sqrt3,\frac{3\sqrt3}{4}\right)\).</div>
 <div class="graphs">
   <div class="graph"><svg id="g28-cubic" viewBox="0 0 320 170"></svg><div class="cap">Always rising, with three inflection points at \(x=-\sqrt3,0,\sqrt3\)</div></div>
@@ -6917,7 +7262,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>B. Intercepts</td><td>\(f(0)=\int_0^0=0\). For \(x&gt;0\), the area under the positive \(e^{-t^2}\) is positive, so \((0,0)\) is the only intercept</td></tr>
   <tr><td>C. Asymptotes</td><td>Horizontal asymptote \(y\approx0.9\) as \(x\to\infty\)</td></tr>
   <tr><td>D. Inc/dec</td><td>FTC: \(f'(x)=e^{-x^2}&gt;0\), so increasing; no local max or min</td></tr>
-  <tr><td>E. Concavity</td><td>\(f''(x)=-2xe^{-x^2}&lt;0\) for \(x&gt;0\), so always concave down; no points of inflection</td></tr>
+  <tr><td>E. Concavity</td><td>Chain rule: \(f''(x)=e^{-x^2}\cdot(-2x)=-2xe^{-x^2}\). For \(x&gt;0\): \(-2x&lt;0\) and \(e^{-x^2}&gt;0\), so \(f''&lt;0\). Always concave down (∩); no points of inflection</td></tr>
 </table>
 <div class="graphs">
   <div class="graph"><svg id="g28-int" viewBox="0 0 320 170"></svg><div class="cap">Rises from \((0,0)\) and levels off under \(y=\frac{\sqrt\pi}{2}\approx0.89\)</div></div>
@@ -6930,7 +7275,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><th>Step</th><th>Result</th></tr>
   <tr><td>A. Domain</td><td>\((-\infty,-2)\cup(-2,2)\cup(2,\infty)\)</td></tr>
   <tr><td>B. Intercepts</td><td>\(f(0)=0\): \((0,0)\) is both intercepts</td></tr>
-  <tr><td>C. Asymptotes</td><td>\(\lim_{x\to-2^-}f=\infty\), \(\lim_{x\to-2^+}f=-\infty\), \(\lim_{x\to2^-}f=-\infty\), \(\lim_{x\to2^+}f=\infty\): vertical asymptotes \(x=\pm2\). \(f=\frac{1}{1-4/x^2}\to1\): horizontal asymptote \(y=1\)</td></tr>
+  <tr><td>C. Asymptotes</td><td>\(\lim_{x\to-2^-}f=\infty\), \(\lim_{x\to-2^+}f=-\infty\), \(\lim_{x\to2^-}f=-\infty\), \(\lim_{x\to2^+}f=\infty\): vertical asymptotes \(x=\pm2\). (Near \(\pm2\) the top is about 4; the bottom \(x^2-4\) is \(0^+\) when \(|x|&gt;2\) and \(0^-\) when \(|x|&lt;2\).) \(f=\frac{1}{1-4/x^2}\to1\) as \(x\to\pm\infty\): horizontal asymptote \(y=1\)</td></tr>
   <tr><td>D. Inc/dec</td><td>See below</td></tr>
   <tr><td>E. Concavity</td><td>See below</td></tr>
 </table>
@@ -6943,8 +7288,17 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>\((x^2-4)^2\)</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
   <tr><td>\(f'(x)\)</td><td>+</td><td>+</td><td>−</td><td>−</td></tr>
 </table>
-<p>Increasing on \((-\infty,-2)\) and \((-2,0]\); decreasing on \([0,2)\) and \((2,\infty)\). Local max \((0,0)\); no local min.</p>
-<p><b>E.</b> \(f''(x)=\dfrac{8(3x^2+4)}{(x^2-4)^3}\). Since \(3x^2+4&gt;0\), the sign comes from \((x^2-4)^3\): positive outside \([-2,2]\), negative inside.</p>
+<p>Increasing on \((-\infty,-2)\) and \((-2,0]\); decreasing on \([0,2)\) and \((2,\infty)\). At \(x=0\), \(f'\) changes + to −, so \((0,0)\) is a local max (\(f(0)=0\)); no local min.</p>
+<p><b>E.</b> Differentiate \(f'=-8x(x^2-4)^{-2}\) again (product + chain rule):</p>
+\[f''(x)=-8(x^2-4)^{-2}+(-8x)(-2)(x^2-4)^{-3}(2x)=\frac{-8(x^2-4)+32x^2}{(x^2-4)^3}=\frac{24x^2+32}{(x^2-4)^3}=\frac{8(3x^2+4)}{(x^2-4)^3}\]
+<p>Since \(3x^2+4&gt;0\) for all \(x\), the sign comes from \((x^2-4)^3\): positive outside \([-2,2]\), negative inside.</p>
+<table>
+  <tr><th></th><th>\((-\infty,-2)\)</th><th>\((-2,2)\)</th><th>\((2,\infty)\)</th></tr>
+  <tr><td>\(8(3x^2+4)\)</td><td>+</td><td>+</td><td>+</td></tr>
+  <tr><td>\((x^2-4)^3\)</td><td>+</td><td>−</td><td>+</td></tr>
+  <tr><td>\(f''(x)\)</td><td>+</td><td>−</td><td>+</td></tr>
+  <tr><td>graph</td><td>∪</td><td>∩</td><td>∪</td></tr>
+</table>
 <div class="ex">Concave up on \((-\infty,-2)\) and \((2,\infty)\), concave down on \((-2,2)\). <b>No points of inflection</b>, because the changes happen at \(x=\pm2\), which aren't in the domain.</div>
 <div class="graphs">
   <div class="graph"><svg id="g28-rat" viewBox="0 0 320 170"></svg><div class="cap">Two outer branches above \(y=1\), and a ∩ in the middle with its max at \((0,0)\)</div></div>
@@ -6964,9 +7318,16 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
 </table>
 <p><b>D.</b> \(g=4x^{1/3}-x^{4/3}\), so</p>
 \[g'(x)=\frac43x^{-2/3}-\frac43x^{1/3}=\frac{4(1-x)}{3x^{2/3}}\]
-<p>The critical numbers are \(x=0\) (DNE) and \(x=1\). \(x^{2/3}\ge0\), so the sign comes from \(1-x\): increasing on \((-\infty,1]\), decreasing on \([1,\infty)\). Local max \((1,3)\). \(x=0\) is neither (no sign change; vertical tangent).</p>
+<p>The critical numbers are \(x=0\) (DNE) and \(x=1\). \(x^{2/3}\ge0\), so the sign comes from \(1-x\):</p>
+<table>
+  <tr><th></th><th>\((-\infty,0]\)</th><th>\([0,1]\)</th><th>\([1,\infty)\)</th></tr>
+  <tr><td>\(4(1-x)\)</td><td>+</td><td>+</td><td>−</td></tr>
+  <tr><td>\(3x^{2/3}\)</td><td>+</td><td>+</td><td>+</td></tr>
+  <tr><td>\(g'(x)\)</td><td>+</td><td>+</td><td>−</td></tr>
+</table>
+<p>Increasing on \((-\infty,1]\), decreasing on \([1,\infty)\). Local max \(g(1)=1\cdot3=3\). \(x=0\) is neither (no sign change; vertical tangent).</p>
 <p><b>E.</b></p>
-\[g''(x)=-\frac49x^{-5/3}-\frac49x^{-2/3}=-\frac{4(x+2)}{9x^{5/3}}\]
+\[g''(x)=-\frac89x^{-5/3}-\frac49x^{-2/3}=-\frac49x^{-5/3}(2+x)=-\frac{4(x+2)}{9x^{5/3}}\]
 <table>
   <tr><th></th><th>\((-\infty,-2]\)</th><th>\([-2,0]\)</th><th>\([0,\infty)\)</th></tr>
   <tr><td>\(x+2\)</td><td>−</td><td>+</td><td>+</td></tr>
@@ -6974,6 +7335,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>\(g''(x)\)</td><td>−</td><td>+</td><td>−</td></tr>
 </table>
 <div class="ex">Concave down on \((-\infty,-2]\) and \([0,\infty)\), concave up on \([-2,0]\). Points of inflection \(\left(-2,-6\cdot2^{1/3}\right)\approx(-2,-7.8)\) and \((0,0)\).</div>
+<p class="note">\(g(-2)=(-2)^{1/3}(4+2)=-6\cdot2^{1/3}\). With the slide's \(2^{1/3}\approx1.3\) that's \(-7.8\) (the exact decimal is \(-7.56\)). \((0,0)\) counts as a POI because \(g\) is continuous there and \(g''\) changes sign, even though \(g''(0)\) doesn't exist.</p>
 <div class="graphs">
   <div class="graph"><svg id="g28-e1" viewBox="0 0 320 170"></svg><div class="cap">\(g(x)=x^{1/3}(4-x)\): max \((1,3)\), vertical tangent through \((0,0)\)</div></div>
 </div>
@@ -6987,9 +7349,16 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>A</td><td>\((-\infty,\infty)\)</td></tr>
   <tr><td>B</td><td>\(y\)-intercept \((0,1)\); \(e^{-x^2}&gt;0\), so no \(x\)-intercepts</td></tr>
   <tr><td>C</td><td>No vertical asymptotes. \(e^{-x^2}\to0\) both ways: horizontal asymptote \(y=0\)</td></tr>
-  <tr><td>D</td><td>\(f'=-2xe^{-x^2}\): increasing on \((-\infty,0]\), decreasing on \([0,\infty)\). Local max \((0,1)\)</td></tr>
-  <tr><td>E</td><td>\(f''=(4x^2-2)e^{-x^2}\), which is 0 at \(x=\pm\frac{1}{\sqrt2}\). Concave up on \(\left(-\infty,-\frac{1}{\sqrt2}\right]\) and \(\left[\frac{1}{\sqrt2},\infty\right)\), concave down between</td></tr>
+  <tr><td>D</td><td>\(f'=-2xe^{-x^2}\): \(e^{-x^2}&gt;0\), so the sign is that of \(-2x\). Increasing on \((-\infty,0]\), decreasing on \([0,\infty)\). Local max \((0,1)\)</td></tr>
+  <tr><td>E</td><td>Product rule: \(f''=-2e^{-x^2}+(-2x)(-2x)e^{-x^2}=(4x^2-2)e^{-x^2}\), which is 0 at \(x^2=\frac12\), i.e. \(x=\pm\frac{1}{\sqrt2}\)</td></tr>
 </table>
+<table>
+  <tr><th></th><th>\(\left(-\infty,-\frac{1}{\sqrt2}\right]\)</th><th>\(\left[-\frac{1}{\sqrt2},\frac{1}{\sqrt2}\right]\)</th><th>\(\left[\frac{1}{\sqrt2},\infty\right)\)</th></tr>
+  <tr><td>\(4x^2-2\)</td><td>+</td><td>−</td><td>+</td></tr>
+  <tr><td>\(f''(x)\)</td><td>+</td><td>−</td><td>+</td></tr>
+  <tr><td>graph</td><td>∪</td><td>∩</td><td>∪</td></tr>
+</table>
+<p>Concave up on \(\left(-\infty,-\frac{1}{\sqrt2}\right]\) and \(\left[\frac{1}{\sqrt2},\infty\right)\), concave down between. \(f\left(\pm\frac{1}{\sqrt2}\right)=e^{-1/2}\approx0.6\).</p>
 <div class="ex">Points of inflection \(\left(\pm\frac{1}{\sqrt2},e^{-1/2}\right)\approx(\pm0.7,0.6)\). It's the bell curve.</div>
 <div class="graphs">
   <div class="graph"><svg id="g28-e2" viewBox="0 0 320 170"></svg><div class="cap">\(y=e^{-x^2}\): peak \((0,1)\), inflection points near \((\pm0.7,0.6)\)</div></div>
@@ -7007,6 +7376,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>D</td><td>\(N'(t)=\frac{e^{-t}}{(1+e^{-t})^2}&gt;0\): increasing, no local extrema</td></tr>
   <tr><td>E</td><td>\(N''(t)=\frac{e^{-t}(e^{-t}-1)}{(1+e^{-t})^3}\). For \(t&gt;0\), \(e^{-t}&lt;1\), so \(N''&lt;0\): concave down</td></tr>
 </table>
+<p class="note">Where the derivatives come from: \(N=(1+e^{-t})^{-1}\), so \(N'=-(1+e^{-t})^{-2}\cdot(-e^{-t})=\frac{e^{-t}}{(1+e^{-t})^2}\). Quotient rule on that: \(N''=\frac{-e^{-t}(1+e^{-t})^2-e^{-t}\cdot2(1+e^{-t})(-e^{-t})}{(1+e^{-t})^4}=\frac{e^{-t}\big(-(1+e^{-t})+2e^{-t}\big)}{(1+e^{-t})^3}=\frac{e^{-t}(e^{-t}-1)}{(1+e^{-t})^3}\).</p>
 <div class="ex">Starts at \(\left(0,\frac12\right)\), rises and levels off toward \(N=1\). Concave down everywhere on the domain, so there are no points of inflection.</div>
 <p class="note">On all of \(\mathbb{R}\), the logistic curve has an inflection point at \(t=0\). With \(t\ge0\), that's an endpoint, so it doesn't count here.</p>
 <div class="graphs">
@@ -7023,7 +7393,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   <tr><td>B</td><td>\(f(0)=0\): intercept \((0,0)\)</td></tr>
   <tr><td>C</td><td>Bounded interval, so no asymptotes</td></tr>
   <tr><td>D</td><td>FTC: \(f'(x)=\ln(\sin^2x+1)\ge0\), and it's 0 only at the endpoints. Increasing on \([0,\pi]\); no local extrema</td></tr>
-  <tr><td>E</td><td>\(f''(x)=\frac{2\sin x\cos x}{\sin^2x+1}=\frac{\sin2x}{\sin^2x+1}\): positive on \(\left(0,\frac{\pi}{2}\right)\), negative on \(\left(\frac{\pi}{2},\pi\right)\)</td></tr>
+  <tr><td>E</td><td>Chain rule on \(\ln(u)\) with \(u=\sin^2x+1\): \(f''(x)=\frac{2\sin x\cos x}{\sin^2x+1}=\frac{\sin2x}{\sin^2x+1}\). The bottom is positive; \(\sin2x&gt;0\) on \(\left(0,\frac{\pi}{2}\right)\) and \(&lt;0\) on \(\left(\frac{\pi}{2},\pi\right)\)</td></tr>
 </table>
 <div class="ex">Concave up on \(\left[0,\frac{\pi}{2}\right]\), concave down on \(\left[\frac{\pi}{2},\pi\right]\). Point of inflection \(\left(\frac{\pi}{2},\approx0.6\right)\). Ends at \((\pi,\approx1.2)\).</div>
 <div class="graphs">
@@ -10003,6 +10373,23 @@ region('g2-flat', {xmin: 0, xmax: 2, ymin: -9, ymax: 11,
   dots: [[1, -7], [1.5, -3]], open: [[1.5, -7]], vlines: [1.5],
   xt: [[1, '1'], [1.5, '1.5']], yt: [[-7, '−7'], [-3, '−3']],
   labels: [[1.55, -5, 'Δy = 4', 'start']]});
+{
+  const L = x => 1 + 0.5 * x;
+  region('g2-ptslope', {xmin: -0.4, xmax: 5, ymin: -0.4, ymax: 4, h: 180,
+    curves: [{f: L, a: 0, b: 5, col: 'var(--warn-border)', lab: 'slope m', lx: 4.9, ly: 3.75, anchor: 'end'},
+             {f: t => 4, a: 2, b: 3, y: true, col: 'var(--text)', dash: '3 3'}, {f: x => 2, a: 2, b: 4, col: 'var(--text)', dash: '3 3'}],
+    dots: [[2, 2], [4, 3]], vlines: [2], hlines: [2],
+    xt: [[2, 'x₀']], yt: [[2, 'y₀']],
+    labels: [[3, 1.65, 'Δx'], [4.1, 2.45, 'Δy', 'start'], [3.95, 3.3, '(x, y)', 'end'], [1.95, 2.3, '(x₀, y₀)', 'end']]});
+}
+{
+  const f = x => Math.sqrt(x), a = 2, m = 1 / (2 * Math.sqrt(2));
+  region('g2-tanline', {xmin: -0.3, xmax: 5, ymin: -0.3, ymax: 2.6, h: 180,
+    curves: [{f, a: 0, b: 5, lab: 'y = f(x)', lx: 4.9, ly: 1.85, anchor: 'end'},
+             {f: x => f(a) + m * (x - a), a: 0, b: 4.8, col: 'var(--warn-border)', dash: '5 3', lab: 'y = f(a) + f′(a)(x − a)', lx: 0.1, ly: 2.45, anchor: 'start'}],
+    dots: [[a, f(a)]], vlines: [a], hlines: [f(a)],
+    xt: [[a, 'a']], yt: [[f(a), 'f(a)']]});
+}
 
   }
   // ---------- Lec 3 graphs ----------
@@ -10185,6 +10572,24 @@ region('g7-dist', {xmin: -0.5, xmax: 6.5, ymin: -0.5, ymax: 4,
     dots: [[0, 1], [1, 2], [2, 1]],
     labels: [[0.5, 0.45, '1'], [1.5, 0.9, '2'], [2.5, 0.45, '1']]});
 }
+{
+  const s3 = Math.sqrt(3), s5 = Math.sqrt(5);
+  region('g7-vband', {xmin: -3, xmax: 3, ymin: -0.6, ymax: 3,
+    fills: [between(x => s5, x => s3, -s5, -s3), between(x => s5, x => s3, s3, s5)],
+    hlines: [s3, s5],
+    vlines: [-s5, -s3, s3, s5],
+    curves: [{f: x => Math.abs(x), a: -2.8, b: 2.8, lab: 'y = |x|', lx: 0.25, ly: 0.9}],
+    yt: [[s3, '√3'], [s5, '√5']],
+    labels: [[-s5, -0.45, '-√5'], [-s3 + 0.15, -0.45, '-√3'], [s3 - 0.15, -0.45, '√3'], [s5, -0.45, '√5']]});
+}
+{
+  const k = 2 / Math.sqrt(Math.PI), g = t => k * Math.exp(-t * t);
+  region('g7-bell', {xmin: -3, xmax: 3, ymin: -0.15, ymax: 1.35,
+    fills: [between(g, t => 0, 0, 1)],
+    curves: [{f: g, a: -3, b: 3, lab: 'y = (2/√π)e^(−t²)', lx: 0.55, ly: 1.15}],
+    xt: [[-2, '-2'], [-1, '-1'], [1, 'x = 1'], [2, '2']],
+    labels: [[0.5, 0.3, 'erf(1)']]});
+}
 
   }
   // ---------- Lec 8 graphs ----------
@@ -10261,6 +10666,16 @@ region('g7-dist', {xmin: -0.5, xmax: 6.5, ymin: -0.5, ymax: 4,
     ],
     dots: [[-2, 0], [0, -2]],
     xt: [[-2, '−2'], [2, '2'], [4, '4']], yt: [[-2, '−2'], [2, '2'], [4, '4']]});
+}
+{
+  // prof's slide-13 sketch: up, down, up curve failing the Horizontal Line Test (f = x^3 - 3x, line y = 1)
+  const f = x => x * x * x - 3 * x;
+  region('g9-updown', {xmin: -2.4, xmax: 2.4, ymin: -2.6, ymax: 3.2,
+    curves: [{f: f, a: -2.15, b: 2.15, lab: 'y = f(x)', lx: 1.3, ly: 2.6}],
+    hlines: [1],
+    dots: [[-1.5321, 1], [-0.3473, 1], [1.8794, 1]],
+    labels: [[-1.5321, 1.35, 'x₁'], [-0.3473, 1.35, 'x₂'], [1.8794, 0.55, 'x₃']],
+    xt: [[-2, '−2'], [-1, '−1'], [1, '1'], [2, '2']], yt: [[1, '1']]});
 }
 
   }
@@ -10374,6 +10789,21 @@ region('g10-log', {xmin: -3, xmax: 5, ymin: -3, ymax: 5, h: 230,
     dots: [[P / 2, 0], [3 * P / 2, 0]],
     xt: [[P / 2, 'π/2'], [P, 'π'], [3 * P / 2, '3π/2'], [2 * P, '2π']], yt: [[2, '2'], [-2, '−2']]});
 }
+{
+  // prof's slide-6 sketch: tan on the tangent line x = 1, cot on the line y = 1
+  const t = 0.6, c = Math.cos(t), sn = Math.sin(t), tn = Math.tan(t), ct = 1 / tn;
+  region('g12-tanline', {xmin: -1.6, xmax: 2.0, ymin: -1.3, ymax: 1.55, h: 260,
+    curves: [
+      {f: x => Math.sqrt(Math.max(0, 1 - x * x)), a: -1, b: 1, col: 'var(--muted)'},
+      {f: x => -Math.sqrt(Math.max(0, 1 - x * x)), a: -1, b: 1, col: 'var(--muted)'},
+      {f: x => x * tn, a: 0, b: ct, lab: 'θ', lx: 0.28, ly: 0.08},
+      {f: y => c, a: 0, b: sn, y: true, col: 'var(--warn-border)', dash: '3 3'}
+    ],
+    vlines: [1], hlines: [1],
+    dots: [[c, sn], [1, tn], [ct, 1]],
+    labels: [[c - 0.05, sn + 0.12, '(cos θ, sin θ)', 'end'], [1.06, tn - 0.12, 'tan θ', 'start'], [ct + 0.06, 1.12, 'cot θ', 'start'], [1.45, -0.7, 'x = 1', 'middle'], [-1.2, 1.1, 'y = 1', 'middle']],
+    xt: [[-1, '−1'], [1, '1']], yt: [[-1, '−1']]});
+}
 
   }
   // ---------- Lec 13 graphs ----------
@@ -10475,6 +10905,58 @@ region('g10-log', {xmin: -3, xmax: 5, ymin: -3, ymax: 5, h: 230,
     labels: [[2, 8.6, '(2, 7)'], [7, 24.2, '(7, 23)']]
   });
 }
+{
+  const P = Math.PI;
+  region('g13-vs', {
+    xmin: -0.2, xmax: 2 * P + 0.3, ymin: -1.6, ymax: 3.5,
+    curves: [
+      { f: Math.sin, a: 0, b: 2 * P, col: 'var(--warn-border)', lab: 'sin θ', lx: 3.4, ly: -1.35 },
+      { f: t => 2 * Math.sin(3 * t) + 1, a: 0, b: 2 * P, lab: '2 sin 3θ + 1', lx: 2.3, ly: 3.25 }
+    ],
+    xt: [[P / 6, 'π/6'], [P / 2, 'π/2'], [P, 'π'], [3 * P / 2, '3π/2'], [2 * P, '2π']],
+    yt: [[3, '3'], [1, '1'], [-1, '−1']],
+    dots: [[P / 6, 3], [P / 2, -1]]
+  });
+}
+{
+  const P = Math.PI;
+  region('g13-quant', {
+    xmin: 0.01, xmax: 9.4, ymin: 0.2, ymax: 4.3,
+    curves: [
+      { f: x => 2 + 1.2 * Math.sin(x), a: 1.0, b: 9.2 },
+      { f: () => 5 * P / 2, a: 2, b: 3.2, y: true, col: 'var(--text)' },
+      { f: () => 3.75, a: P / 2, b: 5 * P / 2, col: 'var(--text)' }
+    ],
+    hlines: [3.2, 2, 0.8],
+    dots: [[P / 2, 3.2], [5 * P / 2, 3.2], [3 * P / 2, 0.8]],
+    labels: [[0.3, 3.35, 'max', 'start'], [0.3, 2.15, 'average', 'start'], [0.3, 0.95, 'min', 'start'], [5 * P / 2 + 0.15, 2.5, 'amplitude', 'start'], [3 * P / 2, 3.9, 'period']]
+  });
+}
+{
+  const P = Math.PI, H = 200 * Math.tan(P / 3), o = 30;
+  region('g13-balloon', {
+    xmin: 1, xmax: 290, ymin: -40, ymax: 385,
+    curves: [
+      { f: x => (x - o) * Math.tan(P / 3), a: o, b: o + 200, col: 'var(--muted)', dash: '5 3' },
+      { f: () => o + 200, a: 0, b: H, y: true },
+      { f: () => 0, a: o, b: o + 200, col: 'var(--text)' }
+    ],
+    dots: [[o, 0], [o + 200, H]],
+    labels: [[o + 100, -28, '200 m'], [o + 212, H / 2, 'y', 'start'], [o + 28, 14, 'θ', 'start'], [o + 200, H + 12, 'balloon'], [o, -28, 'observer']]
+  });
+}
+{
+  const t = 50 * Math.PI / 180, d = 3 * Math.cos(t), h = 3 * Math.sin(t), o = 0.3;
+  region('g13-ladder', {
+    xmin: 0.01, xmax: 3.2, ymin: -0.45, ymax: 2.7,
+    curves: [
+      { f: x => (x - o) * Math.tan(t), a: o, b: o + d },
+      { f: () => o + d, a: 0, b: h + 0.2, y: true, col: 'var(--text)' },
+      { f: () => 0, a: o, b: o + d, col: 'var(--text)' }
+    ],
+    labels: [[o + d / 2 - 0.15, h / 2 + 0.15, '3 m', 'end'], [o + d / 2, -0.32, 'd = 3 cos θ'], [o + 0.32, 0.1, 'θ', 'start'], [o + d + 0.08, h / 2, 'wall', 'start']]
+  });
+}
 
   }
   // ---------- Lec 14 graphs ----------
@@ -10563,6 +11045,79 @@ region('g10-log', {xmin: -3, xmax: 5, ymin: -3, ymax: 5, h: 230,
     open: [[-3 * P / 2, P / 2], [-3 * P / 2, -P / 2], [-P / 2, P / 2], [-P / 2, -P / 2], [P / 2, P / 2], [P / 2, -P / 2], [3 * P / 2, P / 2], [3 * P / 2, -P / 2]]
   });
 }
+{
+  const P = Math.PI;
+  region('g14-cofunc', {
+    xmin: -P - 0.3, xmax: 2 * P + 0.3, ymin: -1.4, ymax: 1.5,
+    curves: [
+      { f: Math.sin, a: -P - 0.3, b: 2 * P + 0.3, col: 'var(--warn-border)', dash: '5 3', lab: 'sin x', lx: 4.3, ly: 1.2 },
+      { f: Math.cos, a: -P - 0.3, b: 2 * P + 0.3, lab: 'cos x', lx: 0.15, ly: 1.2 }
+    ],
+    xt: [[-P / 2, '−π/2'], [P / 2, 'π/2'], [P, 'π'], [3 * P / 2, '3π/2'], [2 * P, '2π']],
+    yt: [[1, '1'], [-1, '−1']],
+    dots: [[0, 1], [P / 2, 1]]
+  });
+}
+{
+  const P = Math.PI;
+  region('g14-cosres', {
+    xmin: -0.4, xmax: P + 0.5, ymin: -1.4, ymax: 1.4,
+    curves: [{ f: Math.cos, a: 0, b: P, col: 'var(--warn-border)', lab: 'x = cos θ', lx: 1.9, ly: 0.9 }],
+    xt: [[P / 2, 'π/2'], [P, 'π']],
+    yt: [[1, '1'], [-1, '−1']],
+    dots: [[0, 1], [P / 2, 0], [P, -1]],
+    labels: [[P + 0.35, 0.12, 'θ']]
+  });
+}
+{
+  const P = Math.PI;
+  region('g14-tanres', {
+    xmin: -P / 2 - 0.4, xmax: P / 2 + 0.4, ymin: -5, ymax: 5,
+    curves: [{ f: Math.tan, a: -Math.atan(5), b: Math.atan(5), col: 'var(--warn-border)', lab: 'x = tan θ', lx: 0.15, ly: 3.8 }],
+    vlines: [-P / 2, P / 2],
+    xt: [[-P / 2, '−π/2'], [P / 2, 'π/2']],
+    dots: [[0, 0]]
+  });
+}
+{
+  const o = 1;
+  region('g14-tri1', {
+    xmin: 0.01, xmax: 4.6, ymin: -1.1, ymax: 7.8, h: 240,
+    curves: [
+      { f: x => 7 * (x - o), a: o, b: o + 1 },
+      { f: () => o + 1, a: 0, b: 7, y: true, col: 'var(--text)' },
+      { f: () => 0, a: o, b: o + 1, col: 'var(--text)' }
+    ],
+    labels: [[o + 0.5, -0.75, '1'], [o + 1.15, 3.5, '7 (opp)', 'start'], [o + 0.35, 4.2, 'h = √50', 'end'], [o + 0.22, 0.25, 'θ', 'start']]
+  });
+}
+{
+  const o = 0.5;
+  region('g14-tri2', {
+    xmin: 0.01, xmax: 4.3, ymin: -0.6, ymax: 1.8,
+    curves: [
+      { f: x => (x - o) / 3, a: o, b: o + 3 },
+      { f: () => o + 3, a: 0, b: 1, y: true, col: 'var(--text)' },
+      { f: () => 0, a: o, b: o + 3, col: 'var(--text)' }
+    ],
+    labels: [[o + 1.5, -0.4, '3 (adj)'], [o + 3.1, 0.45, '1 (opp)', 'start'], [o + 1.5, 0.8, 'h = √10', 'end'], [o + 0.55, 0.06, 'θ', 'start']]
+  });
+}
+{
+  const s = Math.sqrt(15);
+  region('g14-tri3', {
+    xmin: -4.6, xmax: 4.6, ymin: -1, ymax: 4.6, h: 210,
+    curves: [
+      { f: x => -s * x, a: -1, b: 0 },
+      { f: () => -1, a: 0, b: s, y: true, col: 'var(--text)' },
+      { f: () => 0, a: -1, b: 0, col: 'var(--warn-border)' },
+      { f: x => Math.sqrt(Math.max(0, 16 - x * x)), a: -4, b: 4, col: 'var(--muted)', dash: '2 3' }
+    ],
+    xt: [[-4, '−4'], [-1, '−1'], [4, '4']],
+    dots: [[-1, s]],
+    labels: [[-1.15, s / 2, 'o = √15', 'end'], [-0.2, s / 2 + 0.3, '4', 'start'], [0.6, 0.45, 'θ', 'start']]
+  });
+}
 
   }
   // ---------- Lec 16 graphs ----------
@@ -10636,9 +11191,110 @@ region('g10-log', {xmin: -3, xmax: 5, ymin: -3, ymax: 5, h: 230,
     labels: [[0.95, E + 0.15, 'slope e', 'end'], [E + 0.1, 0.45, 'slope 1/e', 'start']]
   });
 }
+{
+  const o = 0.4, a = 2.4, x = 1.6;
+  region('g17-tri', {
+    xmin: 0.01, xmax: 3.9, ymin: -0.55, ymax: 2.0,
+    curves: [
+      { f: t => (t - o) * x / a, a: o, b: o + a },
+      { f: () => o + a, a: 0, b: x, y: true, col: 'var(--text)' },
+      { f: () => 0, a: o, b: o + a, col: 'var(--text)' }
+    ],
+    labels: [[o + a / 2, -0.38, 'a = √(1 − x²)'], [o + a + 0.1, x / 2, 'x', 'start'], [o + a / 2 - 0.1, x / 2 + 0.2, '1', 'end'], [o + 0.45, 0.08, 'y', 'start']]
+  });
+}
 
   }
 
+  // ---------- Lec 18 added graphs ----------
+  {
+region('g18-ln', { xmin: -0.5, xmax: 5, ymin: -3.5, ymax: 2.2,
+  curves: [{ f: Math.log, a: 0.02, b: 4.9, lab: 'y = ln x', lx: 3, ly: 1.5 }],
+  xt: [[1, '1'], [3, '3']], yt: [[-2, '−2'], [1, '1']], dots: [[1, 0]] });
+{
+  const H = Math.PI / 2;
+  region('g18-tan', { xmin: -2.2, xmax: 4.2, ymin: -4, ymax: 4,
+    curves: [{ f: Math.tan, a: -H + 0.02, b: H - 0.02, lab: 'y = tan x', lx: -2.1, ly: 3 },
+             { f: Math.tan, a: H + 0.02, b: 3 * H - 0.02 }],
+    vlines: [-H, H, 3 * H], xt: [[H, 'π/2'], [Math.PI, 'π']] });
+}
+
+  }
+  // ---------- Lec 19 added graphs ----------
+  {
+region('g19-hole', { xmin: -1.6, xmax: 2.6, ymin: -0.8, ymax: 3.2,
+  curves: [{ f: x => x + 1, a: -1.5, b: 2.2 }],
+  open: [[1, 2]], xt: [[-1, '−1'], [1, '1'], [2, '2']], yt: [[1, '1'], [2, '2']] });
+region('g19-jump', { xmin: -0.6, xmax: 2.6, ymin: -1.4, ymax: 1.8,
+  curves: [{ f: x => 2 * x ** 3 - 1, a: -0.5, b: 1 }, { f: x => x - 1, a: 1, b: 2.5 }],
+  open: [[1, 1]], dots: [[1, 0]], xt: [[1, '1'], [2, '2']], yt: [[1, '1'], [-1, '−1']] });
+
+  }
+  // ---------- Lec 23 added graphs ----------
+  {
+region('g23-xlnx', { xmin: -0.1, xmax: 1.6, ymin: -0.5, ymax: 0.8,
+  curves: [{ f: x => x * Math.log(x), a: 0.0005, b: 1.55, lab: 'y = x ln x', lx: 1.0, ly: 0.55 }],
+  open: [[0, 0]], dots: [[1, 0], [1 / Math.E, -1 / Math.E]],
+  xt: [[1, '1'], [1 / Math.E, '1/e']], yt: [[-1 / Math.E, '−1/e']] });
+
+  }
+  // ---------- Lec 24 added graphs ----------
+  {
+region('g24-none', { xmin: -4, xmax: 4, ymin: -5, ymax: 5,
+  curves: [{ f: x => (x ** 3 + 3 * x) / (x * x + 1), a: -3.9, b: 3.9 }],
+  xt: [[-2, '−2'], [2, '2']], yt: [[-4, '−4'], [4, '4']] });
+region('g24-pw', { xmin: -1, xmax: 5, ymin: -4, ymax: 3,
+  curves: [{ f: x => x, a: -0.9, b: 2 }, { f: x => 1 / (2 - x), a: 2.001, b: 4.9 }],
+  vlines: [2], dots: [[2, 2]], xt: [[2, '2'], [4, '4']], yt: [[2, '2'], [-2, '−2']] });
+
+  }
+  // ---------- Lec 25 added graphs ----------
+  {
+  // ---------- Lec 25 audit graphs (new svgs only; old svgs are drawn by plot()/curve()) ----------
+  { // slide 8: read increasing/decreasing intervals off a graph
+    const A = -1, B = 0.25, C = 1, D = 2;
+    const left = x => 1 + 0.6 * (x - A) ** 2, mid = x => 2.55 - 0.992 * (x - B) ** 2, right = x => (x - D) ** 2;
+    region('g25-incex', { xmin: -2.3, xmax: 3.1, ymin: -0.4, ymax: 3, h: 180,
+      curves: [{ f: left, a: -2.1, b: A }, { f: mid, a: A, b: C }, { f: right, a: C, b: 2.95 }],
+      dots: [[A, left(A)], [B, mid(B)], [C, mid(C)], [D, 0]], open: [[C, right(C)]],
+      xt: [[A, 'a'], [B, 'b'], [C, 'c'], [D, 'd']],
+      labels: [[-1.65, 2.05, '↘'], [-0.6, 2.4, '↗'], [0.8, 2.75, '↘'], [1.5, 0.75, '↘'], [2.65, 0.95, '↗']] });
+  }
+  { // local max / local min shapes
+    region('g25-locshape', { xmin: -2.4, xmax: 2.4, ymin: -0.3, ymax: 2.2, h: 160,
+      curves: [{ f: x => 1.8 - 1.6 * (x + 1.2) ** 2, a: -2.25, b: -0.15 },
+               { f: x => 0.6 + 1.6 * (x - 1.2) ** 2, a: 0.25, b: 2.15 }],
+      dots: [[-1.2, 1.8], [1.2, 0.6]], xt: [[-1.2, 'c'], [1.2, 'c']],
+      labels: [[-1.2, 2.02, 'local max f(c)'], [1.2, 0.33, 'local min f(c)'], [-2.1, 1.5, 'inc'], [-0.3, 1.5, 'dec'], [0.35, 0.8, 'dec'], [2.05, 0.8, 'inc']] });
+  }
+  region('g25-cube', { xmin: -1.6, xmax: 1.6, ymin: -2.2, ymax: 2.2, h: 170,
+    curves: [{ f: x => x ** 3, a: -1.3, b: 1.3, lab: 'y = x³', lx: 0.55, ly: 1.6 }],
+    dots: [[0, 0]], xt: [[-1, '−1'], [1, '1']], yt: [[1, '1'], [-1, '−1']] });
+  region('g25-cbrt', { xmin: -2.2, xmax: 2.2, ymin: -1.6, ymax: 1.6, h: 170,
+    curves: [{ f: Math.cbrt, a: -2.1, b: 2.1, lab: 'y = ∛x', lx: 0.5, ly: 1.25 },
+             { f: y => 0, a: -1.4, b: 1.4, y: true, col: 'var(--warn-border)', dash: '4 3' }],
+    dots: [[0, 0]], xt: [[-1, '−1'], [1, '1']], yt: [[1, '1'], [-1, '−1']] });
+
+  }
+  // ---------- Lec 26 added graphs ----------
+  {
+  // ---------- Lec 26 audit graphs (new svgs only; old svgs are drawn by plot()) ----------
+  { // slides 14-15: concave up / concave down shapes with tangent lines
+    const E = Math.exp;
+    const d = (f, x) => (f(x + 1e-4) - f(x - 1e-4)) / 2e-4;
+    const tan = (f, x0) => ({ f: x => f(x0) + d(f, x0) * (x - x0), a: x0 - 0.38, b: x0 + 0.38, col: 'var(--warn-border)', dash: '4 3' });
+    const draw = (id, segs, pts, labs) => region(id, { xmin: 0.02, xmax: 6, ymin: 0.01, ymax: 1.6, h: 140,
+      curves: segs.map(([f, a, b]) => ({ f, a, b })).concat(pts.map(([i, x0]) => tan(segs[i][0], x0))),
+      dots: pts.map(([i, x0]) => [x0, segs[i][0](x0)]), labels: labs });
+    draw('g26-cup', [[x => 0.15 + 1.2 * E(-1.6 * (x - 0.1)), 0.1, 1.6], [x => 0.15 + 1.2 * E(1.6 * (x - 3.6)), 2.1, 3.6], [x => 0.2 + (x - 4.85) ** 2, 3.85, 5.85]],
+      [[0, 0.45], [0, 1.15], [1, 2.55], [1, 3.25], [2, 4.3], [2, 5.4]],
+      [[0.85, 1.48, 'falling ∪'], [2.85, 1.48, 'rising ∪'], [4.85, 1.48, '∪']]);
+    draw('g26-cdown', [[x => 1.35 - 1.2 * E(-1.6 * (x - 0.1)), 0.1, 1.6], [x => 1.35 - 1.2 * E(1.6 * (x - 3.6)), 2.1, 3.6], [x => 1.3 - (x - 4.85) ** 2, 3.85, 5.85]],
+      [[0, 0.45], [0, 1.15], [1, 2.55], [1, 3.25], [2, 4.3], [2, 5.4]],
+      [[0.85, 0.08, 'rising ∩'], [2.85, 0.08, 'falling ∩'], [4.85, 0.08, '∩']]);
+  }
+
+  }
   // Search: highlights matches across all tabs and hides non-matching cards.
   // Originals are captured as raw TeX before KaTeX renders, then re-rendered after each search.
   const originals = new Map();

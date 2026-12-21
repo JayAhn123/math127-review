@@ -129,6 +129,14 @@
     .focus { padding: 8px 10px; }
   }
 
+  .pdfbox { margin: 10px 0 18px; }
+  .pdfbtns { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+  main a.pdfbtn { border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600;
+    padding: 8px 16px; border-radius: 8px; text-decoration: none; }
+  .pdfview { width: 100%; height: 78vh; min-height: 420px; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+  [id^="pf1-"], [id^="pf2-"] { scroll-margin-top: 190px; }
+  @media (max-width: 700px) { .pdfview { display: none; } }  /* phones only show page 1 of an embedded PDF; the button opens all of it */
+
   /* ---------- Phones ---------- */
   /* KaTeX keeps a hidden MathML copy of every formula; anchoring it to its formula stops long ones from widening the page. */
   .katex, .katex-display { position: relative; }
@@ -444,6 +452,1133 @@
   <div id="mock-ps"></div>
   <div class="result" id="mock-ps-score"></div>
 </div>
+</section>
+
+<!-- ================= PRACTICE FINAL 1 ================= -->
+<section class="chapter" id="pf1">
+<h2>📄 Practice Final 1</h2>
+<div class="examcard">
+  <div><b>Same format as the real final:</b> 18 multiple choice (1 mark each) + 16 problems, 73 marks in total</div>
+  <div><b>How to use it:</b> do the PDF on paper first, then check each question against the answer sheet below.</div>
+</div>
+<nav class="jump">Jump to:
+  <a href="#pf1-pdf">The exam (PDF)</a> · <a href="#pf1-key">Answer key</a> · <a href="#pf1-mc">Multiple choice solutions</a> · <a href="#pf1-long">Problem solutions</a>
+</nav>
+<div class="pdfbox" id="pf1-pdf">
+  <p class="pdfbtns"><a class="pdfbtn" href="practice-final-1.pdf" target="_blank" rel="noopener">📄 Open the exam PDF</a> <a class="pdfbtn" href="practice-final-1.pdf" download="Practice Final 1.pdf">⬇ Download</a></p>
+  <iframe class="pdfview" src="practice-final-1.pdf#navpanes=0&view=FitH" title="Practice Final 1 (PDF)" loading="lazy"></iframe>
+</div>
+
+<h3 class="part" id="pf1-key">Answer key</h3>
+<details><summary>Show all the answers</summary><div class="body">
+<table><tr><th>Q</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>Ans</th><td>c</td><td>a</td><td>e</td><td>d</td><td>b</td><td>e</td></tr></table>
+<table><tr><th>Q</th><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><th>Ans</th><td>d</td><td>d</td><td>a</td><td>b</td><td>b</td><td>e</td></tr></table>
+<table><tr><th>Q</th><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr><tr><th>Ans</th><td>a</td><td>b</td><td>b</td><td>c</td><td>b</td><td>b,d</td></tr></table>
+<table>
+  <tr><th>Q</th><th>Answer</th></tr>
+  <tr><td>19</td><td>\(\cos\left(\arcsin\frac14\right)=\dfrac{\sqrt{15}}4\)</td></tr>
+  <tr><td>20</td><td>\(y=\arctan(x)+2-\dfrac\pi4\)</td></tr>
+  <tr><td>21(a)</td><td>\(\dfrac35\)</td></tr>
+  <tr><td>21(b)</td><td>\(e^2\)</td></tr>
+  <tr><td>22</td><td>Horizontal asymptotes: \(y=\frac12\) and \(y=-\frac12\)</td></tr>
+  <tr><td>23(a)</td><td>\(f'(x)=\dfrac{2}{\sqrt{1-x^2}}\)</td></tr>
+  <tr><td>23(b)</td><td>\(g'(x)=(\sec x)^x\left[\ln(\sec x)+x\tan x\right]\)</td></tr>
+  <tr><td>23(c)</td><td>\(h'(x)=e^{3x}\sin(e^x)\)</td></tr>
+  <tr><td>24(a)</td><td>\(e^x+\ln|x|+C\)</td></tr>
+  <tr><td>24(b)</td><td>\(\dfrac23x^{3/2}+2x^{1/2}+C\)</td></tr>
+  <tr><td>24(c)</td><td>\(\dfrac1{\ln2}-1\approx0.443\)</td></tr>
+  <tr><td>25</td><td>\(\dfrac{dy}{dx}=\dfrac{1-y^2\cos(xy^2)}{2xy\cos(xy^2)}\)</td></tr>
+  <tr><td>26</td><td>\(P_{2,0}(x)=\dfrac\pi2-x\)</td></tr>
+  <tr><td>27</td><td>Proof: see the solution</td></tr>
+  <tr><td>28(a)</td><td>Proof: see the solution</td></tr>
+  <tr><td>28(b)</td><td>\(x=\sqrt{10}\approx3.16\) m</td></tr>
+  <tr><td>29</td><td>\(x\in(-\infty,-17)\cup(13,\infty)\)</td></tr>
+  <tr><td>30</td><td>\(A=\displaystyle\int_{-1}^2(2-x^2+x)\,dx\)</td></tr>
+  <tr><td>31</td><td>The error is at most \(0.00375=\frac{3}{800}\).</td></tr>
+  <tr><td>32</td><td>\(f^{-1}(y)=\sqrt{y^2-1}\), with domain \([1,\sqrt{10}]\) and range \([0,3]\)</td></tr>
+  <tr><td>33</td><td>\(R_{20}=\dfrac{309}{20}=15.45\)</td></tr>
+  <tr><td>34(a)</td><td>Domain: \((-\infty,\infty)\)</td></tr>
+  <tr><td>34(b)</td><td>\((0,1)\), \((-1,0)\) and \((1,0)\)</td></tr>
+  <tr><td>34(c)</td><td>Neither limit is finite, so there are <b>no horizontal asymptotes</b>.</td></tr>
+  <tr><td>34(d)</td><td><b>Critical points:</b> \((-1,0)\), \((0,1)\), \((1,0)\)<br>
+<b>Increasing:</b> \([-1,0]\) and \([1,\infty)\)<br><b>Decreasing:</b> \((-\infty,-1]\) and \([0,1]\)<br>
+<b>Local max:</b> \(f(0)=1\) &nbsp; <b>Local min:</b> \(f(-1)=f(1)=0\)</td></tr>
+  <tr><td>34(e)</td><td><b>Concave up:</b> \((-\infty,-\sqrt3]\) and \([\sqrt3,\infty)\)<br>
+<b>Concave down:</b> \([-\sqrt3,-1]\), \([-1,1]\) and \([1,\sqrt3]\)<br>
+<b>Points of inflection:</b> \((-\sqrt3,1.6)\) and \((\sqrt3,1.6)\)</td></tr>
+  <tr><td>34(f)</td><td>See the sketch in the solution</td></tr>
+</table>
+<p class="note">These answers were worked out here, not taken from an official solution.</p>
+</div></details>
+
+<h3 class="part" id="pf1-mc">Multiple choice solutions</h3>
+<details open><summary>Q1 · Order of \(y''-y^2y'=xy'''\) [1]</summary><div class="body">
+<p>(a) 1 &nbsp; (b) 2 &nbsp; (c) 3 &nbsp; (d) 4</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) The order is 3.</b> The order is the <b>highest derivative</b> that appears. Here that's \(y'''\).</p>
+<p class="note">(a) and (b): \(y'\) and \(y''\) do appear, but they aren't the highest. (d): nothing here is differentiated four times. The square on \(y^2\) is a power, not a derivative, so it doesn't count.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec3');return false;">Lec 3</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q2 · Simplify \(\dfrac{(n-2)!}{n!}\) [1]</summary><div class="body">
+<p>(a) \(\frac{1}{(n-1)n}\) &nbsp; (b) \((n-1)!\) &nbsp; (c) \(1-2!\) &nbsp; (d) \((n+1)(n+2)\) &nbsp; (e) \(\frac{n-2}{n}\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(a).</b> Peel factors off the <b>bigger</b> factorial until it matches the smaller one:</p>
+\[\frac{(n-2)!}{n!}=\frac{(n-2)!}{n(n-1)(n-2)!}=\frac{1}{n(n-1)}\]
+<p class="note">Quick check with \(n=4\): \(\frac{2!}{4!}=\frac{2}{24}=\frac1{12}\). (a) gives \(\frac1{3\cdot4}=\frac1{12}\) ✓. (b) gives 6, (c) gives \(-1\), (d) gives 30, and (e) gives \(\frac12\). You can't cancel the "!" signs, which is what (e) does.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec16');return false;">Lec 16</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q3 · Domain and range of \(\arccos(x)\) [1]</summary><div class="body">
+<p>(a) domain \((-\infty,\infty)\), range \([-1,1]\)<br>(b) domain \((-\infty,\infty)\), range \([-\frac\pi2,\frac\pi2]\)<br>(c) domain \([-1,1]\), range \((-\infty,\infty)\)<br>(d) domain \([-1,1]\), range \([-\frac\pi2,\frac\pi2]\)<br>(e) domain \([-1,1]\), range \([0,\pi]\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(e).</b> \(\arccos\) undoes \(\cos\) on its principal interval \([0,\pi]\), so inputs and outputs swap:</p>
+<ul><li>Domain of \(\arccos\) = range of \(\cos\) = \([-1,1]\)</li><li>Range of \(\arccos\) = principal interval = \([0,\pi]\)</li></ul>
+<p class="note">(a) describes \(\cos x\) itself. (b) mixes the domain of \(\arctan\) with the range of \(\arcsin\). (c) has the right domain, but the outputs are limited to the principal interval. (d) is \(\arcsin x\), the main trap.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec14');return false;">Lec 14</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q4 · Richter: magnitude 8 vs magnitude 6.5 [1]</summary><div class="body">
+<p>(a) 1.5 times &nbsp; (b) 10 times &nbsp; (c) 15 times &nbsp; (d) 30 times &nbsp; (e) 100 times stronger</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d) About 30 times.</b> On a base-10 log scale, a <b>difference</b> on the scale is a <b>power of 10</b>:</p>
+\[\frac{10^{8}}{10^{6.5}}=10^{1.5}=10\sqrt{10}\approx10(3.16)=31.6\]
+<p class="note">(a) is just \(8-6.5\). (b) is a difference of 1 and (e) is a difference of 2, so the answer must be between 10 and 100. (c) is \(10\times1.5\) instead of \(10^{1.5}\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec11');return false;">Lec 11</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q5 · Binomial approximation of \((1+x^{3/4})^4\) [1]</summary><div class="body">
+<p>(a) \(1+x^{3/4}\) &nbsp; (b) \(1+4x^{3/4}\) &nbsp; (c) \(1+x^3\) &nbsp; (d) \(1+4x^3\) &nbsp; (e) \(\left(1+\frac34x\right)^4\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b).</b> \((1+u)^k\approx1+ku\) when \(u\) is close to 0. Here \(u=x^{3/4}\) and \(k=4\):</p>
+\[(1+x^{3/4})^4\approx1+4x^{3/4}\]
+<p class="note">(a) forgets the \(k=4\). (c) and (d) also raise \(x^{3/4}\) to the 4th power, but the exponent only comes down as a multiplier. (e) uses \(\frac34\) as if it were \(k\): it's part of \(u\), so leave it alone.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec31');return false;">Lec 31</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q6 · Take \(\ln\) of both sides of \(y=x^{\sin(x)}2^x\) [1]</summary><div class="body">
+<p>(a) \(\sin(x)\cdot2\ln(x)\) &nbsp; (b) \(\sin(x)\ln(x)\cdot x\ln(2)\) &nbsp; (c) \(2\sin(x)(\ln(x))^2\) &nbsp; (d) \(\sin(x)\ln(x)+2\ln(x)\) &nbsp; (e) \(\sin(x)\ln(x)+x\ln(2)\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(e).</b> The log of a product is a <b>sum</b>, and then each exponent comes down:</p>
+\[\ln y=\ln\left(x^{\sin x}\right)+\ln\left(2^x\right)=\sin(x)\ln(x)+x\ln(2)\]
+<p class="note">(a), (b) and (c) multiply the two logs instead of adding. (d) adds, but turns \(\ln(2^x)\) into \(2\ln x\). That would be \(\ln(x^2)\): the exponent is \(x\) and the base is 2.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec10');return false;">Lec 10</a> · <a href="#" onclick="showTab('lec17');return false;">Lec 17</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q7 · Time between consecutive maximums of \(H(t)=4\sin\left(\frac23t\right)+5\) [1]</summary><div class="body">
+<p>(a) \(\frac23\pi\) &nbsp; (b) \(\frac32\pi\) &nbsp; (c) \(2\pi\) &nbsp; (d) \(3\pi\) &nbsp; (e) \(4\pi\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d) \(3\pi\) seconds.</b> Max to max is one <b>period</b>:</p>
+\[T=\frac{2\pi}{b}=\frac{2\pi}{2/3}=2\pi\cdot\frac32=3\pi\]
+<p class="note">(a) puts \(b\) next to \(\pi\) without using \(\frac{2\pi}{b}\). (b) is half a period, the time from a max to the next min. (c) is the period of plain \(\sin t\). (e) uses the amplitude 4, which only affects the height.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec13');return false;">Lec 13</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q8 · \(\int_1^4f=4\), \(\int_1^4g=-5\). Find \(\int_1^4(2f(x)-g(x))\,dx\) [1]</summary><div class="body">
+<p>(a) \(-1\) &nbsp; (b) 3 &nbsp; (c) 9 &nbsp; (d) 13 &nbsp; (e) 18</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d) 13.</b> Split the integral and pull out the constant:</p>
+\[2\int_1^4f\,dx-\int_1^4g\,dx=2(4)-(-5)=8+5=13\]
+<p class="note">(a) forgets the 2 and loses a sign: \(4-5\). (b) loses the double negative: \(8-5\). (c) forgets the 2: \(4+5\). (e) doubles both: \(2(4+5)\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q9 · Discontinuity at \(x=-1\): \(f(x)=\begin{cases}\frac{3x}{x+1}&amp;x\lt-1\\\cos(\pi x^2)&amp;x\ge-1\end{cases}\) [1]</summary><div class="body">
+<p>(a) infinite &nbsp; (b) jump &nbsp; (c) removable &nbsp; (d) continuous at \(x=-1\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(a) Infinite discontinuity.</b> Check each side:</p>
+\[\lim_{x\to-1^-}\frac{3x}{x+1}=\frac{-3}{0^-}=+\infty\qquad\lim_{x\to-1^+}\cos(\pi x^2)=\cos(\pi)=-1\]
+<p>One infinite one-sided limit is enough for an infinite discontinuity.</p>
+<p class="note">(b) a jump needs <b>both</b> one-sided limits to be finite. (c) removable needs them finite and equal. (d) the limit doesn't exist, so \(f\) can't be continuous there.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q10 · If \(x\lt0\), then \(|x|\) equals… [1]</summary><div class="body">
+<p>(a) \(x\) &nbsp; (b) \(-x\) &nbsp; (c) \(-|x|\) &nbsp; (d) \(\frac{x}{|x|}\) &nbsp; (e) none of these</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) \(-x\).</b> When \(x\) is negative, \(-x\) is positive. Example: \(x=-3\) gives \(-x=3=|-3|\) ✓.</p>
+<p class="note">(a) is for \(x\ge0\); at \(-3\) it gives \(-3\). (c) is negative, and \(|x|\) never is. (d) is \(-1\) for every negative \(x\). (e) is out because (b) works.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec6');return false;">Lec 6</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q11 · If \(u=\ln(x)\), what is \(du\)? [1]</summary><div class="body">
+<p>(a) \(\frac1x\) &nbsp; (b) \(\frac1x\,dx\) &nbsp; (c) \(x\ln(x)-x\) &nbsp; (d) \(x\ln(x)-x+C\) &nbsp; (e) \((x\ln(x)-x+C)\,dx\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b).</b> The differential is \(du=f'(x)\,dx=\frac1x\,dx\).</p>
+<p class="note">(a) is \(\frac{du}{dx}\). It's missing the \(dx\), the usual lost mark. (c), (d) and (e) are built from the <b>antiderivative</b> of \(\ln x\), not the derivative.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec3');return false;">Lec 3</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q12 · Area under \(y=\sqrt x\) from \(x=1\) to \(x=4\) [1]</summary><div class="body">
+<p>(a) \(-\frac34\) &nbsp; (b) 1 &nbsp; (c) 3 &nbsp; (d) \(\frac83\) &nbsp; (e) \(\frac{14}3\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(e).</b></p>
+\[\int_1^4x^{1/2}\,dx=\left[\frac23x^{3/2}\right]_1^4=\frac23(8-1)=\frac{14}{3}\]
+<p class="note">Remember \(4^{3/2}=(\sqrt4)^3=8\). Sense check: \(\sqrt x\) is between 1 and 2 on an interval of width 3, so the area is between 3 and 6. Only (e) fits. (a) can't be right because this area is positive. (b) is \(\sqrt4-\sqrt1\), with no antiderivative taken. (c) is just the width \(4-1\). (d) is \(\frac23\cdot4\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec5');return false;">Lec 5</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q13 · \(g(x)=\int_1^xf(t)\,dt\) (graph below). Find \(g(0)\) [1]</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf1-f"></svg><div class="cap">\(y=f(t)\), used for Q13, Q14 and Q15</div></div></div>
+<p>(a) \(-\frac12\) &nbsp; (b) 0 &nbsp; (c) \(\frac12\) &nbsp; (d) 1 &nbsp; (e) 2</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(a) \(-\frac12\).</b> The integral goes <b>backwards</b> (from 1 to 0), so flip it and change the sign:</p>
+\[g(0)=\int_1^0f(t)\,dt=-\int_0^1f(t)\,dt=-\frac12(1)(1)=-\frac12\]
+<p>The region from 0 to 1 is a triangle with base 1 and height 1.</p>
+<p class="note">(c) forgets the sign flip. (b) is \(g(1)\). (d) is \(f(1)\), a height and not an area. (e) is the triangle from 0 to 2.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec7');return false;">Lec 7</a> · <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q14 · Same \(g\). Find \(g(1)\) [1]</summary><div class="body">
+<p>(a) \(-\frac12\) &nbsp; (b) 0 &nbsp; (c) \(\frac12\) &nbsp; (d) 1 &nbsp; (e) 2</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) 0.</b> \(g(1)=\int_1^1f(t)\,dt=0\). An integral over an interval with no width is always 0.</p>
+<p class="note">(d) is \(f(1)=1\), the height of the graph. (a) is \(g(0)\). (c) is the area from 0 to 1, and (e) is the area from 0 to 2.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec7');return false;">Lec 7</a> · <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q15 · Same \(g\). Where is \(g\) increasing? [1]</summary><div class="body">
+<p>(a) \([0,2]\) and \([5,7]\) &nbsp; (b) \([0,4]\) &nbsp; (c) \([3,5]\) &nbsp; (d) \([4,7]\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) \([0,4]\).</b> By FTC Part 1, \(g'(x)=f(x)\). So \(g\) increases where \(f\) is <b>above the axis</b>, which is from 0 to 4.</p>
+<div class="tip">(a) is where <b>\(f\)</b> is increasing, the main trap. Look at the <b>sign</b> of \(f\), not its slope.</div>
+<p class="note">(c) is where \(f\) is decreasing. (d) is where \(f\) is negative, so that's where \(g\) <b>decreases</b>.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec8');return false;">Lec 8</a> · <a href="#" onclick="showTab('lec25');return false;">Lec 25</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q16 · Which is a solution of \(\frac{dy}{dx}=3^x\)? [1]</summary><div class="body">
+<p>(a) \(3^x\) &nbsp; (b) \(3^x\ln(3)\) &nbsp; (c) \(\frac{3^x}{\ln(3)}\) &nbsp; (d) \(\ln(3)\ln(x)\) &nbsp; (e) \(\frac{\ln(x)}{\ln(3)}\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c).</b> Differentiate it to check: \(\frac{d}{dx}\left(\frac{3^x}{\ln3}\right)=\frac{3^x\ln3}{\ln3}=3^x\) ✓</p>
+<p class="note">(a) has derivative \(3^x\ln3\). (b) is the derivative of \(3^x\), so differentiating it gives \(3^x(\ln3)^2\). (d) has derivative \(\frac{\ln3}{x}\). (e) is \(\log_3x\), with derivative \(\frac{1}{x\ln3}\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec10');return false;">Lec 10</a> · <a href="#" onclick="showTab('lec3');return false;">Lec 3</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q17 · \(\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac{2i}{n^2}\) [1]</summary><div class="body">
+<p>(a) 0 &nbsp; (b) 1 &nbsp; (c) \(\infty\) &nbsp; (d) \(\frac2{n^2}\) &nbsp; (e) \(\frac1n\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) 1.</b> \(n\) is a constant inside the sum, so pull it out <b>first</b>. Then use \(\sum i=\frac{n(n+1)}2\):</p>
+\[\frac{2}{n^2}\sum_{i=1}^ni=\frac2{n^2}\cdot\frac{n(n+1)}2=\frac{n+1}{n}=1+\frac1n\to1\]
+<p class="note">(a): each term goes to 0, but there are more and more terms. (c): the sum \(\sum i\) grows, but \(n^2\) grows just as fast. (d) and (e) still contain \(n\), and a limit as \(n\to\infty\) can't.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec34');return false;">Lec 34</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q18 · \(f\) is continuous on \([0,3]\), \(f(0)=2\), \(f(3)=10\). What can you conclude? (select all) [1]</summary><div class="body">
+<p>(a) Some \(c_1\) has \(f(c_1)=0\).<br>(b) Some \(c_2\) has \(f(c_2)=2.5\).<br>(c) \(f\) has a local maximum inside \((0,3)\).<br>(d) \(f\) has an absolute maximum on \([0,3]\).<br>(e) The absolute minimum of \(f\) on \([0,3]\) is 2.</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) and (d).</b></p>
+<ul>
+<li><b>(b) True.</b> 2.5 is between 2 and 10, so the <b>IVT</b> gives it.</li>
+<li><b>(d) True.</b> Continuous on a closed interval, so the <b>EVT</b> gives an absolute max (and min).</li>
+<li>(a) No: 0 is not between 2 and 10. The line \(f(x)=2+\frac83x\) never reaches 0.</li>
+<li>(c) No: that same line has no local max inside \((0,3)\).</li>
+<li>(e) No: \(f\) could dip below 2 in the middle before climbing to 10.</li>
+</ul>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a> · <a href="#" onclick="showTab('lec29');return false;">Lec 29</a></p>
+</div></details>
+</div></details>
+
+<h3 class="part" id="pf1-long">Problem solutions</h3>
+<details open><summary>Q19 · Evaluate \(\cos\left(\arcsin\left(\frac14\right)\right)\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Let \(\theta=\arcsin\frac14\), so \(\sin\theta=\frac14=\frac{\text{opp}}{\text{hyp}}\).</p>
+<p><b>Triangle:</b> opposite 1, hypotenuse 4, so the adjacent side is \(\sqrt{4^2-1^2}=\sqrt{15}\).</p>
+\[\cos\theta=\frac{\text{adj}}{\text{hyp}}=\frac{\sqrt{15}}4\]
+<p><b>Sign:</b> \(\theta\in\left[-\frac\pi2,\frac\pi2\right]\), where cosine is never negative, so it's \(+\).</p>
+<div class="ex">\(\cos\left(\arcsin\frac14\right)=\dfrac{\sqrt{15}}4\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec14');return false;">Lec 14</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q20 · Solve \(\frac{dy}{dx}=\frac1{1+x^2}\), \(y(1)=2\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Step 1: integrate.</b> \(y=\arctan(x)+C\)</p>
+<p><b>Step 2: use \(y(1)=2\).</b></p>
+\[2=\arctan(1)+C=\frac\pi4+C\quad\Rightarrow\quad C=2-\frac\pi4\]
+<div class="ex">\(y=\arctan(x)+2-\dfrac\pi4\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec6');return false;">Lec 6</a> · <a href="#" onclick="showTab('lec15');return false;">Lec 15</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q21(a) · \(\displaystyle\lim_{x\to\infty}\frac{3e^x+2}{5e^x+1}\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Form \(\frac\infty\infty\). Divide the top and bottom by the fastest-growing term, \(e^x\):</p>
+\[\lim_{x\to\infty}\frac{3+2e^{-x}}{5+e^{-x}}=\frac{3+0}{5+0}=\frac35\]
+<div class="ex">\(\dfrac35\)</div>
+<div class="tip">This works because \(x\to+\infty\), so \(e^{-x}\to0\). If it were \(x\to-\infty\), then \(e^x\to0\) and you'd plug in directly to get \(\frac21=2\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec21');return false;">Lec 21</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q21(b) · \(\displaystyle\lim_{x\to0^+}(2x+1)^{\cot(x)}\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Form:</b> \(1^\infty\), an indeterminate power. Let \(y=(2x+1)^{\cot x}\) and take \(\ln\):</p>
+\[\ln y=\cot(x)\ln(2x+1)=\frac{\ln(2x+1)}{\tan x}\]
+<p>As \(x\to0^+\) this is \(\frac00\), so L'Hospital applies:</p>
+\[\lim_{x\to0^+}\ln y\overset{H}{=}\lim_{x\to0^+}\frac{\frac{2}{2x+1}}{\sec^2x}=\frac{2}{1}=2\]
+<p>Undo the \(\ln\): if \(\ln y\to2\), then \(y\to e^2\).</p>
+<div class="ex">\(e^2\)</div>
+<div class="tip">Don't stop at 2. That's the limit of \(\ln y\), not of \(y\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec23');return false;">Lec 23</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q22 · Horizontal asymptotes of \(f(x)=\dfrac{\sqrt{x^2+3}}{2x+1}\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Check <b>both</b> directions. Factor \(x^2\) out of the root: \(\sqrt{x^2+3}=|x|\sqrt{1+\frac3{x^2}}\).</p>
+<p><b>\(x\to\infty\):</b> \(|x|=x\)</p>
+\[\lim_{x\to\infty}\frac{x\sqrt{1+\frac3{x^2}}}{x\left(2+\frac1x\right)}=\frac{\sqrt1}{2}=\frac12\]
+<p><b>\(x\to-\infty\):</b> \(|x|=-x\)</p>
+\[\lim_{x\to-\infty}\frac{-x\sqrt{1+\frac3{x^2}}}{x\left(2+\frac1x\right)}=-\frac12\]
+<div class="ex">Horizontal asymptotes: \(y=\frac12\) and \(y=-\frac12\)</div>
+<div class="tip">\(\sqrt{x^2}=|x|\), not \(x\). That's where the second asymptote comes from.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec24');return false;">Lec 24</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q23(a) · Derivative of \(f(x)=2\arcsin(x)\) [1]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="ex">\(f'(x)=\dfrac{2}{\sqrt{1-x^2}}\)</div><p class="note">The 2 is a constant multiple, and \(\frac{d}{dx}\arcsin x=\frac1{\sqrt{1-x^2}}\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec15');return false;">Lec 15</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q23(b) · Derivative of \(g(x)=(\sec(x))^x\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>There's a variable in the base <b>and</b> the exponent, so use logarithmic differentiation.</p>
+\[\ln g=x\ln(\sec x)\]
+<p>Differentiate (product rule on the right):</p>
+\[\frac{g'}{g}=\ln(\sec x)+x\cdot\frac{\sec x\tan x}{\sec x}=\ln(\sec x)+x\tan x\]
+<p>Multiply by \(g\):</p>
+<div class="ex">\(g'(x)=(\sec x)^x\left[\ln(\sec x)+x\tan x\right]\)</div>
+<p class="note">The power rule \(x(\sec x)^{x-1}\) is wrong here because the exponent isn't a constant.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec17');return false;">Lec 17</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q23(c) · Derivative of \(h(x)=\displaystyle\int_1^{e^x}t^2\sin(t)\,dt\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>FTC Part 1 plus the chain rule: plug the top limit into the integrand, then multiply by its derivative.</p>
+\[h'(x)=(e^x)^2\sin(e^x)\cdot\frac{d}{dx}(e^x)=e^{2x}\sin(e^x)\cdot e^x\]
+<div class="ex">\(h'(x)=e^{3x}\sin(e^x)\)</div>
+<p class="note">Don't forget the extra \(e^x\) from the chain rule. The lower limit 1 is a constant, so it contributes nothing.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec8');return false;">Lec 8</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q24(a) · \(\displaystyle\int\left(e^x+\frac1x\right)dx\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="ex">\(e^x+\ln|x|+C\)</div><p class="note">You need the absolute value bars and the \(+C\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec5');return false;">Lec 5</a> · <a href="#" onclick="showTab('lec11');return false;">Lec 11</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q24(b) · \(\displaystyle\int\frac{x+1}{\sqrt x}\,dx\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Split the fraction first:</p>
+\[\frac{x+1}{\sqrt x}=x^{1/2}+x^{-1/2}\]
+<p>Then use the power rule on each piece:</p>
+<div class="ex">\(\dfrac23x^{3/2}+2x^{1/2}+C\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec5');return false;">Lec 5</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q24(c) · \(\displaystyle\int_2^e\frac{1}{x(\ln(x))^2}\,dx\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Substitution:</b> \(u=\ln x\), \(du=\frac1x\,dx\).</p>
+<p><b>Change the limits:</b> \(x=2\to u=\ln2\), and \(x=e\to u=1\).</p>
+\[\int_{\ln2}^1u^{-2}\,du=\left[-\frac1u\right]_{\ln2}^1=-1+\frac1{\ln2}\]
+<div class="ex">\(\dfrac1{\ln2}-1\approx0.443\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec33');return false;">Lec 33</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q25 · \(1+x=\sin(xy^2)\). Find \(\frac{dy}{dx}\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Differentiate both sides. Use the chain rule on \(\sin\) and the <b>product rule</b> on \(xy^2\):</p>
+\[1=\cos(xy^2)\left(y^2+2xy\frac{dy}{dx}\right)\]
+<p>Expand, then isolate \(\frac{dy}{dx}\):</p>
+\[1-y^2\cos(xy^2)=2xy\cos(xy^2)\frac{dy}{dx}\]
+<div class="ex">\(\dfrac{dy}{dx}=\dfrac{1-y^2\cos(xy^2)}{2xy\cos(xy^2)}\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec16');return false;">Lec 16</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26 · \(P_{2,0}\) for \(f(x)=\arccos(x)\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<table><tr><th></th><th>Formula</th><th>At 0</th></tr>
+<tr><td>\(f\)</td><td>\(\arccos x\)</td><td>\(\frac\pi2\)</td></tr>
+<tr><td>\(f'\)</td><td>\(-(1-x^2)^{-1/2}\)</td><td>\(-1\)</td></tr>
+<tr><td>\(f''\)</td><td>\(-x(1-x^2)^{-3/2}\)</td><td>0</td></tr></table>
+\[P_{2,0}(x)=f(0)+f'(0)x+\frac{f''(0)}2x^2=\frac\pi2-x+0\]
+<div class="ex">\(P_{2,0}(x)=\dfrac\pi2-x\)</div>
+<p class="note">The \(x^2\) term is 0, so it looks like a line. That's fine. Still show that \(f''(0)=0\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec31');return false;">Lec 31</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q27 · Use the IVT to show \(\ln(x)=x-2\) has a solution [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Step 1: move everything to one side.</b> Let \(f(x)=\ln(x)-x+2\). A solution is where \(f(x)=0\).</p>
+<p><b>Step 2: continuity.</b> \(f\) is continuous on \((0,\infty)\), so it's continuous on \([1,e^2]\).</p>
+<p><b>Step 3: find a sign change.</b></p>
+\[f(1)=0-1+2=1\gt0\]
+\[f(e^2)=2-e^2+2=4-e^2\lt0\quad(e^2\approx7.4)\]
+<p><b>Step 4: conclude.</b> 0 is between \(f(e^2)\) and \(f(1)\), so by the IVT there's an \(x\) in \((1,e^2)\) with \(f(x)=0\), meaning \(\ln(x)=x-2\).</p>
+<div class="tip">You must say <b>"\(f\) is continuous"</b>, because the IVT needs it. Any interval with a sign change works. Choosing 1 and \(e^2\) means you don't need a calculator for \(\ln\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q28(a) · Fence: show \(f(x)=3x+\frac{30}x\) [1]</summary><div class="body">
+<p>A rectangle of area 15 m² is split in half by a fence of length \(x\), parallel to one side.</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf1-fence"></svg><div class="cap">Three fences of length \(x\), two of length \(y\)</div></div></div>
+<p>Let \(y\) be the other side.</p>
+<ul><li>Area: \(xy=15\), so \(y=\frac{15}x\).</li><li>Fencing: two sides plus the divider is \(3x\), and the other two sides are \(2y\).</li></ul>
+\[f(x)=3x+2y=3x+2\cdot\frac{15}x=3x+\frac{30}x\]
+<p class="note">Review: <a href="#" onclick="showTab('lec30');return false;">Lec 30</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q28(b) · Fence: which \(x\) minimizes the fencing? [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>The domain is \((0,\infty)\).</p>
+\[f'(x)=3-\frac{30}{x^2}=0\quad\Rightarrow\quad x^2=10\quad\Rightarrow\quad x=\sqrt{10}\]
+<p>(Reject \(-\sqrt{10}\): it's a length.)</p>
+<p><b>Show it's the minimum.</b> \(f'(1)=-27\lt0\) and \(f'(10)=2.7\gt0\), so \(f\) decreases on \((0,\sqrt{10}]\) and increases on \([\sqrt{10},\infty)\). With only one critical number, that makes it the <b>absolute</b> minimum.</p>
+<div class="ex">\(x=\sqrt{10}\approx3.16\) m</div>
+<p class="note">The fencing needed is \(6\sqrt{10}\approx19.0\) m. The question only asks for \(x\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec30');return false;">Lec 30</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q29 · Solve \(\frac13|x+2|\gt5\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Multiply by 3: \(|x+2|\gt15\).</p>
+<p>"Greater than" means <b>two separate pieces</b>:</p>
+<ul><li>\(x+2\gt15\), so \(x\gt13\)</li><li>\(x+2\lt-15\), so \(x\lt-17\)</li></ul>
+<div class="ex">\(x\in(-\infty,-17)\cup(13,\infty)\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec7');return false;">Lec 7</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q30 · Area between \(y=2-x^2\) and \(y=-x\) on \([-1,2]\): build the integral from a right Riemann sum [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf1-area"></svg><div class="cap">One rectangle: width \(\Delta x\), height top − bottom</div></div></div>
+<p><b>Width:</b> \(\Delta x=\frac{2-(-1)}n=\frac3n\). <b>Right endpoints:</b> \(x_i=-1+\frac{3i}n\).</p>
+<p><b>Height</b> (top − bottom): \((2-x_i^2)-(-x_i)=2-x_i^2+x_i\).</p>
+\[A\approx\sum_{i=1}^n\left(2-x_i^2+x_i\right)\Delta x\]
+<p>Let \(n\to\infty\) and the sum becomes the integral:</p>
+\[A=\lim_{n\to\infty}\sum_{i=1}^n\left(2-x_i^2+x_i\right)\Delta x=\int_{-1}^2\left(2-x^2+x\right)dx\]
+<div class="ex">\(A=\displaystyle\int_{-1}^2(2-x^2+x)\,dx\)</div>
+<p class="note">Evaluating isn't required, but it equals \(\frac92\). Show the sum: the question says to <b>use</b> it, so the integral alone isn't a full answer.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec34');return false;">Lec 34</a> · <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q31 · Error bound for \(\sqrt[4]{1.2}\) using the linearization of \(\sqrt[4]x\) at \(a=1\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Formula:</b> \(|\text{error}|\le\frac M2|x-a|^2\), where \(M\) is the max of \(|f''|\) between \(a\) and \(x\).</p>
+<p><b>Second derivative:</b></p>
+\[f=x^{1/4},\quad f'=\frac14x^{-3/4},\quad f''=-\frac3{16}x^{-7/4}\]
+<p><b>Find \(M\) on \([1,1.2]\):</b> \(|f''|=\frac{3}{16x^{7/4}}\) gets smaller as \(x\) grows, so the max is at \(x=1\): \(M=\frac3{16}\).</p>
+\[|\text{error}|\le\frac{3/16}{2}(1.2-1)^2=\frac3{32}(0.04)=0.00375\]
+<div class="ex">The error is at most \(0.00375=\frac{3}{800}\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec32');return false;">Lec 32</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q32 · Inverse of \(y=f(t)=\sqrt{t^2+1}\) on \([0,3]\), with domain and range [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Solve for \(t\):</p>
+\[y^2=t^2+1\quad\Rightarrow\quad t=\pm\sqrt{y^2-1}\]
+<p>\(t\in[0,3]\) isn't negative, so take the \(+\).</p>
+<p><b>Range of \(f\):</b> it's increasing on \([0,3]\), from \(f(0)=1\) to \(f(3)=\sqrt{10}\). Swap domain and range for the inverse.</p>
+<div class="ex">\(f^{-1}(y)=\sqrt{y^2-1}\), with domain \([1,\sqrt{10}]\) and range \([0,3]\)</div>
+<p class="note">The formula alone would allow all \(y\ge1\). The domain stops at \(\sqrt{10}\) because \(t\) stops at 3.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec9');return false;">Lec 9</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q33 · Right Riemann sum with \(n=20\) for \(\displaystyle\int_1^42x\,dx\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>\(\Delta x=\frac{4-1}{20}=\frac3{20}\) and \(x_i=1+\frac{3i}{20}\).</p>
+\[R_{20}=\sum_{i=1}^{20}2\left(1+\frac{3i}{20}\right)\frac3{20}=\frac3{20}\sum_{i=1}^{20}\left(2+\frac{3i}{10}\right)\]
+<p>Use \(\sum_{i=1}^{20}1=20\) and \(\sum_{i=1}^{20}i=\frac{20\cdot21}2=210\):</p>
+\[R_{20}=\frac3{20}\left(2\cdot20+\frac3{10}\cdot210\right)=\frac3{20}(40+63)=\frac{309}{20}\]
+<div class="ex">\(R_{20}=\dfrac{309}{20}=15.45\)</div>
+<p class="note">Check: the exact value is \(\left[x^2\right]_1^4=15\). \(2x\) is increasing, so a right sum should be a bit too big ✓.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec34');return false;">Lec 34</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(a) · \(f(x)=(x^2-1)^{2/3}\): domain [1]</summary><div class="body">
+<p>Given: \(f'(x)=\frac{4x}{3(x^2-1)^{1/3}}\), \(f''(x)=\frac{4(x^2-3)}{9(x^2-1)^{4/3}}\), \(f(\pm\sqrt3)\approx1.6\).</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="ex">Domain: \((-\infty,\infty)\)</div><p class="note">\(f=\left(\sqrt[3]{x^2-1}\right)^2\), and a cube root accepts any number, including negatives.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(b) · \(f(x)=(x^2-1)^{2/3}\): intercepts [1]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>y-intercept:</b> \(f(0)=(-1)^{2/3}=\left(\sqrt[3]{-1}\right)^2=1\).</p>
+<p><b>x-intercepts:</b> \((x^2-1)^{2/3}=0\) means \(x^2=1\), so \(x=\pm1\).</p>
+<div class="ex">\((0,1)\), \((-1,0)\) and \((1,0)\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(c) · \(f(x)=(x^2-1)^{2/3}\): horizontal asymptotes [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+\[\lim_{x\to\infty}(x^2-1)^{2/3}=\infty\qquad\lim_{x\to-\infty}(x^2-1)^{2/3}=\infty\]
+<div class="ex">Neither limit is finite, so there are <b>no horizontal asymptotes</b>.</div>
+<p class="note">Show both limits. The question says "or show that".</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec24');return false;">Lec 24</a> · <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(d) · \(f(x)=(x^2-1)^{2/3}\): critical points, increase/decrease, local extrema [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>\(f'=\frac{4x}{3(x^2-1)^{1/3}}\)</p>
+<ul><li>\(f'=0\) when \(x=0\).</li><li>\(f'\) DNE when \(x=\pm1\). Both are in the domain, so they count.</li></ul>
+<table><tr><th>Interval</th><td>\((-\infty,-1)\)</td><td>\((-1,0)\)</td><td>\((0,1)\)</td><td>\((1,\infty)\)</td></tr>
+<tr><th>\(4x\)</th><td>−</td><td>−</td><td>+</td><td>+</td></tr>
+<tr><th>\((x^2-1)^{1/3}\)</th><td>+</td><td>−</td><td>−</td><td>+</td></tr>
+<tr><th>\(f'\)</th><td>−</td><td>+</td><td>−</td><td>+</td></tr>
+<tr><th>\(f\)</th><td>↘</td><td>↗</td><td>↘</td><td>↗</td></tr></table>
+<div class="ex"><b>Critical points:</b> \((-1,0)\), \((0,1)\), \((1,0)\)<br>
+<b>Increasing:</b> \([-1,0]\) and \([1,\infty)\)<br><b>Decreasing:</b> \((-\infty,-1]\) and \([0,1]\)<br>
+<b>Local max:</b> \(f(0)=1\) &nbsp; <b>Local min:</b> \(f(-1)=f(1)=0\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec25');return false;">Lec 25</a> · <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(e) · \(f(x)=(x^2-1)^{2/3}\): concavity and points of inflection [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>\(f''=\frac{4(x^2-3)}{9(x^2-1)^{4/3}}\) is 0 at \(x=\pm\sqrt3\) and DNE at \(x=\pm1\).</p>
+<p>The bottom is \(\left(\sqrt[3]{x^2-1}\right)^4\), which is never negative, so only \(x^2-3\) decides the sign.</p>
+<table><tr><th>Interval</th><td>\((-\infty,-\sqrt3)\)</td><td>\((-\sqrt3,-1)\)</td><td>\((-1,1)\)</td><td>\((1,\sqrt3)\)</td><td>\((\sqrt3,\infty)\)</td></tr>
+<tr><th>\(f''\)</th><td>+</td><td>−</td><td>−</td><td>−</td><td>+</td></tr>
+<tr><th>\(f\)</th><td>∪</td><td>∩</td><td>∩</td><td>∩</td><td>∪</td></tr></table>
+<div class="ex"><b>Concave up:</b> \((-\infty,-\sqrt3]\) and \([\sqrt3,\infty)\)<br>
+<b>Concave down:</b> \([-\sqrt3,-1]\), \([-1,1]\) and \([1,\sqrt3]\)<br>
+<b>Points of inflection:</b> \((-\sqrt3,1.6)\) and \((\sqrt3,1.6)\)</div>
+<div class="tip">\(x=\pm1\) are <b>not</b> points of inflection: \(f''\) is negative on both sides, so the concavity doesn't change. Keep the three concave-down pieces separate, because the graph has a sharp corner at \(\pm1\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec26');return false;">Lec 26</a> · <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34(f) · \(f(x)=(x^2-1)^{2/3}\): sketch [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf1-sketch"></svg><div class="cap">\(f(x)=(x^2-1)^{2/3}\)</div></div></div>
+<p><b>Checklist for the marks:</b></p>
+<ul><li>Sharp points (cusps) touching the x-axis at \((\pm1,0)\), not smooth valleys: \(f'\) DNE there.</li>
+<li>A smooth peak at \((0,1)\), where \(f'=0\).</li>
+<li>Points of inflection labelled at \((\pm\sqrt3,1.6)\).</li>
+<li>Both ends go up forever, with no asymptote. The graph is never below the x-axis.</li></ul>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+</section>
+
+<!-- ================= PRACTICE FINAL 2 ================= -->
+<section class="chapter" id="pf2">
+<h2>📄 Practice Final 2</h2>
+<div class="examcard">
+  <div><b>Same format as the real final:</b> 18 multiple choice (1 mark each) + 16 problems, 74 marks in total</div>
+  <div><b>How to use it:</b> do the PDF on paper first, then check each question against the answer sheet below.</div>
+</div>
+<nav class="jump">Jump to:
+  <a href="#pf2-pdf">The exam (PDF)</a> · <a href="#pf2-key">Answer key</a> · <a href="#pf2-mc">Multiple choice solutions</a> · <a href="#pf2-long">Problem solutions</a>
+</nav>
+<div class="pdfbox" id="pf2-pdf">
+  <p class="pdfbtns"><a class="pdfbtn" href="practice-final-2.pdf" target="_blank" rel="noopener">📄 Open the exam PDF</a> <a class="pdfbtn" href="practice-final-2.pdf" download="Practice Final 2.pdf">⬇ Download</a></p>
+  <iframe class="pdfview" src="practice-final-2.pdf#navpanes=0&view=FitH" title="Practice Final 2 (PDF)" loading="lazy"></iframe>
+</div>
+
+<h3 class="part" id="pf2-key">Answer key</h3>
+<details><summary>Show all the answers</summary><div class="body">
+<table><tr><th>Q</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>Ans</th><td>b</td><td>b</td><td>d</td><td>d</td><td>b</td><td>e</td></tr></table>
+<table><tr><th>Q</th><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><th>Ans</th><td>d</td><td>d</td><td>c</td><td>c</td><td>c</td><td>d</td></tr></table>
+<table><tr><th>Q</th><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr><tr><th>Ans</th><td>b</td><td>c</td><td>c</td><td>b</td><td>b</td><td>c</td></tr></table>
+<table>
+  <tr><th>Q</th><th>Answer</th></tr>
+  <tr><td>19</td><td>\(y=x-1\)</td></tr>
+  <tr><td>20</td><td>\(y=\tan(x)+1-\dfrac1{\sqrt3}\)</td></tr>
+  <tr><td>21(a)</td><td>0</td></tr>
+  <tr><td>21(b)</td><td>0</td></tr>
+  <tr><td>21(c)</td><td>\(e^{-1}=\dfrac1e\)</td></tr>
+  <tr><td>22(a)</td><td>\(f'(x)=\arccos(x+1)-\dfrac{x}{\sqrt{1-(x+1)^2}}\)</td></tr>
+  <tr><td>22(b)</td><td>\(g'(x)=3\cos\left((3x+1)^2\right)\)</td></tr>
+  <tr><td>22(c)</td><td>\(h'(x)=x^{\arctan(x)}\left[\dfrac{\ln(x)}{1+x^2}+\dfrac{\arctan(x)}{x}\right]\)</td></tr>
+  <tr><td>23(a)</td><td>\(\dfrac12-\ln2\approx-0.193\)</td></tr>
+  <tr><td>23(b)</td><td>\(-\sqrt{1-x^2}+\arcsin(x)+C\)</td></tr>
+  <tr><td>24</td><td>The error is at most \(0.00125=\frac1{800}\).</td></tr>
+  <tr><td>25</td><td>\(A=2.5\), \(B=\dfrac{2\pi}3\), \(C=17.5\)</td></tr>
+  <tr><td>26(a)</td><td>Domain: \((-\infty,\infty)\)</td></tr>
+  <tr><td>26(b)</td><td>\((2,0)\) and \((0,-2)\)</td></tr>
+  <tr><td>26(c)</td><td>One horizontal asymptote: \(y=0\), as \(x\to-\infty\)</td></tr>
+  <tr><td>26(d)</td><td><b>Critical point:</b> \((1,-e)\)<br><b>Decreasing:</b> \((-\infty,1]\) &nbsp; <b>Increasing:</b> \([1,\infty)\)<br>
+<b>Local min:</b> \(f(1)=-e\approx-2.72\) &nbsp; <b>Local max:</b> none</td></tr>
+  <tr><td>26(e)</td><td><b>Concave down:</b> \((-\infty,0]\) &nbsp; <b>Concave up:</b> \([0,\infty)\)<br><b>Point of inflection:</b> \((0,-2)\)</td></tr>
+  <tr><td>26(f)</td><td>See the sketch in the solution</td></tr>
+  <tr><td>27</td><td>\(P_{2,0}(x)=1+\dfrac{x^2}3\)</td></tr>
+  <tr><td>28</td><td>\(y'=\dfrac{1}{x\sqrt{x^2-1}}\) ✓</td></tr>
+  <tr><td>29</td><td>Jump discontinuity at \(x=2\); removable discontinuity at \(x=4\)</td></tr>
+  <tr><td>30</td><td>\(x\in[-5,11]\)</td></tr>
+  <tr><td>31</td><td>\(A\approx\dfrac94=2.25\)</td></tr>
+  <tr><td>32</td><td>Proof: see the solution</td></tr>
+  <tr><td>33</td><td><b>Absolute max:</b> \(\frac43\) at \(x=0\) &nbsp; <b>Absolute min:</b> \(\frac{\sqrt{13}}6\) at \(x=3\)</td></tr>
+  <tr><td>34</td><td>Proof: see the solution</td></tr>
+</table>
+<p class="note">These answers were worked out here, not taken from an official solution.</p>
+</div></details>
+
+<h3 class="part" id="pf2-mc">Multiple choice solutions</h3>
+<details open><summary>Q1 · Order of \(y^4+(y')^3-(y'')^2=xy'\) [1]</summary><div class="body">
+<p>(a) 1 &nbsp; (b) 2 &nbsp; (c) 3 &nbsp; (d) 4</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) The order is 2.</b> The highest derivative is \(y''\).</p>
+<div class="tip">Count <b>primes, not powers</b>. \(y^4\) and \((y')^3\) are a 4th power and a cube, which is what (c) and (d) are fishing for. (a) stops at \(y'\) and misses \(y''\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec3');return false;">Lec 3</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q2 · Richter: magnitude 8.5 vs magnitude 8 [1]</summary><div class="body">
+<p>(a) 0.5 times &nbsp; (b) 3 times &nbsp; (c) 5 times &nbsp; (d) 30 times &nbsp; (e) 50 times stronger</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) About 3 times.</b></p>
+\[\frac{10^{8.5}}{10^8}=10^{0.5}=\sqrt{10}\approx3.16\]
+<p class="note">(a) is just the difference. (c) is \(10\times0.5\) instead of \(10^{0.5}\). A difference of 1 is only 10 times, so (d) and (e) are far too big. (d) would be a difference of about 1.5.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec11');return false;">Lec 11</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q3 · Simplify \(\dfrac{(n+1)!}{n!}\) [1]</summary><div class="body">
+<p>(a) \(\frac{n+1}n\) &nbsp; (b) \(n+1+\frac1n\) &nbsp; (c) \(n!+1\) &nbsp; (d) \(n+1\) &nbsp; (e) \(n(n+1)\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d).</b></p>\[\frac{(n+1)!}{n!}=\frac{(n+1)\,n!}{n!}=n+1\]
+<p class="note">Check with \(n=3\): \(\frac{4!}{3!}=4\) ✓. (a) gives \(\frac43\) because it just cancels the "!" signs. (b) gives \(4\frac13\), (c) gives 7, and (e) gives 12, which is one factor too many.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec16');return false;">Lec 16</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q4 · \(f\) is continuous on \([2,6]\) and \(f'(x)=0\) only at \(x=4\). The absolute max must be at… [1]</summary><div class="body">
+<p>(a) \(x=4\) &nbsp; (b) \(x=2\) or \(x=6\) &nbsp; (c) \(x=2\) or \(x=4\) or \(x=6\) &nbsp; (d) There is not enough information.</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d) Not enough information.</b> The candidates are the endpoints and the critical numbers. But critical numbers also include places where \(f'\) <b>does not exist</b>, and the question never says \(f\) is differentiable.</p>
+<div class="graphs"><div class="graph"><svg id="gpf2-corner"></svg><div class="cap">\(f'=0\) only at 4, but the max is at a corner, \(x=5\)</div></div></div>
+<p><b>Counterexample:</b> \(f(x)=(x-4)^3\) on \([2,5]\), then \(f(x)=6-x\) on \([5,6]\). It's continuous and \(f'=0\) only at 4, but its absolute max is \(f(5)=1\), at a corner.</p>
+<div class="tip">(c) is the trap. It <b>would</b> be right if the question said \(f\) is differentiable. (a) treats a critical number as a guaranteed max, and (b) leaves out critical numbers entirely.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec25');return false;">Lec 25</a> · <a href="#" onclick="showTab('lec29');return false;">Lec 29</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q5 · Expand \(\displaystyle\sum_{n=1}^3\frac{(-1)^nx^n}n\) [1]</summary><div class="body">
+<p>(a) \(x+\frac{x^2}2+\frac{x^3}3\) &nbsp; (b) \(-x+\frac{x^2}2-\frac{x^3}3\) &nbsp; (c) \(x-\frac{x^2}2+\frac{x^3}3\) &nbsp; (d) \(1+x-\frac{x^2}2+\frac{x^3}3\) &nbsp; (e) \(-1+x-\frac{x^2}2+\frac{x^3}3\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b).</b> Plug in \(n=1,2,3\):</p>
+<ul><li>\(n=1\): \(\frac{(-1)^1x}{1}=-x\)</li><li>\(n=2\): \(\frac{(-1)^2x^2}2=+\frac{x^2}2\)</li><li>\(n=3\): \(\frac{(-1)^3x^3}3=-\frac{x^3}3\)</li></ul>
+<p class="note">Odd \(n\) is negative. (a) ignores \((-1)^n\). (c) has every sign flipped: that would be \((-1)^{n+1}\). (d) and (e) have an extra constant, but the sum starts at \(n=1\), so there isn't one.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec34');return false;">Lec 34</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q6 · \(\arccos\left(-\frac12\right)\) (select all) [1]</summary><div class="body">
+<p>(a) \(-\pi/3\) &nbsp; (b) \(-\pi/6\) &nbsp; (c) \(\pi/6\) &nbsp; (d) \(\pi/3\) &nbsp; (e) \(2\pi/3\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Only (e) \(\frac{2\pi}3\).</b> Find the angle in \([0,\pi]\) whose cosine is \(-\frac12\). \(\cos\frac\pi3=\frac12\), so in quadrant 2 it's \(\pi-\frac\pi3=\frac{2\pi}3\).</p>
+<p class="note">"Select all" is a trap: \(\arccos\) is a function, so it has <b>one</b> output. (a) and (b) are negative, outside \([0,\pi]\). (c) has cosine \(\frac{\sqrt3}2\). (d) has cosine \(+\frac12\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec14');return false;">Lec 14</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q7 · \(f(2)=4\), \(f(0.3)=-3\), \(f'(2)=5\), \(f'(2.3)=3\). The differential approximation gives… [1]</summary><div class="body">
+<p>\(f(2.3)-f(2)\approx\) &nbsp; (a) 0.9 &nbsp; (b) 1 &nbsp; (c) 1.2 &nbsp; (d) 1.5 &nbsp; (e) 5.5</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d) 1.5.</b> \(\Delta y\approx f'(a)\,\Delta x\), using the slope at the <b>starting</b> point \(a=2\):</p>
+\[f(2.3)-f(2)\approx f'(2)(0.3)=5(0.3)=1.5\]
+<p class="note">(a) uses \(f'(2.3)=3\), the wrong point. (b) is \(f(2)+f(0.3)=4-3\). (c) is \(f(2)\times0.3\), using the height instead of the slope. (e) is \(4+1.5\), which approximates \(f(2.3)\) itself, not the change.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec2');return false;">Lec 2</a> · <a href="#" onclick="showTab('lec3');return false;">Lec 3</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q8 · Binomial approximation of \((2-x)^3\) [1]</summary><div class="body">
+<p>(a) \(2-3x\) &nbsp; (b) \(2+3x\) &nbsp; (c) \(8\left(1+\frac32x\right)\) &nbsp; (d) \(8\left(1-\frac32x\right)\) &nbsp; (e) \(-8\left(1+\frac32x\right)\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d).</b> You need the form \((1+u)^k\), so factor out the 2 first:</p>
+\[(2-x)^3=2^3\left(1-\frac x2\right)^3\approx8\left(1+3\cdot\left(-\frac x2\right)\right)=8\left(1-\frac32x\right)\]
+<p class="note">At \(x=0\) the answer has to be \(2^3=8\), which rules out (a) and (b) (both 2) and (e) (\(-8\)). (c) loses the minus sign from \(-\frac x2\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec31');return false;">Lec 31</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q9 · Discontinuity at \(x=1\): \(f(x)=\begin{cases}\ln(x)&amp;x\lt1\\x^2+x&amp;x\gt1\end{cases}\) [1]</summary><div class="body">
+<p>(a) infinite &nbsp; (b) removable &nbsp; (c) jump &nbsp; (d) continuous at \(x=1\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) Jump.</b></p>
+\[\lim_{x\to1^-}\ln(x)=0\qquad\lim_{x\to1^+}(x^2+x)=2\]
+<p>Both are finite but different, so it's a jump.</p>
+<p class="note">(a) \(\ln x\) is infinite at 0, not at 1. (b) removable needs the two sides to match. (d) the sides don't match, and \(f(1)\) isn't even defined.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q10 · Discontinuity at \(x=0\): \(f(x)=\begin{cases}x^2+1&amp;x\le0\\\tan(x)&amp;x\gt0\end{cases}\) [1]</summary><div class="body">
+<p>(a) infinite &nbsp; (b) removable &nbsp; (c) jump &nbsp; (d) continuous at \(x=0\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) Jump.</b></p>
+\[\lim_{x\to0^-}(x^2+1)=1\qquad\lim_{x\to0^+}\tan(x)=0\]
+<p>Both are finite but different.</p>
+<p class="note">(a) \(\tan x\) blows up at \(\frac\pi2\), not at 0. (b) and (d) both need the two sides to match. Having \(f(0)=1\) defined isn't enough for continuity.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q11 · \(\int_{-1}^4f=3\) and \(\int_2^42f=5\). Find \(\int_{-1}^2f(x)\,dx\) [1]</summary><div class="body">
+<p>(a) \(-\frac12\) &nbsp; (b) 0 &nbsp; (c) \(\frac12\) &nbsp; (d) 1 &nbsp; (e) 2</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) \(\frac12\).</b> First remove the 2: \(\int_2^4f\,dx=\frac52\). Then subtract that piece:</p>
+\[\int_{-1}^2f\,dx=\int_{-1}^4f\,dx-\int_2^4f\,dx=3-\frac52=\frac12\]
+<p class="note">(a) subtracts in the wrong order. Forgetting to divide by 2 gives \(3-5=-2\), which isn't an option. (e) is that same slip with the sign lost. (b) and (d) don't come from any correct step.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q12 · \(f(x)=x^3+x+1\) on \([-1,2]\). Domain and range of \(f^{-1}\)? [1]</summary><div class="body">
+<p>(a) domain \([-1,2]\), range \([-1,11]\)<br>(b) domain \([-1,2]\), range \([4,13]\)<br>(c) domain \([4,13]\), range \([-1,2]\)<br>(d) domain \([-1,11]\), range \([-1,2]\)<br>(e) domain \([-1,2]\), range \([-1,2]\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(d).</b> \(f'(x)=3x^2+1\gt0\), so \(f\) is increasing and its range runs from endpoint to endpoint:</p>
+\[f(-1)=-1-1+1=-1\qquad f(2)=8+2+1=11\]
+<p>So \(f\) has domain \([-1,2]\) and range \([-1,11]\). The inverse <b>swaps</b> them.</p>
+<p class="note">(a) is \(f\) itself, not swapped. (b) and (c) use 4 and 13, which are the values of \(f'\) at \(-1\) and 2. (e) gives the domain of \(f\) twice.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec9');return false;">Lec 9</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q13 · \(g(x)=\int_1^xf(t)\,dt\) (graph below). Find \(g(3)\) [1]</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf2-f"></svg><div class="cap">\(y=f(t)\), used for Q13, Q14 and Q15</div></div></div>
+<p>(a) \(-\frac12\) &nbsp; (b) 0 &nbsp; (c) \(\frac12\) &nbsp; (d) 1 &nbsp; (e) 2</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) 0.</b> Add up signed areas from 1 to 3:</p>
+<ul><li>1 to 2: a triangle <b>below</b> the axis, \(-\frac12(1)(1)=-\frac12\)</li><li>2 to 3: a triangle <b>above</b> the axis, \(+\frac12(1)(1)=+\frac12\)</li></ul>
+<p>\(g(3)=-\frac12+\frac12=0\)</p>
+<p class="note">(a) and (c) each count only one of the triangles. (d) counts both as positive, and it's also the height \(f(3)\). (e) is the size of the area from 0 to 2.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec7');return false;">Lec 7</a> · <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q14 · Same \(g\). Find \(g'(2)\) [1]</summary><div class="body">
+<p>(a) \(-2\) &nbsp; (b) \(-1\) &nbsp; (c) 0 &nbsp; (d) 1 &nbsp; (e) 2</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) 0.</b> By FTC Part 1, \(g'(x)=f(x)\), so \(g'(2)=f(2)=0\). The graph crosses the axis at 2.</p>
+<p class="note">(d) is the <b>slope</b> of \(f\) at 2, which is \(g''(2)\). (a) is \(f(0)\) and (b) is \(f(1)\). (e) is the input, 2, not the output.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec8');return false;">Lec 8</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q15 · Same \(g\). Where is \(g\) increasing? [1]</summary><div class="body">
+<p>(a) \([1,3]\) and \([5,7]\) &nbsp; (b) \([2,3]\) and \([6,7]\) &nbsp; (c) \([2,4]\) and \([6,7]\) &nbsp; (d) \([0,2]\) and \([5,6]\)</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c).</b> \(g'=f\), so \(g\) increases where \(f\) is <b>above the axis</b>: from 2 to 4 and from 6 to 7.</p>
+<p class="note">(a) is where \(f\) itself is rising, the usual trap. (b) is where \(f\) is positive <b>and</b> rising. It misses \([3,4]\), where \(f\) is falling but still positive. (d) is where \(f\) is negative and rising, so \(g\) is decreasing there.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec8');return false;">Lec 8</a> · <a href="#" onclick="showTab('lec25');return false;">Lec 25</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q16 · \(f(x)=x^2\) on \((-\infty,0]\). Evaluate \(f^{-1}(f(-3))\) [1]</summary><div class="body">
+<p>(a) \(-9\) &nbsp; (b) \(-3\) &nbsp; (c) 3 &nbsp; (d) 9</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b) \(-3\).</b> \(-3\) is in the interval \(I=(-\infty,0]\), so \(f^{-1}\) and \(f\) cancel.</p>
+<p>The long way: \(f(-3)=9\). On this interval the inverse is \(f^{-1}(x)=-\sqrt x\), so \(f^{-1}(9)=-3\) ✓</p>
+<p class="note">(c) uses \(+\sqrt x\), which is the inverse on \([0,\infty)\). (d) stops at \(f(-3)=9\). (a) is that same 9 with a minus sign.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec9');return false;">Lec 9</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q17 · \(\text{pH}=-\log_{10}([H^+])\) and pH \(=3.7\). Find \([H^+]\) [1]</summary><div class="body">
+<p>(a) \(-10^{3.7}\) &nbsp; (b) \(10^{-3.7}\) &nbsp; (c) \(10^{1/3.7}\) &nbsp; (d) \(3.7^{-10}\) &nbsp; (e) none of these</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(b).</b></p>
+\[3.7=-\log_{10}([H^+])\quad\Rightarrow\quad\log_{10}([H^+])=-3.7\quad\Rightarrow\quad[H^+]=10^{-3.7}\]
+<p class="note">(a) puts the minus sign outside the power, and a concentration can't be negative. (c) turns the minus sign into a reciprocal <b>inside</b> the exponent. (d) swaps the base and the exponent. (e) is out because (b) works.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec11');return false;">Lec 11</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q18 · \(f(r)\) in newtons/cm, \(r\) in cm. Units of \(\int_0^3f(r)\,dr\)? [1]</summary><div class="body">
+<p>(a) newtons/cm &nbsp; (b) newtons/cm² &nbsp; (c) newtons &nbsp; (d) newtons² &nbsp; (e) cm</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>(c) newtons.</b> The integral multiplies the units of \(f\) by the units of \(dr\):</p>
+\[\frac{\text{newtons}}{\text{cm}}\times\text{cm}=\text{newtons}\]
+<p>It's the net change in force as the spring stretches from 0 to 3 cm.</p>
+<p class="note">(a) is the units of \(f\). (b) divides by cm again, as \(f'(r)\) would. (d) and (e) don't match \(f\times dr\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec4');return false;">Lec 4</a></p>
+</div></details>
+</div></details>
+
+<h3 class="part" id="pf2-long">Problem solutions</h3>
+<details open><summary>Q19 · Tangent line to \(e^{xy}-y^2=x\) at \((1,0)\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Differentiate implicitly</b> (chain rule, then product rule on \(xy\)):</p>
+\[e^{xy}\left(y+x\,y'\right)-2y\,y'=1\]
+<p><b>Plug in \((1,0)\) right away</b>, before solving for \(y'\):</p>
+\[e^0(0+1\cdot y')-0=1\quad\Rightarrow\quad y'=1\]
+<p><b>Line:</b> \(y-0=1(x-1)\)</p>
+<div class="ex">\(y=x-1\)</div>
+<p class="note">General formula, if asked: \(y'=\frac{1-ye^{xy}}{xe^{xy}-2y}\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec16');return false;">Lec 16</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q20 · Solve \(\frac{dy}{dx}=\sec^2(x)\), \(y\left(\frac\pi6\right)=1\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Integrate:</b> \(y=\tan(x)+C\)</p>
+<p><b>Use the condition:</b></p>
+\[1=\tan\frac\pi6+C=\frac1{\sqrt3}+C\quad\Rightarrow\quad C=1-\frac1{\sqrt3}\]
+<div class="ex">\(y=\tan(x)+1-\dfrac1{\sqrt3}\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec6');return false;">Lec 6</a> · <a href="#" onclick="showTab('lec15');return false;">Lec 15</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q21(a) · \(\displaystyle\lim_{x\to\infty}\frac{\sqrt{x^3+1}}{2x^2-x}\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>The top grows like \(x^{3/2}\) and the bottom like \(x^2\), so expect 0. Divide top and bottom by \(x^2\). Inside the root, that means dividing by \(x^4\):</p>
+\[\lim_{x\to\infty}\frac{\sqrt{\frac{x^3+1}{x^4}}}{2-\frac1x}=\lim_{x\to\infty}\frac{\sqrt{\frac1x+\frac1{x^4}}}{2-\frac1x}=\frac{0}{2}=0\]
+<div class="ex">0</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec21');return false;">Lec 21</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q21(b) · \(\displaystyle\lim_{x\to0^+}\sin(x)\ln(x)\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Form:</b> \(0\cdot(-\infty)\), an indeterminate product. Rewrite it as a fraction:</p>
+\[\sin(x)\ln(x)=\frac{\ln(x)}{\csc(x)}\qquad\left(\tfrac{-\infty}{\infty}\right)\]
+<p>L'Hospital:</p>
+\[\overset{H}{=}\lim_{x\to0^+}\frac{\frac1x}{-\csc(x)\cot(x)}=\lim_{x\to0^+}-\frac{\sin^2x}{x\cos x}\]
+<p>Split off \(\frac{\sin x}x\), which goes to 1:</p>
+\[=\lim_{x\to0^+}-\frac{\sin x}{x}\cdot\tan x=-(1)(0)=0\]
+<div class="ex">0</div>
+<p class="note">If you don't want to use \(\frac{\sin x}x\to1\), apply L'Hospital again to \(-\frac{\sin^2x}{x\cos x}\) (form \(\frac00\)): it becomes \(-\frac{2\sin x\cos x}{\cos x-x\sin x}\to\frac01=0\).</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec23');return false;">Lec 23</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q21(c) · \(\displaystyle\lim_{x\to0^+}(1-x)^{1/x}\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Form:</b> \(1^\infty\). Let \(y=(1-x)^{1/x}\) and take \(\ln\):</p>
+\[\ln y=\frac{\ln(1-x)}{x}\qquad\left(\tfrac00\right)\]
+\[\lim_{x\to0^+}\ln y\overset{H}{=}\lim_{x\to0^+}\frac{\frac{-1}{1-x}}{1}=-1\]
+<p>Undo the \(\ln\):</p>
+<div class="ex">\(e^{-1}=\dfrac1e\)</div>
+<div class="tip">\(1^\infty\) is not automatically 1. And don't lose the \(-1\) from the chain rule on \(\ln(1-x)\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec23');return false;">Lec 23</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q22(a) · Derivative of \(f(x)=x\arccos(x+1)\) [1]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Product rule, with \(\frac{d}{dx}\arccos(u)=-\frac{u'}{\sqrt{1-u^2}}\):</p>
+<div class="ex">\(f'(x)=\arccos(x+1)-\dfrac{x}{\sqrt{1-(x+1)^2}}\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec15');return false;">Lec 15</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q22(b) · Derivative of \(g(x)=\displaystyle\int_0^{3x+1}\cos(t^2)\,dt\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Plug the top limit into the integrand, then multiply by its derivative, 3:</p>
+<div class="ex">\(g'(x)=3\cos\left((3x+1)^2\right)\)</div>
+<p class="note">Don't integrate \(\cos(t^2)\). It has no simple antiderivative, and you don't need one.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec8');return false;">Lec 8</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q22(c) · Derivative of \(h(x)=x^{\arctan(x)}\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Variable base and exponent, so take \(\ln\):</p>
+\[\ln h=\arctan(x)\ln(x)\]
+\[\frac{h'}h=\frac{\ln(x)}{1+x^2}+\frac{\arctan(x)}x\]
+<div class="ex">\(h'(x)=x^{\arctan(x)}\left[\dfrac{\ln(x)}{1+x^2}+\dfrac{\arctan(x)}{x}\right]\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec17');return false;">Lec 17</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q23(a) · \(\displaystyle\int_{-2}^{-1}\left(\frac1x+\frac1{x^2}\right)dx\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+\[\left[\ln|x|-\frac1x\right]_{-2}^{-1}\]
+<ul><li>At \(-1\): \(\ln1+1=1\)</li><li>At \(-2\): \(\ln2+\frac12\)</li></ul>
+\[1-\left(\ln2+\frac12\right)=\frac12-\ln2\]
+<div class="ex">\(\dfrac12-\ln2\approx-0.193\)</div>
+<div class="tip">The absolute value matters: \(x\) is negative here, and \(\ln(-2)\) doesn't exist.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec5');return false;">Lec 5</a> · <a href="#" onclick="showTab('lec11');return false;">Lec 11</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q23(b) · \(\displaystyle\int\frac{x+1}{\sqrt{1-x^2}}\,dx\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Split it into two integrals:</p>
+\[\int\frac{x}{\sqrt{1-x^2}}\,dx+\int\frac{1}{\sqrt{1-x^2}}\,dx\]
+<p><b>First:</b> \(u=1-x^2\), \(du=-2x\,dx\), so \(x\,dx=-\frac12\,du\):</p>
+\[-\frac12\int u^{-1/2}\,du=-u^{1/2}=-\sqrt{1-x^2}\]
+<p><b>Second:</b> that's \(\arcsin(x)\).</p>
+<div class="ex">\(-\sqrt{1-x^2}+\arcsin(x)+C\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec33');return false;">Lec 33</a> · <a href="#" onclick="showTab('lec15');return false;">Lec 15</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q24 · Error bound for \(\ln(2.1)\) using the linearization of \(\ln(x)\) at \(a=2\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Formula:</b> \(|\text{error}|\le\frac M2|x-a|^2\).</p>
+<p>\(f'=\frac1x\) and \(f''=-\frac1{x^2}\), so \(|f''|=\frac1{x^2}\).</p>
+<p><b>Find \(M\) on \([2,2.1]\):</b> \(\frac1{x^2}\) is decreasing, so the max is at \(x=2\): \(M=\frac14\).</p>
+\[|\text{error}|\le\frac{1/4}2(0.1)^2=\frac18(0.01)=0.00125\]
+<div class="ex">The error is at most \(0.00125=\frac1{800}\).</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec32');return false;">Lec 32</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q25 · Breathing model \(H(t)=A\cos(Bt)+C\): max 20, min 15, cycle 3 s [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<ul>
+<li><b>\(A\)</b> (amplitude): \(\frac{20-15}2=2.5\)</li>
+<li><b>\(C\)</b> (midline): \(\frac{20+15}2=17.5\)</li>
+<li><b>\(B\)</b> (period 3): \(\frac{2\pi}B=3\), so \(B=\frac{2\pi}3\)</li></ul>
+<div class="ex">\(A=2.5\), \(B=\dfrac{2\pi}3\), \(C=17.5\)</div>
+<p class="note">Check: \(17.5+2.5=20\) ✓ and \(17.5-2.5=15\) ✓. (\(A=-2.5\) also fits the data: it just starts at the minimum instead of the maximum.)</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec13');return false;">Lec 13</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(a) · \(f(x)=(x-2)e^x\): domain [1]</summary><div class="body">
+<p>Given: \(f'(x)=(x-1)e^x\) and \(f''(x)=xe^x\).</p>
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="ex">Domain: \((-\infty,\infty)\)</div><p class="note">A polynomial times \(e^x\) is defined everywhere.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(b) · \(f(x)=(x-2)e^x\): intercepts [1]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>x-intercept:</b> \((x-2)e^x=0\), and \(e^x\) is never 0, so \(x=2\).</p>
+<p><b>y-intercept:</b> \(f(0)=(-2)(1)=-2\).</p>
+<div class="ex">\((2,0)\) and \((0,-2)\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(c) · \(f(x)=(x-2)e^x\): horizontal asymptotes [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>\(x\to\infty\):</b> \(\infty\cdot\infty=\infty\), so there's none on the right.</p>
+<p><b>\(x\to-\infty\):</b> form \((-\infty)\cdot0\), so rewrite it as a fraction and use L'Hospital:</p>
+\[\lim_{x\to-\infty}\frac{x-2}{e^{-x}}\overset{H}{=}\lim_{x\to-\infty}\frac{1}{-e^{-x}}=\frac1{-\infty}=0\]
+<div class="ex">One horizontal asymptote: \(y=0\), as \(x\to-\infty\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec23');return false;">Lec 23</a> · <a href="#" onclick="showTab('lec24');return false;">Lec 24</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(d) · \(f(x)=(x-2)e^x\): critical points, increase/decrease, local extrema [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>\(f'=(x-1)e^x=0\) only at \(x=1\), and \(f'\) exists everywhere. \(e^x\gt0\), so the sign comes from \(x-1\).</p>
+<table><tr><th>Interval</th><td>\((-\infty,1)\)</td><td>\((1,\infty)\)</td></tr>
+<tr><th>\(f'\)</th><td>−</td><td>+</td></tr><tr><th>\(f\)</th><td>↘</td><td>↗</td></tr></table>
+<div class="ex"><b>Critical point:</b> \((1,-e)\)<br><b>Decreasing:</b> \((-\infty,1]\) &nbsp; <b>Increasing:</b> \([1,\infty)\)<br>
+<b>Local min:</b> \(f(1)=-e\approx-2.72\) &nbsp; <b>Local max:</b> none</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec25');return false;">Lec 25</a> · <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(e) · \(f(x)=(x-2)e^x\): concavity and points of inflection [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>\(f''=xe^x=0\) only at \(x=0\), and its sign is the sign of \(x\).</p>
+<table><tr><th>Interval</th><td>\((-\infty,0)\)</td><td>\((0,\infty)\)</td></tr>
+<tr><th>\(f''\)</th><td>−</td><td>+</td></tr><tr><th>\(f\)</th><td>∩</td><td>∪</td></tr></table>
+<div class="ex"><b>Concave down:</b> \((-\infty,0]\) &nbsp; <b>Concave up:</b> \([0,\infty)\)<br><b>Point of inflection:</b> \((0,-2)\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec26');return false;">Lec 26</a> · <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q26(f) · \(f(x)=(x-2)e^x\): sketch [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf2-sketch"></svg><div class="cap">\(f(x)=(x-2)e^x\)</div></div></div>
+<p><b>Checklist for the marks</b> (the question says to label these):</p>
+<ul><li>Asymptote \(y=0\) on the <b>left</b>, with the graph just <b>below</b> it.</li>
+<li>Point of inflection \((0,-2)\), which is also the y-intercept.</li>
+<li>Local min \((1,-e)\).</li>
+<li>Crosses the x-axis at \((2,0)\), then shoots up.</li></ul>
+<p class="note">Review: <a href="#" onclick="showTab('lec27');return false;">Lec 27</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q27 · \(P_{2,0}\) for \(f(x)=(1+x^2)^{1/3}\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+\[f'(x)=\frac{2x}3(1+x^2)^{-2/3}\]
+<p>Product rule for \(f''\):</p>
+\[f''(x)=\frac23(1+x^2)^{-2/3}-\frac{8x^2}9(1+x^2)^{-5/3}\]
+<p>At 0: \(f(0)=1\), \(f'(0)=0\), \(f''(0)=\frac23\).</p>
+\[P_{2,0}(x)=1+0\cdot x+\frac{2/3}2x^2\]
+<div class="ex">\(P_{2,0}(x)=1+\dfrac{x^2}3\)</div>
+<p class="note">Check: the binomial approximation with \(u=x^2\), \(k=\frac13\) also gives \(1+\frac13x^2\) ✓</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec31');return false;">Lec 31</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q28 · Show \(\frac{d}{dx}(\text{arcsec}(x))=\dfrac1{x\sqrt{x^2-1}}\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Let \(y=\text{arcsec}(x)\), so \(\sec(y)=x\) with \(y\in\left(0,\frac\pi2\right)\).</p>
+<p><b>Differentiate implicitly:</b></p>
+\[\sec(y)\tan(y)\cdot y'=1\quad\Rightarrow\quad y'=\frac{1}{\sec(y)\tan(y)}\]
+<p><b>Write it in terms of \(x\).</b> \(\sec(y)=x\). From \(1+\tan^2y=\sec^2y\):</p>
+\[\tan(y)=\pm\sqrt{\sec^2(y)-1}=\pm\sqrt{x^2-1}\]
+<p>\(y\in\left(0,\frac\pi2\right)\), where tangent is positive, so take the \(+\).</p>
+<div class="ex">\(y'=\dfrac{1}{x\sqrt{x^2-1}}\) ✓</div>
+<div class="tip">Say <b>why</b> it's \(+\). In a "show that" question, that sentence is part of the proof.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec17');return false;">Lec 17</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q29 · Classify the discontinuities of \(f(x)=\begin{cases}2x-5&amp;x\lt2\\x^2-1&amp;2\lt x\lt4\\3x+3&amp;x\gt4\end{cases}\) [3]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Each piece is a polynomial, so only \(x=2\) and \(x=4\) can be a problem. \(f\) is undefined at both.</p>
+<p><b>At \(x=2\):</b></p>
+\[\lim_{x\to2^-}(2x-5)=-1\qquad\lim_{x\to2^+}(x^2-1)=3\]
+<p>Finite but different: <b>jump</b>.</p>
+<p><b>At \(x=4\):</b></p>
+\[\lim_{x\to4^-}(x^2-1)=15\qquad\lim_{x\to4^+}(3x+3)=15\]
+<p>They match, but \(f(4)\) is undefined: <b>removable</b>.</p>
+<div class="ex">Jump discontinuity at \(x=2\); removable discontinuity at \(x=4\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q30 · Solve \(\frac14|x-3|\le2\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Multiply by 4: \(|x-3|\le8\).</p>
+<p>"Less than" means <b>one</b> interval, a sandwich:</p>
+\[-8\le x-3\le8\quad\Rightarrow\quad-5\le x\le11\]
+<div class="ex">\(x\in[-5,11]\)</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec7');return false;">Lec 7</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q31 · Area between \(y=x^2+1\) and \(y=x\) on \([-1,1]\): right Riemann sum, \(n=4\) [4]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<div class="graphs"><div class="graph"><svg id="gpf2-area"></svg><div class="cap">4 rectangles. Each height is top − bottom at the right edge.</div></div></div>
+<p>\(\Delta x=\frac{1-(-1)}4=\frac12\). Right endpoints: \(-\frac12,\ 0,\ \frac12,\ 1\).</p>
+<p>Height: \(h(x)=(x^2+1)-x\).</p>
+<table><tr><th>\(x_i\)</th><td>\(-\frac12\)</td><td>0</td><td>\(\frac12\)</td><td>1</td></tr>
+<tr><th>\(h(x_i)\)</th><td>\(\frac74\)</td><td>1</td><td>\(\frac34\)</td><td>1</td></tr></table>
+\[A\approx\frac12\left(\frac74+1+\frac34+1\right)=\frac12\cdot\frac92=\frac94\]
+<div class="ex">\(A\approx\dfrac94=2.25\)</div>
+<p class="note">For comparison, the exact area is \(\frac83\approx2.67\). Don't use the left endpoint \(x=-1\) in a right sum.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec34');return false;">Lec 34</a> · <a href="#" onclick="showTab('lec35');return false;">Lec 35</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q32 · Use the IVT to show \(x^2=e^x\) has a solution [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>Let \(f(x)=x^2-e^x\). It's <b>continuous</b> everywhere, so it's continuous on \([-1,0]\).</p>
+\[f(-1)=1-\frac1e\gt0\qquad f(0)=0-1=-1\lt0\]
+<p>0 is between \(f(0)\) and \(f(-1)\), so by the IVT there's an \(x\) in \((-1,0)\) with \(f(x)=0\), meaning \(x^2=e^x\).</p>
+<div class="tip">Trying positive numbers doesn't help: \(e^x\) is bigger than \(x^2\) for every \(x\ge0\). If you see no sign change, try negatives.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec20');return false;">Lec 20</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q33 · Absolute max and min of \(f(x)=\frac{\sqrt{4+x^2}}6+\frac{3-x}3\) on \([0,3]\) [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p><b>Critical numbers:</b></p>
+\[f'(x)=\frac{x}{6\sqrt{4+x^2}}-\frac13=0\quad\Rightarrow\quad x=2\sqrt{4+x^2}\]
+<p>Square both sides: \(x^2=16+4x^2\), so \(3x^2=-16\), which is impossible. \(f'\) exists everywhere, so there are <b>no critical numbers</b>.</p>
+<p><b>Endpoints:</b></p>
+\[f(0)=\frac26+1=\frac43\qquad f(3)=\frac{\sqrt{13}}6+0\approx0.60\]
+<div class="ex"><b>Absolute max:</b> \(\frac43\) at \(x=0\) &nbsp; <b>Absolute min:</b> \(\frac{\sqrt{13}}6\) at \(x=3\)</div>
+<p class="note">Same setup as the rowing-and-walking problems in Lec 30: when there's no critical number inside, the answers are at the endpoints.</p>
+<p class="note">Review: <a href="#" onclick="showTab('lec29');return false;">Lec 29</a> · <a href="#" onclick="showTab('lec30');return false;">Lec 30</a></p>
+</div></details>
+</div></details>
+
+<details open><summary>Q34 · \(Q'(t)=t\cdot2^{-t^2}\). Show the amount produced in 2 minutes is \(\frac{15}{32\ln(2)}\) g [2]</summary><div class="body">
+
+<details class="sol"><summary>Show solution</summary><div class="body">
+<p>The amount produced is the <b>net change</b> in \(Q\):</p>
+\[Q(2)-Q(0)=\int_0^2t\cdot2^{-t^2}\,dt\]
+<p><b>Substitution:</b> \(u=-t^2\), \(du=-2t\,dt\), so \(t\,dt=-\frac12\,du\). Limits: \(t=0\to u=0\), and \(t=2\to u=-4\).</p>
+\[-\frac12\int_0^{-4}2^u\,du=-\frac12\left[\frac{2^u}{\ln2}\right]_0^{-4}=-\frac1{2\ln2}\left(\frac1{16}-1\right)\]
+\[=\frac{1}{2\ln2}\cdot\frac{15}{16}=\frac{15}{32\ln2}\text{ g}\ ✓\]
+<div class="tip">\(\int2^u\,du=\frac{2^u}{\ln2}+C\). You <b>divide</b> by \(\ln2\) when integrating and multiply when differentiating.</div>
+<p class="note">Review: <a href="#" onclick="showTab('lec33');return false;">Lec 33</a> · <a href="#" onclick="showTab('lec4');return false;">Lec 4</a> · <a href="#" onclick="showTab('lec10');return false;">Lec 10</a></p>
+</div></details>
+</div></details>
+
 </section>
 
 <!-- ================= LECTURE 1 ================= -->
@@ -9840,7 +10975,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   // Every page is still a <section class="chapter" id="…">, and showTab(id) still works for any of them.
   const GROUPS = [
     { id: 'final', label: '🎯 Final Review', items: ['final'] },
-    { id: 'mock', label: '📝 Mock Finals', items: ['mock'] },
+    { id: 'mock', label: '📝 Mock Finals', title: 'Practice finals and mock papers', items: ['pf1', 'pf2', 'mock'] },
     { id: 'ch1', label: 'Ch 1', short: 'Derivatives', title: 'Introduction to Differential Calculus', items: ['lec1', 'lec2', 'lec3', 'lec4', 'lec5'] },
     { id: 'ch2', label: 'Ch 2', short: 'Functions', title: 'Important Functions', items: ['lec6', 'lec7', 'lec8', 'lec9', 'lec10', 'lec11', 'lec12', 'lec13', 'lec14', 'lec15', 'lec16', 'lec17'] },
     { id: 'ch3', label: 'Ch 3', short: 'Behaviour', title: 'Analyzing the Behaviour of Functions', items: ['lec18', 'lec19', 'lec20', 'lec21', 'lec22', 'lec23', 'lec24', 'lec25', 'lec26', 'lec27', 'lec28'] },
@@ -9854,7 +10989,7 @@ Otherwise the usual limit laws and direct substitution work for two-sided limits
   const groupsEl = document.getElementById('groups'), subEl = document.getElementById('subtabs');
   const lastIn = {};
   const tabLabel = id => /^lec\d+$/.test(id) ? 'Lec ' + id.slice(3)
-    : ({ pq7: 'Quiz 7', pq8: 'Quiz 8', pq9: 'Quiz 9', pq10: 'Quiz 10', midterm: 'Midterms' })[id] || id;
+    : ({ pq7: 'Quiz 7', pq8: 'Quiz 8', pq9: 'Quiz 9', pq10: 'Quiz 10', midterm: 'Midterms', pf1: 'Practice Final 1', pf2: 'Practice Final 2', mock: 'Mock papers' })[id] || id;
   function clearSearch() { if (search.value) { search.value = ''; runSearch(); } }
   GROUPS.forEach(g => {
     const b = document.createElement('button');
@@ -11295,6 +12430,44 @@ region('g24-pw', { xmin: -1, xmax: 5, ymin: -4, ymax: 3,
   }
 
   }
+  { // Practice Finals 1 and 2
+    const lin = pts => x => { for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const [a, b] = pts[i - 1], [c, d] = pts[i]; return b + (d - b) * (x - a) / (c - a); } return pts[pts.length - 1][1]; };
+    const ft = (id, pts) => region(id, { xmin: -0.4, xmax: 7.4, ymin: -2.3, ymax: 2.4,
+      fills: [between(lin(pts), () => 0, 0, 7, 280)], curves: [{ f: lin(pts), a: 0, b: 7, lab: 'y = f(t)', lx: 5.3, ly: 1.9 }],
+      xt: [1, 2, 3, 4, 5, 6, 7].map(n => [n, n]), yt: [[-2, '−2'], [-1, '−1'], [1, '1'], [2, '2']] });
+    ft('gpf1-f', [[0, 0], [2, 2], [3, 2], [5, -2], [7, 0]]);
+    ft('gpf2-f', [[0, -2], [3, 1], [5, -1], [7, 1]]);
+    // The fenced plot: x is the divider
+    document.getElementById('gpf1-fence').setAttribute('viewBox', '0 0 320 150');
+    document.getElementById('gpf1-fence').innerHTML =
+      '<rect x="60" y="25" width="200" height="90" fill="var(--accent)" fill-opacity="0.12" stroke="var(--accent)" stroke-width="2.5"/>' +
+      '<line x1="160" y1="25" x2="160" y2="115" stroke="var(--accent)" stroke-width="2.5"/>' +
+      [[50, 74], [170, 74], [270, 74]].map(p => `<text x="${p[0]}" y="${p[1]}" font-size="14" font-style="italic" fill="var(--text)" text-anchor="middle">x</text>`).join('') +
+      [[160, 18], [160, 132]].map(p => `<text x="${p[0]}" y="${p[1]}" font-size="14" font-style="italic" fill="var(--text)" text-anchor="middle">y</text>`).join('');
+    const p1 = x => 2 - x * x, l1 = x => -x, xs = 0.6, w = 0.2;
+    region('gpf1-area', { xmin: -1.5, xmax: 2.6, ymin: -2.4, ymax: 2.5, h: 210, fills: [between(p1, l1, -1, 2)],
+      rects: [[xs - w, l1(xs), xs, p1(xs)]],
+      curves: [{ f: p1, a: -1, b: 2, lab: 'y = 2 − x²', lx: 1.05, ly: 1.6 }, { f: l1, a: -1, b: 2, col: '#e8590c', lab: 'y = −x', lx: 0.45, ly: -1.5 }],
+      xt: [[-1, '−1'], [1, '1'], [2, '2']], yt: [[-2, '−2'], [-1, '−1'], [1, '1'], [2, '2']] });
+    const s3 = Math.sqrt(3), cusp = x => Math.cbrt(x * x - 1) ** 2;
+    region('gpf1-sketch', { xmin: -3.2, xmax: 3.2, ymin: -0.7, ymax: 4.2, h: 220,
+      curves: [{ f: cusp, a: -3, b: -1 }, { f: cusp, a: -1, b: 1 }, { f: cusp, a: 1, b: 3 }],
+      dots: [[-1, 0], [1, 0], [0, 1], [-s3, cusp(s3)], [s3, cusp(s3)]],
+      xt: [[-3, '−3'], [-2, '−2'], [-1, '−1'], [1, '1'], [2, '2'], [3, '3']], yt: [[2, '2'], [3, '3'], [4, '4']],
+      labels: [[0.1, 1.2, 'max (0, 1)', 'start'], [-s3 - 0.1, 1.15, 'POI', 'end'], [s3 + 0.15, 1.4, 'POI (√3, 1.6)', 'start'], [-1.05, -0.62, 'min'], [1.05, -0.62, 'min']] });
+    region('gpf2-corner', { xmin: 1.6, xmax: 6.5, ymin: -8.6, ymax: 2.6, h: 170,
+      curves: [{ f: x => (x - 4) ** 3, a: 2, b: 5 }, { f: x => 6 - x, a: 5, b: 6 }], dots: [[2, -8], [4, 0], [5, 1], [6, 0]],
+      xt: [[2, '2'], [4, '4'], [6, '6']], labels: [[5, 1.6, 'max at 5'], [3.75, 0.7, 'f ′ = 0']] });
+    region('gpf2-sketch', { xmin: -5, xmax: 3, ymin: -3.6, ymax: 3.4, h: 230,
+      curves: [{ f: x => (x - 2) * Math.exp(x), a: -4.9, b: 2.33 }], dots: [[0, -2], [1, -Math.E], [2, 0]],
+      xt: [[-4, '−4'], [-2, '−2'], [1, '1']], yt: [[2, '2'], [1, '1']],
+      labels: [[-0.15, -2.35, 'POI (0, −2)', 'end'], [1, -3.3, 'local min (1, −e)'], [2.1, -0.55, '(2, 0)', 'start'], [-4.9, 0.3, 'asymptote y = 0', 'start']] });
+    const top = x => x * x + 1, id1 = x => x;
+    region('gpf2-area', { xmin: -1.4, xmax: 1.5, ymin: -1.3, ymax: 2.3, h: 210,
+      fills: [between(top, id1, -1, 1)], rects: [-0.5, 0, 0.5, 1].map(x => [x - 0.5, id1(x), x, top(x)]),
+      curves: [{ f: top, a: -1, b: 1, lab: 'y = x² + 1', lx: -0.72, ly: 1.95 }, { f: id1, a: -1, b: 1, col: '#e8590c', lab: 'y = x', lx: 0.1, ly: -0.45 }],
+      xt: [[-1, '−1'], [-0.5, '−½'], [0.5, '½'], [1, '1']], yt: [[-1, '−1'], [2, '2']] });
+  }
   // Search: highlights matches across all tabs and hides non-matching cards.
   // Originals are captured as raw TeX before KaTeX renders, then re-rendered after each search.
   const originals = new Map();
@@ -11303,7 +12476,7 @@ region('g24-pw', { xmin: -1, xmax: 5, ymin: -4, ymax: 3,
 
   function runSearch() {
     const q = search.value.trim();
-    document.querySelectorAll('.quizbox, .mockbar').forEach(el => el.style.display = q ? 'none' : '');
+    document.querySelectorAll('.quizbox, .mockbar, .pdfbox').forEach(el => el.style.display = q ? 'none' : '');
     originals.forEach((html, el) => { el.innerHTML = html; renderMath(el); });
     document.querySelectorAll('details').forEach(d => d.classList.remove('hidden'));
     if (!q) { sections.forEach(s => s.style.display = ''); return; }
